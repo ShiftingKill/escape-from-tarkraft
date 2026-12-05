@@ -2,11 +2,21 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://shiftingkill.github.io/escape-from-tarkraft/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/what-is-escape-from-tarkraft.jpg</image:loc></image:image>
     <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/map-shoreline.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/map-woods.jpg</image:loc></image:image>
     <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/map-factory.jpg</image:loc></image:image>
     <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/map-interchange.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/extract.jpg</image:loc></image:image>
     <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/the-hideout.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/upgrade-modules.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/medical-station.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/dynamic-lighting.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/attachment-mode.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/gunsmith.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/traders.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/flea-market.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/lobby-squad.jpg</image:loc></image:image>
   </url>
 </urlset>

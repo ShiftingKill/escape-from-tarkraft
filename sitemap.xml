@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://shiftingkill.github.io/escape-from-tarkraft/</loc>
     <lastmod>2026-12-04</lastmod>
@@ -18,5 +18,18 @@
     <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/traders.jpg</image:loc></image:image>
     <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/flea-market.jpg</image:loc></image:image>
     <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/lobby-squad.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://shiftingkill.github.io/escape-from-tarkraft/trailer.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://shiftingkill.github.io/escape-from-tarkraft/img/trailer-poster.jpg</video:thumbnail_loc>
+      <video:title>Escape From Tarkraft trailer: guns and Tarkov-style raids in Minecraft</video:title>
+      <video:description>A 2 minute 40 second gameplay video of Escape From Tarkraft, a free Tarkov-style extraction shooter and gun mod for Minecraft Java Edition: gear up, raid, loot and extract.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/HQEAjnonG6Y</video:player_loc>
+      <video:duration>160</video:duration>
+      <video:publication_date>2026-03-17T18:35:01-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
   </url>
 </urlset>

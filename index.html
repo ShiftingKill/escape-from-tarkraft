@@ -292,6 +292,12 @@
   img.shot { width:100%; height:auto; display:block; border:1px solid var(--line); border-radius:10px; }
   .hero { margin:18px 0 48px; }
   section { padding:0 0 48px; }
+  .launcher { border:1px solid var(--line); border-radius:10px; padding:18px 22px; margin:0 0 28px; }
+  .launcher h3 { margin:0 0 8px; }
+  .launcher .cta { margin:14px 0 10px; }
+  .launcher .note { font-size:.9em; opacity:.8; }
+  .dl { display:inline-flex; flex-direction:column; align-items:center; gap:4px; }
+  .dl-sub { font-size:.85em; opacity:.85; }
   h2 { font-size:28px; margin:0 0 8px; }
   h3 { margin:12px 0 4px; font-size:18px; }
   .sub { color:var(--dim); margin:0 0 20px; }
@@ -333,6 +339,7 @@
   </header>
 
   <div class="cta">
+    <span class="dl"><a class="btn" id="dl-main" href="download/TarkraftLauncher.exe" download>Download the launcher for Windows</a><a class="dl-sub" id="dl-sub" href="#launcher">Mac and Linux</a></span>
     <a class="btn" href="https://modrinth.com/modpack/escape-from-tarkraft">Get the modpack on Modrinth</a>
     <a class="btn" href="https://www.curseforge.com/minecraft/modpacks/escape-from-tarkraft">Get it on CurseForge</a>
     <a class="btn alt" href="trailer.html">Watch the trailer</a>
@@ -346,6 +353,7 @@
     <a href="#gunplay">Gunplay</a>
     <a href="#how-to-play">How to play</a>
     <a href="#faq">FAQ</a>
+    <a href="#launcher">Launcher</a>
     <a href="#download">Downloads</a>
     <a href="trailer.html">Trailer</a>
   </nav>
@@ -397,7 +405,8 @@
   <section id="how-to-play">
     <h2>How to play Escape From Tarkraft</h2>
     <ol class="steps">
-      <li>Install the free <b>Escape From Tarkraft modpack</b> from <a href="https://modrinth.com/modpack/escape-from-tarkraft">Modrinth</a> or <a href="https://www.curseforge.com/minecraft/modpacks/escape-from-tarkraft">CurseForge</a> (Minecraft Java 1.21.11, Fabric). Using your own setup instead? Add the <a href="https://modrinth.com/mod/escape-from-tarkraft-mod">client mod</a>, or download the jar directly from <a href="https://github.com/ShiftingKill/Tarkraft-Releases/releases/latest">GitHub</a>.</li>
+      <li>Easiest: get the <a href="#launcher">Tarkraft Launcher</a>. It installs the modpack, keeps it up to date and joins the server for you.</li>
+      <li>Or install the free <b>Escape From Tarkraft modpack</b> from <a href="https://modrinth.com/modpack/escape-from-tarkraft">Modrinth</a> or <a href="https://www.curseforge.com/minecraft/modpacks/escape-from-tarkraft">CurseForge</a> (Minecraft Java 1.21.11, Fabric). Using your own setup instead? Add the <a href="https://modrinth.com/mod/escape-from-tarkraft-mod">client mod</a>, or download the jar directly from <a href="https://github.com/ShiftingKill/Tarkraft-Releases/releases/latest">GitHub</a>.</li>
       <li>Launch the modpack and join the server <code>138.2.231.254</code> (US West).</li>
       <li>Hop into the <a href="https://discord.gg/7KVa7nMUbP">Discord</a> for news, help and a squad.</li>
     </ol>
@@ -412,6 +421,7 @@
     <details><summary>Is Escape From Tarkraft singleplayer or multiplayer?</summary><p>Multiplayer. The mod is the client side of the Escape From Tarkraft server, which runs the raids, loot, AI and economy. Install the modpack and join the server to play.</p></details>
     <details><summary>Does it work on Minecraft Bedrock Edition?</summary><p>No. Escape From Tarkraft needs Minecraft Java Edition on Windows, macOS or Linux.</p></details>
     <details><summary>Do I need a shader pack?</summary><p>No. Shadows, dynamic lighting, muzzle flashes, weapon lights and fog are built into the mod.</p></details>
+    <details><summary>Is there a Tarkraft launcher?</summary><p>Yes. The free <a href="#launcher">Tarkraft Launcher</a> for Windows, macOS and Linux installs the modpack, updates it when a new release comes out and starts the game straight into the server. You still need Minecraft Java Edition.</p></details>
     <details><summary>Can I download the mod jar directly?</summary><p>Yes. Every release of the client mod is on <a href="https://github.com/ShiftingKill/Tarkraft-Releases/releases">GitHub</a> as a single jar, built automatically from the source. Most players are better off with the modpack on Modrinth or CurseForge, because the launcher keeps it up to date. The direct download is for your own Fabric setup, or for getting a new release before the stores have approved it.</p></details>
     <details><summary>Is Escape From Tarkraft free?</summary><p>Yes. The modpack and the server are free to play. An optional <a href="https://escapefromtarkraft.craftingstore.net/">store</a> sells cosmetic hideout upgrades to support the server.</p></details>
     <details><summary>Is it PvP or PvE?</summary><p>Both. Raids mix player-versus-player fights with AI scavengers and bosses.</p></details>
@@ -420,6 +430,18 @@
 
   <section id="download">
     <h2>Download and links</h2>
+    <div class="launcher" id="launcher">
+      <h3>Tarkraft Launcher</h3>
+      <p>One download that installs the Escape From Tarkraft modpack, keeps it up to date and joins the server when you press Play. You need Minecraft Java Edition. For now the launcher hands off to the official Minecraft Launcher to start the game; signing in from the Tarkraft Launcher itself is coming soon.</p>
+      <div class="cta">
+        <a class="btn" href="download/TarkraftLauncher.exe" download>Windows (0.5 MB)</a>
+        <a class="btn alt" href="download/EscapeFromTarkraft-mac-arm64.dmg" download>macOS, Apple Silicon (29 MB)</a>
+        <a class="btn alt" href="download/EscapeFromTarkraft-mac-x64.dmg" download>macOS, Intel (30 MB)</a>
+        <a class="btn alt" href="download/EscapeFromTarkraft-linux-x64.deb" download>Linux .deb (22 MB)</a>
+        <a class="btn alt" href="download/EscapeFromTarkraft-linux-x64.tar.gz" download>Linux .tar.gz (30 MB)</a>
+      </div>
+      <p class="note">Windows may show "Windows protected your PC" the first time: choose <b>More info</b>, then <b>Run anyway</b>. On macOS, if the app is blocked, open <b>System Settings &gt; Privacy &amp; Security</b> and choose <b>Open Anyway</b>. Already have Java? The <a href="download/TarkraftLauncher.jar" download>universal jar</a> runs on any system. The launcher is new: if something does not work on your system, tell us on <a href="https://discord.gg/7KVa7nMUbP">Discord</a>.</p>
+    </div>
     <ul>
       <li><a href="https://modrinth.com/modpack/escape-from-tarkraft">Escape From Tarkraft modpack on Modrinth</a>: the one-click install for most players.</li>
       <li><a href="https://www.curseforge.com/minecraft/modpacks/escape-from-tarkraft">Escape From Tarkraft modpack on CurseForge</a>: the same pack for the CurseForge app.</li>
@@ -447,5 +469,33 @@
     <p>Escape From Tarkraft is a fan-made project inspired by Escape from Tarkov. It is not affiliated with or endorsed by Battlestate Games, Mojang or Microsoft.</p>
   </footer>
 </div>
+<script>
+// Picks the launcher download for the visitor's system. Without this script the button stays on Windows.
+(function () {
+  var main = document.getElementById('dl-main'), sub = document.getElementById('dl-sub');
+  if (!main || !sub) return;
+  var d = 'download/', ua = navigator.userAgent, uad = navigator.userAgentData;
+  var plat = (uad && uad.platform) || navigator.platform || '';
+  function set(text, href, subText, subHref) {
+    main.textContent = text; main.href = href;
+    if (href.charAt(0) === '#') main.removeAttribute('download'); else main.setAttribute('download', '');
+    sub.textContent = subText; sub.href = subHref;
+    if (subHref.charAt(0) === '#') sub.removeAttribute('download'); else sub.setAttribute('download', '');
+  }
+  var iPad = /Macintosh/.test(ua) && navigator.maxTouchPoints > 1;
+  if (/Android|iPhone|iPad|iPod/i.test(ua) || iPad) {
+    set('The launcher runs on a computer', '#launcher', 'Windows, macOS and Linux downloads', '#launcher');
+  } else if (/Mac/i.test(plat) || /Macintosh/.test(ua)) {
+    set('Download the launcher for macOS', d + 'EscapeFromTarkraft-mac-arm64.dmg', 'Intel Mac? Get this version', d + 'EscapeFromTarkraft-mac-x64.dmg');
+    if (uad && uad.getHighEntropyValues) {
+      uad.getHighEntropyValues(['architecture']).then(function (v) {
+        if (v.architecture === 'x86') set('Download the launcher for macOS (Intel)', d + 'EscapeFromTarkraft-mac-x64.dmg', 'Apple Silicon Mac? Get this version', d + 'EscapeFromTarkraft-mac-arm64.dmg');
+      }).catch(function () {});
+    }
+  } else if (/Linux|X11|CrOS/i.test(plat) || /Linux|X11/.test(ua)) {
+    set('Download the launcher for Linux', d + 'EscapeFromTarkraft-linux-x64.tar.gz', 'Debian or Ubuntu? Get the .deb', d + 'EscapeFromTarkraft-linux-x64.deb');
+  }
+})();
+</script>
 </body>
 </html>

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tarkraft Launcher - Privacy policy</title>
+<meta name="description" content="Tarkraft Launcher privacy policy: sign-in happens on Microsoft's own page, your sign-in stays on your PC, and the launcher has no analytics, ads or telemetry.">
+<link rel="canonical" href="https://shiftingkill.github.io/escape-from-tarkraft/privacy.html">
+<link rel="icon" href="img/icon.png">
+<meta name="theme-color" content="#14130f">
+<style>
+  :root { --bg:#14130f; --panel:#1d1b16; --line:#34302a; --text:#ece6da; --dim:#a8a093; --accent:#e0a526; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 "Segoe UI", system-ui, sans-serif; }
+  .wrap { max-width:760px; margin:0 auto; padding:56px 20px 40px; }
+  h1 { font-size:36px; margin:0 0 6px; }
+  h1 span { color:var(--accent); }
+  h2 { font-size:21px; margin:34px 0 8px; }
+  p, li { color:#ddd6c9; }
+  .dim { color:var(--dim); }
+  .box { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:18px 20px; margin:22px 0; font-size:18px; }
+  a { color:var(--accent); }
+  code { background:#2a2721; border-radius:4px; padding:1px 6px; font:14px Consolas, monospace; }
+  footer { border-top:1px solid var(--line); margin-top:44px; padding-top:18px; color:var(--dim); font-size:14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Tarkraft <span>Launcher</span> privacy policy</h1>
+  <p class="dim">Last updated 7 December 2026 &middot; applies to the Tarkraft Launcher for Windows, macOS and Linux, including the Microsoft Store version</p>
+
+  <div class="box"><b>The Tarkraft Launcher collects no data about you.</b> It has no analytics, telemetry, crash reporting or ads. You sign in on Microsoft's own page, and your sign-in stays on your computer.</div>
+
+  <h2>Signing in</h2>
+  <p>When you press Sign in or Play, the launcher opens Microsoft's sign-in page in your browser. You type your password there, never in the launcher, and the launcher never sees it. Microsoft then gives the launcher a sign-in token, which it exchanges with Xbox Live and Minecraft services to start the game, exactly as the official Minecraft Launcher does.</p>
+  <p>To spare you signing in every time, the launcher saves a renewable sign-in token for each account you add, with your Minecraft name, Xbox gamertag and account ID, in <code>tarkraft_account.json</code> in the game folder (on Windows <code>%APPDATA%\.tarkraft</code>). The file is readable only by your user account. The token is sent only to Microsoft, Xbox Live and Minecraft services. <b>Sign out</b> in the launcher's account menu deletes it.</p>
+
+  <h2>What else stays on your computer</h2>
+  <ul>
+    <li><b>Game files:</b> Minecraft, its Java runtime, the Fabric loader and the Escape From Tarkraft modpack, in the game folder.</li>
+    <li><b>Settings:</b> language, game folder and auto-join, stored in your user profile.</li>
+    <li><b>Logs:</b> the game's logs in the game folder's <code>logs</code> folder. They stay on your computer.</li>
+  </ul>
+  <p>The Microsoft Store version keeps all of this in the app's private storage, which Windows removes when you uninstall it.</p>
+
+  <h2>What the launcher connects to</h2>
+  <p>Only to download what you play and to sign you in:</p>
+  <ul>
+    <li>Microsoft, Xbox Live and Minecraft services: sign-in and the Minecraft game files.</li>
+    <li>Modrinth: the Escape From Tarkraft modpack, its release notes and the server's player count.</li>
+    <li>Fabric: the Fabric loader.</li>
+    <li>This website: the launcher's own update check.</li>
+  </ul>
+  <p>These services receive what any download needs, such as your IP address, under their own privacy policies. We do not receive it.</p>
+
+  <h2>Support info</h2>
+  <p>The launcher's <b>Copy info for support</b> button puts a short report on your clipboard: launcher version, operating system, installed pack version, game folder (with your user folder shortened to <code>~</code>), how many accounts are saved and the last error. Nothing is sent. You decide whether to paste it anywhere.</p>
+
+  <h2>Playing on the server</h2>
+  <p>When the game joins the Escape From Tarkraft server, the server sees what every Minecraft server sees: your Minecraft name, account ID and IP address, plus what you do and say in game. That is part of playing online and is not done by the launcher. The optional <a href="https://escapefromtarkraft.craftingstore.net/">store</a> is run by CraftingStore under its own policy.</p>
+
+  <h2>Children</h2>
+  <p>The launcher collects no information from anyone, including children. Microsoft account rules for children apply to signing in.</p>
+
+  <h2>Changes</h2>
+  <p>If a future version ever needed data, this page would change before that version shipped, and the date above would show it.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about privacy or anything else: ask on the <a href="https://discord.gg/7KVa7nMUbP">Tarkraft Discord</a>.</p>
+
+  <footer><a href="index.html">Escape From Tarkraft home</a> &middot; <a href="index.html#launcher">Tarkraft Launcher</a> &middot; Escape From Tarkraft is a fan-made project inspired by Escape from Tarkov. It is not affiliated with or endorsed by Battlestate Games, Mojang or Microsoft.</footer>
+</div>
+</body>
+</html>

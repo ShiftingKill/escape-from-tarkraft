@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://shiftingkill.github.io/escape-from-tarkraft/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/what-is-escape-from-tarkraft.jpg</image:loc></image:image>
     <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/map-shoreline.jpg</image:loc></image:image>
     <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/map-woods.jpg</image:loc></image:image>
@@ -20,8 +20,21 @@
     <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/lobby-squad.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://shiftingkill.github.io/escape-from-tarkraft/how-to-play.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://shiftingkill.github.io/escape-from-tarkraft/img/how-to-play-poster.jpg</video:thumbnail_loc>
+      <video:title>How to Play Escape From Tarkraft | Free Minecraft Tarkov (Quick Start)</video:title>
+      <video:description>A 90 second guide to Escape From Tarkraft, a free Tarkov-style extraction shooter for Minecraft Java Edition: get the free launcher, sign in and install, then gear up, raid, loot and extract.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/k7MlzBb8eOg</video:player_loc>
+      <video:duration>90</video:duration>
+      <video:publication_date>2026-12-13T02:46:33-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
     <loc>https://shiftingkill.github.io/escape-from-tarkraft/trailer.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <video:video>
       <video:thumbnail_loc>https://shiftingkill.github.io/escape-from-tarkraft/img/trailer-poster.jpg</video:thumbnail_loc>
       <video:title>Escape From Tarkraft trailer: guns and Tarkov-style raids in Minecraft</video:title>

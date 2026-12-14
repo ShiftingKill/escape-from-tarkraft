@@ -56,7 +56,7 @@
     out.innerHTML = '';
     hits.slice(0, 14).forEach(function (h) {
       var a = document.createElement('a');
-      a.href = root + h[1].u; a.textContent = h[1].t;
+      a.href = (root + h[1].u) || './'; a.textContent = h[1].t;
       var s = document.createElement('small'); s.textContent = h[1].c; a.appendChild(s);
       out.appendChild(a);
     });

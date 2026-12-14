@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en" data-root="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How raids work | Tarkraft Wiki</title>
+<meta name="description" content="How raids work in Escape From Tarkraft: queueing and squads, raid timers and MIA, extracting, what you lose on death, the secure container, insurance and Scav runs.">
+<link rel="canonical" href="https://shiftingkill.github.io/escape-from-tarkraft/wiki/raids.html">
+<link rel="icon" href="../img/icon.png">
+<meta name="theme-color" content="#14130f">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Tarkraft Wiki">
+<meta property="og:title" content="How raids work | Tarkraft Wiki">
+<meta property="og:description" content="How raids work in Escape From Tarkraft: queueing and squads, raid timers and MIA, extracting, what you lose on death, the secure container, insurance and Scav runs.">
+<meta property="og:url" content="https://shiftingkill.github.io/escape-from-tarkraft/wiki/raids.html">
+<meta property="og:image" content="https://shiftingkill.github.io/escape-from-tarkraft/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="wiki.css?v=2026-12-14">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Tarkraft Wiki", "item": "https://shiftingkill.github.io/escape-from-tarkraft/wiki/"}, {"@type": "ListItem", "position": 2, "name": "How raids work", "item": "https://shiftingkill.github.io/escape-from-tarkraft/wiki/raids.html"}]}</script>
+</head>
+<body>
+<header class="top">
+  <button class="menu-btn" aria-label="Menu">&#9776;</button>
+  <a class="brand" href="index.html"><img src="../img/icon.png" alt="" width="32" height="32">Tarkraft <span>Wiki</span></a>
+  <div class="search"><input id="wsearch" type="search" placeholder="Search the wiki (press /)" aria-label="Search the wiki" autocomplete="off"><div class="results" id="wresults"></div></div>
+  <div class="links"><a class="alt" href="https://discord.gg/7KVa7nMUbP">Discord</a><a class="play" href="../index.html#launcher">Play free</a></div>
+</header>
+<div class="layout">
+<nav class="side" aria-label="Wiki">
+<h4>Tarkraft Wiki</h4>
+<a href="index.html">Main page</a>
+<h4>Getting started</h4>
+<a href="getting-started.html">Install and join</a>
+<a href="controls.html">Controls</a>
+<a href="settings.html">Settings and performance</a>
+<a href="commands.html">Commands</a>
+<h4>Raids</h4>
+<a href="raids.html" class="cur">How raids work</a>
+<a href="maps.html">Maps</a>
+<a href="ai-enemies.html">AI enemies</a>
+<a href="health.html">Health and medical</a>
+<a href="survival.html">Survival and skills</a>
+<h4>Gear</h4>
+<a href="weapons.html">Weapons</a>
+<a href="weapon-mods.html">Weapon mods</a>
+<a href="ammo.html">Ammunition</a>
+<a href="armor.html">Armor</a>
+<a href="melee.html">Melee weapons</a>
+<h4>Loot</h4>
+<a href="loot.html">Loot containers</a>
+<a href="items.html">Items</a>
+<a href="keys.html">Keys</a>
+<h4>Economy</h4>
+<a href="traders.html">Traders</a>
+<a href="quests.html">Quests</a>
+<a href="barters.html">Barters</a>
+<a href="flea-market.html">Flea market</a>
+<h4>Hideout</h4>
+<a href="hideout.html">Hideout</a>
+<a href="social.html">Squads and social</a>
+<a href="store.html">Store and cosmetics</a>
+</nav>
+<main class="page">
+<div class="crumbs"><a href="index.html">Tarkraft Wiki</a></div>
+<h1>How raids work</h1>
+<p class="lead">Go in, get loot, get out alive.</p>
+
+<p>A raid is one trip onto a map. You go in with the gear you choose, look for loot, fight whoever you meet and try to reach an
+<b>extract</b> before the timer runs out. Get out and you keep everything you carry. Die, or still be inside when time is up, and you lose it.</p>
+<h2 id="start">Starting a raid</h2>
+<ol>
+<li>In your hideout, open the <b>PLAY</b> tab of the inventory or type <code>/eft</code>, and pick a <a href="maps.html">map</a>.</li>
+<li>Choose <b>PMC</b> (your own character and gear: high risk, high reward) or <b>Scav</b> (see below).</li>
+<li>As a PMC you can <a href="#insurance">insure</a> your gear before you go in.</li>
+<li>You wait in the queue. The raid starts straight away once enough players are queued (5 on Factory, 10 on the other maps). Otherwise it starts after a
+countdown of 60 seconds, shorter when few players are around. Everyone in the queue can type <code>/votestart</code>; a majority starts it at once.</li>
+</ol>
+<p>Empty spots are filled with AI PMCs, alone or in squads of up to four. The time of day is random, so some raids are at night.
+Text chat is off inside raids.</p>
+<h2 id="squads">Squads</h2>
+<p>Form a squad of up to 5 in the hideout with <code>/squad</code> or the <kbd>P</kbd> screen <b>before</b> queueing. The squad leader picks the map and the
+whole squad goes in together as PMCs.</p>
+<h2 id="timer">Raid timer and MIA</h2>
+<p>Every raid has a time limit: 20 minutes on Factory, 35 on Woods and 45 on Shoreline, Interchange and Sector Zero. The time left and your
+extracts show on the sidebar every 5 minutes, and all the time in the last 10 minutes; press <kbd>O</kbd> to see them any time. When the timer
+reaches zero, everyone still inside goes <b>MIA</b> and dies.</p>
+<h2 id="extract">Extracting</h2>
+<p>Your PMC spawns on one side of the map and can use the extracts on that side, plus any extract shared by everyone. Scavs have their own.
+Stand within the extract zone for <b>10 seconds</b> to leave; stepping out cancels it. A successful extract gives 1,000 XP (more with an
+<a href="hideout.html#modules">Intel Center</a>) and counts for quests. Some extracts only open under conditions, such as power being switched on.</p>
+<h2 id="death">Dying</h2>
+<ul>
+<li>Everything you carried stays in your body on the map, along with your dog tag, for anyone to loot.</li>
+<li>You wake up in your hideout with every limb at 35% health; bleeds and fractures are cleared.</li>
+<li>Your <b>secure container</b> (the POUCH panel) is never lost. Everyone has at least the 2x2 Alpha container. Guns and backpacks don't fit,
+and you can't use it as a Scav.</li>
+</ul>
+<h2 id="insurance">Insurance</h2>
+<p>Insure gear before a PMC raid (the prompt after you pick PMC, or <code>/insure</code> in the hideout). If you die and your insured item is still in a
+body when the raid ends, it comes back to you through the trader:</p><div class="tablewrap"><table class="wt"><thead><tr><th>Insurer</th><th>Price</th><th>Returns after</th></tr></thead><tbody><tr><td>Prapor</td><td>30% of the item's value</td><td>3 hours</td></tr><tr><td>Therapist</td><td>40% of the item's value</td><td>2 hours</td></tr></tbody></table></div>
+<p>The minimum is ₽250 per item, paid from your stash. If another player extracts with your item, it's theirs and the insurance ends.
+Items dropped, taken out of a body or destroyed are not returned.</p>
+<h2 id="scav">Playing as a Scav</h2>
+<p>A Scav run costs nothing: you spawn with simple random gear and a full health bar, separate from your PMC. AI Scavs leave you alone unless you
+shoot them. You join a raid on that map that is already running, so the timer may be partly gone. Extract and everything you carry is dropped at your
+feet in the hideout; die and you lose only the Scav's gear. You can go in as a Scav once every 30 minutes (down to 15 with a better
+<a href="hideout.html#modules">Intel Center</a>).</p>
+<h2 id="disconnect">If you disconnect</h2>
+<p>If you lose connection during a raid, a copy of your character with your gear stays where you stood. Come back within <b>5 minutes</b> and you carry
+on from that spot. If the copy is killed, the 5 minutes run out or the raid ends first, you count as dead.</p>
+<h2 id="xp">Experience</h2>
+<p>Your PMC level goes up from kills, shooting, looting, extracting and time played. It unlocks trader <a href="traders.html#loyalty">loyalty levels</a>
+and the <a href="flea-market.html">flea market</a> (level 15).</p>
+
+
+<footer class="wf">
+<p>The Tarkraft Wiki is the official guide to <a href="../index.html">Escape From Tarkraft</a>, a free Tarkov-style extraction shooter for Minecraft Java Edition. Item, weapon, trader and quest data is generated from the game files (2026-12-14); numbers can change with updates. Spotted a mistake? Tell us on <a href="https://discord.gg/7KVa7nMUbP">Discord</a>.</p>
+<p>Escape From Tarkraft is a fan-made project inspired by Escape from Tarkov. It is not affiliated with or endorsed by Battlestate Games, Mojang or Microsoft.</p>
+</footer>
+</main>
+</div>
+<script src="wiki.js?v=2026-12-14"></script>
+</body>
+</html>

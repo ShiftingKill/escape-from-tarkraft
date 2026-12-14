@@ -8,12 +8,14 @@
 
 ## Play
 
-1. Install the modpack from [Modrinth](https://modrinth.com/modpack/escape-from-tarkraft) or [CurseForge](https://www.curseforge.com/minecraft/modpacks/escape-from-tarkraft).
-2. Launch it and join the server `138.2.231.254` (US West).
+1. Easiest: get [Tarkraft Launcher on the Microsoft Store](https://apps.microsoft.com/detail/9n2xhvc13n74?hl=en-US&gl=US) (Windows), sign in and press Play. It installs Minecraft, Fabric and the modpack and joins the server. Mac and Linux: [Tarkraft Launcher download](https://shiftingkill.github.io/escape-from-tarkraft/#launcher).
+2. Or install the modpack from [Modrinth](https://modrinth.com/modpack/escape-from-tarkraft) or [CurseForge](https://www.curseforge.com/minecraft/modpacks/escape-from-tarkraft), launch it and join the server `138.2.231.254` (US West).
 3. Join the [Discord](https://discord.gg/7KVa7nMUbP) for news, help and a squad.
 
 ## Links
 
+- [Tarkraft Launcher on the Microsoft Store](https://apps.microsoft.com/detail/9n2xhvc13n74?hl=en-US&gl=US)
+- [Tarkraft Launcher for Windows, macOS and Linux](https://shiftingkill.github.io/escape-from-tarkraft/#launcher)
 - [Modpack on Modrinth](https://modrinth.com/modpack/escape-from-tarkraft)
 - [Modpack on CurseForge](https://www.curseforge.com/minecraft/modpacks/escape-from-tarkraft)
 - [Client gun mod on Modrinth](https://modrinth.com/mod/escape-from-tarkraft-mod)

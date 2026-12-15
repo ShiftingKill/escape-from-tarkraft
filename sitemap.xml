@@ -1,29 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/</loc>
-    <lastmod>2026-12-14</lastmod>
-    <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/what-is-escape-from-tarkraft.jpg</image:loc></image:image>
-    <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/map-shoreline.jpg</image:loc></image:image>
-    <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/map-woods.jpg</image:loc></image:image>
-    <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/map-factory.jpg</image:loc></image:image>
-    <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/map-interchange.jpg</image:loc></image:image>
-    <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/extract.jpg</image:loc></image:image>
-    <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/the-hideout.jpg</image:loc></image:image>
-    <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/upgrade-modules.jpg</image:loc></image:image>
-    <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/medical-station.jpg</image:loc></image:image>
-    <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/dynamic-lighting.jpg</image:loc></image:image>
-    <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/attachment-mode.jpg</image:loc></image:image>
-    <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/gunsmith.jpg</image:loc></image:image>
-    <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/traders.jpg</image:loc></image:image>
-    <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/flea-market.jpg</image:loc></image:image>
-    <image:image><image:loc>https://shiftingkill.github.io/escape-from-tarkraft/img/lobby-squad.jpg</image:loc></image:image>
+    <loc>https://tarkraft.net/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <image:image><image:loc>https://tarkraft.net/img/what-is-escape-from-tarkraft.jpg</image:loc></image:image>
+    <image:image><image:loc>https://tarkraft.net/img/map-shoreline.jpg</image:loc></image:image>
+    <image:image><image:loc>https://tarkraft.net/img/map-woods.jpg</image:loc></image:image>
+    <image:image><image:loc>https://tarkraft.net/img/map-factory.jpg</image:loc></image:image>
+    <image:image><image:loc>https://tarkraft.net/img/map-interchange.jpg</image:loc></image:image>
+    <image:image><image:loc>https://tarkraft.net/img/extract.jpg</image:loc></image:image>
+    <image:image><image:loc>https://tarkraft.net/img/the-hideout.jpg</image:loc></image:image>
+    <image:image><image:loc>https://tarkraft.net/img/upgrade-modules.jpg</image:loc></image:image>
+    <image:image><image:loc>https://tarkraft.net/img/medical-station.jpg</image:loc></image:image>
+    <image:image><image:loc>https://tarkraft.net/img/dynamic-lighting.jpg</image:loc></image:image>
+    <image:image><image:loc>https://tarkraft.net/img/attachment-mode.jpg</image:loc></image:image>
+    <image:image><image:loc>https://tarkraft.net/img/gunsmith.jpg</image:loc></image:image>
+    <image:image><image:loc>https://tarkraft.net/img/traders.jpg</image:loc></image:image>
+    <image:image><image:loc>https://tarkraft.net/img/flea-market.jpg</image:loc></image:image>
+    <image:image><image:loc>https://tarkraft.net/img/lobby-squad.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/how-to-play.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://tarkraft.net/how-to-play.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <video:video>
-      <video:thumbnail_loc>https://shiftingkill.github.io/escape-from-tarkraft/img/how-to-play-poster.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://tarkraft.net/img/how-to-play-poster.jpg</video:thumbnail_loc>
       <video:title>How to Play Escape From Tarkraft | Free Minecraft Tarkov (Quick Start)</video:title>
       <video:description>A 90 second guide to Escape From Tarkraft, a free Tarkov-style extraction shooter for Minecraft Java Edition: get the free launcher, sign in and install, then gear up, raid, loot and extract.</video:description>
       <video:player_loc>https://www.youtube.com/embed/Lmxz1gdq6l0</video:player_loc>
@@ -33,10 +33,10 @@
     </video:video>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/trailer.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <loc>https://tarkraft.net/trailer.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <video:video>
-      <video:thumbnail_loc>https://shiftingkill.github.io/escape-from-tarkraft/img/trailer-poster.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://tarkraft.net/img/trailer-poster.jpg</video:thumbnail_loc>
       <video:title>Escape From Tarkraft trailer: guns and Tarkov-style raids in Minecraft</video:title>
       <video:description>A 2 minute 40 second gameplay video of Escape From Tarkraft, a free Tarkov-style extraction shooter and gun mod for Minecraft Java Edition: gear up, raid, loot and extract.</video:description>
       <video:player_loc>https://www.youtube.com/embed/HQEAjnonG6Y</video:player_loc>
@@ -46,896 +46,896 @@
     </video:video>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/privacy.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <loc>https://tarkraft.net/privacy.html</loc>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/</loc>
+    <loc>https://tarkraft.net/wiki/</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/getting-started.html</loc>
+    <loc>https://tarkraft.net/wiki/getting-started.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/controls.html</loc>
+    <loc>https://tarkraft.net/wiki/controls.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/settings.html</loc>
+    <loc>https://tarkraft.net/wiki/settings.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/commands.html</loc>
+    <loc>https://tarkraft.net/wiki/commands.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/raids.html</loc>
+    <loc>https://tarkraft.net/wiki/raids.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/ai-enemies.html</loc>
+    <loc>https://tarkraft.net/wiki/ai-enemies.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/health.html</loc>
+    <loc>https://tarkraft.net/wiki/health.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/survival.html</loc>
+    <loc>https://tarkraft.net/wiki/survival.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/hideout.html</loc>
+    <loc>https://tarkraft.net/wiki/hideout.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/social.html</loc>
+    <loc>https://tarkraft.net/wiki/social.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/store.html</loc>
+    <loc>https://tarkraft.net/wiki/store.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/flea-market.html</loc>
+    <loc>https://tarkraft.net/wiki/flea-market.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/winter-event.html</loc>
+    <loc>https://tarkraft.net/wiki/winter-event.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/aa-50-beowulf.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/aa-50-beowulf.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/adar-2-15.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/adar-2-15.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/af2011.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/af2011.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/ai-awp.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/ai-awp.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/ai-aws.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/ai-aws.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/ak-alfa.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/ak-alfa.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/ak-delta.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/ak-delta.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/ak-107.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/ak-107.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/ak-108.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/ak-108.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/ak-109.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/ak-109.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/ak-12.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/ak-12.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/ak-15.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/ak-15.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/ak-19.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/ak-19.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/ak-308.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/ak-308.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/ak-63e.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/ak-63e.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/ak-74.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/ak-74.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/ak-74m.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/ak-74m.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/ak-75m.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/ak-75m.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/ak-9.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/ak-9.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/aks-74u.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/aks-74u.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/aks-74ub.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/aks-74ub.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/ar-10.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/ar-10.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/ar-10b.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/ar-10b.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/ar-18.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/ar-18.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/ar-338.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/ar-338.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/ar-57.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/ar-57.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/ar-762.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/ar-762.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/arp.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/arp.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/as-val.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/as-val.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/aug-a2.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/aug-a2.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/aug-a3.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/aug-a3.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/aug-a3-para.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/aug-a3-para.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/aug-a5.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/aug-a5.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/aug-hbar.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/aug-hbar.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/bfg-50.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/bfg-50.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/brn-10.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/brn-10.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/barrett-mrad.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/barrett-mrad.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/beowulf-ecr.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/beowulf-ecr.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/beowulf-tcr.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/beowulf-tcr.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/bren-3.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/bren-3.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/colt-1851-navy.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/colt-1851-navy.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/colt-933-commando.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/colt-933-commando.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/colt-mars.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/colt-mars.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/colt-ro635.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/colt-ro635.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/db-50.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/db-50.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/db-long.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/db-long.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/db-st.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/db-st.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/db-short.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/db-short.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/dp-28.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/dp-28.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/dvl-10-urbana.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/dvl-10-urbana.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/dragunov-svds.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/dragunov-svds.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/g36.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/g36.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/gm6-lynx.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/gm6-lynx.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/genesis-12.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/genesis-12.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/glock-18c.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/glock-18c.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/glock-18c-purple.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/glock-18c-purple.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/glock-54.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/glock-54.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/hk-g33.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/hk-g33.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/hk416c.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/hk416c.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/hk417.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/hk417.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/honey-badger-300-blk.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/honey-badger-300-blk.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/karabiner-98k.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/karabiner-98k.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/luty.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/luty.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/m1-garand.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/m1-garand.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/m1-garand-tactical.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/m1-garand-tactical.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/m16a2.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/m16a2.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/m17.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/m17.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/m1911a1.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/m1911a1.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/m231-fpw.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/m231-fpw.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/m82a2.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/m82a2.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/m870t.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/m870t.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/mp-443-grach.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/mp-443-grach.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/mp5k.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/mp5k.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/mp5sd.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/mp5sd.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/mp7.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/mp7.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/makarov-pm.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/makarov-pm.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/mauser-c96.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/mauser-c96.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/mk-11.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/mk-11.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/mk-23.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/mk-23.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/mk-18-mjolnir.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/mk-18-mjolnir.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/mk18.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/mk18.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/mk18-burst.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/mk18-burst.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/mk47-mutant.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/mk47-mutant.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/mojave-223.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/mojave-223.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/p90.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/p90.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/pp-19-01-vityaz.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/pp-19-01-vityaz.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/ppsh-41.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/ppsh-41.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/q-fix.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/q-fix.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/qbz-97.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/qbz-97.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/quatro-15.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/quatro-15.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/rpk-16.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/rpk-16.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/rpk-74.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/rpk-74.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/rpk-74m.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/rpk-74m.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/remington-msr.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/remington-msr.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/sa-58.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/sa-58.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/saiga-12.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/saiga-12.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/scar-15p.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/scar-15p.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/scar-hamr.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/scar-hamr.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/scar-pdw.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/scar-pdw.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/scar-sbr.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/scar-sbr.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/scar-ssr.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/scar-ssr.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/sks.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/sks.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/sks-golden.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/sks-golden.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/sr-15.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/sr-15.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/sr-16.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/sr-16.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/sr-25.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/sr-25.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/sv-98.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/sv-98.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/svd.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/svd.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/svdm.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/svdm.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/thunderbird.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/thunderbird.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/thunderbird-short.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/thunderbird-short.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/udp-9.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/udp-9.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/ump-9.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/ump-9.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/vss-vintorez.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/vss-vintorez.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/vector-9.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/vector-9.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/xm177.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/xm177.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapons/z-15.html</loc>
+    <loc>https://tarkraft.net/wiki/weapons/z-15.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapon-mods.html</loc>
+    <loc>https://tarkraft.net/wiki/weapon-mods.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapon-mods/sights.html</loc>
+    <loc>https://tarkraft.net/wiki/weapon-mods/sights.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapon-mods/magazines.html</loc>
+    <loc>https://tarkraft.net/wiki/weapon-mods/magazines.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapon-mods/muzzle.html</loc>
+    <loc>https://tarkraft.net/wiki/weapon-mods/muzzle.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapon-mods/handguards.html</loc>
+    <loc>https://tarkraft.net/wiki/weapon-mods/handguards.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapon-mods/foregrips.html</loc>
+    <loc>https://tarkraft.net/wiki/weapon-mods/foregrips.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapon-mods/stocks.html</loc>
+    <loc>https://tarkraft.net/wiki/weapon-mods/stocks.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapon-mods/pistol-grips.html</loc>
+    <loc>https://tarkraft.net/wiki/weapon-mods/pistol-grips.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapon-mods/stock-adapters.html</loc>
+    <loc>https://tarkraft.net/wiki/weapon-mods/stock-adapters.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapon-mods/mounts.html</loc>
+    <loc>https://tarkraft.net/wiki/weapon-mods/mounts.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapon-mods/dust-covers.html</loc>
+    <loc>https://tarkraft.net/wiki/weapon-mods/dust-covers.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/weapon-mods/barrels.html</loc>
+    <loc>https://tarkraft.net/wiki/weapon-mods/barrels.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/ammo.html</loc>
+    <loc>https://tarkraft.net/wiki/ammo.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/armor.html</loc>
+    <loc>https://tarkraft.net/wiki/armor.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/melee.html</loc>
+    <loc>https://tarkraft.net/wiki/melee.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/items.html</loc>
+    <loc>https://tarkraft.net/wiki/items.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/keys.html</loc>
+    <loc>https://tarkraft.net/wiki/keys.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/loot.html</loc>
+    <loc>https://tarkraft.net/wiki/loot.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/maps.html</loc>
+    <loc>https://tarkraft.net/wiki/maps.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/maps/factory.html</loc>
+    <loc>https://tarkraft.net/wiki/maps/factory.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/maps/woods.html</loc>
+    <loc>https://tarkraft.net/wiki/maps/woods.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/maps/shoreline.html</loc>
+    <loc>https://tarkraft.net/wiki/maps/shoreline.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/maps/interchange.html</loc>
+    <loc>https://tarkraft.net/wiki/maps/interchange.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/maps/reserve.html</loc>
+    <loc>https://tarkraft.net/wiki/maps/reserve.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/maps/streets.html</loc>
+    <loc>https://tarkraft.net/wiki/maps/streets.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/maps/sectorzero.html</loc>
+    <loc>https://tarkraft.net/wiki/maps/sectorzero.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/maps/chernarus.html</loc>
+    <loc>https://tarkraft.net/wiki/maps/chernarus.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/traders.html</loc>
+    <loc>https://tarkraft.net/wiki/traders.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/traders/prapor.html</loc>
+    <loc>https://tarkraft.net/wiki/traders/prapor.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/traders/therapist.html</loc>
+    <loc>https://tarkraft.net/wiki/traders/therapist.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/traders/fence.html</loc>
+    <loc>https://tarkraft.net/wiki/traders/fence.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/traders/skier.html</loc>
+    <loc>https://tarkraft.net/wiki/traders/skier.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/traders/peacekeeper.html</loc>
+    <loc>https://tarkraft.net/wiki/traders/peacekeeper.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/traders/mechanic.html</loc>
+    <loc>https://tarkraft.net/wiki/traders/mechanic.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/traders/ragman.html</loc>
+    <loc>https://tarkraft.net/wiki/traders/ragman.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/traders/jaeger.html</loc>
+    <loc>https://tarkraft.net/wiki/traders/jaeger.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/quests.html</loc>
+    <loc>https://tarkraft.net/wiki/quests.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/quests/prapor.html</loc>
+    <loc>https://tarkraft.net/wiki/quests/prapor.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/quests/therapist.html</loc>
+    <loc>https://tarkraft.net/wiki/quests/therapist.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/quests/fence.html</loc>
+    <loc>https://tarkraft.net/wiki/quests/fence.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/quests/skier.html</loc>
+    <loc>https://tarkraft.net/wiki/quests/skier.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/quests/peacekeeper.html</loc>
+    <loc>https://tarkraft.net/wiki/quests/peacekeeper.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/quests/mechanic.html</loc>
+    <loc>https://tarkraft.net/wiki/quests/mechanic.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/quests/ragman.html</loc>
+    <loc>https://tarkraft.net/wiki/quests/ragman.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/quests/jaeger.html</loc>
+    <loc>https://tarkraft.net/wiki/quests/jaeger.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiftingkill.github.io/escape-from-tarkraft/wiki/barters.html</loc>
+    <loc>https://tarkraft.net/wiki/barters.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>

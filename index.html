@@ -424,6 +424,13 @@
   .tags li { margin:0; background:var(--panel); border:1px solid var(--line); border-radius:999px; padding:3px 12px; font-size:14px; color:var(--dim); }
   footer { border-top:1px solid var(--line); padding:22px 0 40px; color:var(--dim); font-size:14px; }
   footer a { color:var(--dim); }
+  .dl-count { display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 10px; margin:14px 0 0; color:var(--dim); font-size:15px; }
+  .dl-count b { font-size:28px; line-height:1; color:var(--accent); font-variant-numeric:tabular-nums; letter-spacing:-.3px; }
+  .dl-count .live { display:inline-flex; align-items:center; gap:6px; font-size:12px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:#6fcf7f; }
+  .dl-count .live[hidden] { display:none; }
+  .dl-count .live::before { content:""; width:8px; height:8px; border-radius:50%; background:#3fb950; animation:dl-pulse 2s infinite; }
+  @keyframes dl-pulse { 0% { box-shadow:0 0 0 0 rgba(63,185,80,.55); } 70% { box-shadow:0 0 0 8px rgba(63,185,80,0); } 100% { box-shadow:0 0 0 0 rgba(63,185,80,0); } }
+  @media (prefers-reduced-motion:reduce) { .dl-count .live::before { animation:none; } }
   @media (max-width:760px) { h1 { font-size:32px; } header { flex-direction:column; align-items:flex-start; } .grid { grid-template-columns:1fr; } }
 </style>
 </head>
@@ -434,6 +441,7 @@
     <div>
       <h1>Escape From <span>Tarkraft</span></h1>
       <p class="lead">A Tarkov-style extraction shooter built inside Minecraft. Gear up with modern guns and armor plates, raid post-apocalyptic maps, fight players and AI for loot, and extract alive. If you die, you lose what you brought.</p>
+      <p class="dl-count"><b id="dl-total">100,000+</b> <span id="dl-label">downloads on Modrinth and CurseForge</span> <span class="live" id="dl-live" title="Modrinth updates every minute, CurseForge every 2 hours" hidden>Live</span></p>
     </div>
   </header>
 
@@ -631,6 +639,45 @@
     noStore();
     set('Download the launcher for Linux', d + 'EscapeFromTarkraft-linux-x64.tar.gz', 'Debian or Ubuntu? Get the .deb', d + 'EscapeFromTarkraft-linux-x64.deb');
   }
+})();
+</script>
+<script>
+// Live download counter: CurseForge + Modrinth totals from the `stats` branch (refreshed every
+// 2 hours by .github/workflows/stats.yml), with Modrinth re-read live every minute.
+// Without this script the header keeps the static "100,000+".
+(function () {
+  var total = document.getElementById('dl-total'), label = document.getElementById('dl-label'), live = document.getElementById('dl-live');
+  if (!total || !label || !live || !window.fetch || !window.Promise || !window.requestAnimationFrame) return;
+  var STATS = 'https://raw.githubusercontent.com/ShiftingKill/escape-from-tarkraft/stats/stats.json';
+  var MR = 'https://api.modrinth.com/v2/projects?ids=' + encodeURIComponent('["jSVtuptz","1sChEWTc"]');
+  var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var snap = null, mr = 0, shown = 100000, raf = 0;
+  function fmt(n) { return Math.round(n).toLocaleString('en-US'); }
+  function show(to) {
+    if (to === shown && total.textContent !== '100,000+') return;
+    cancelAnimationFrame(raf);
+    var from = shown, t0 = performance.now(), dur = still ? 0 : Math.min(1800, 500 + Math.abs(to - from) / 3);
+    shown = to;
+    (function step(t) {
+      var k = dur ? Math.min(1, Math.max(0, (t - t0) / dur)) : 1;
+      total.textContent = fmt(from + (to - from) * (1 - Math.pow(1 - k, 3)));
+      if (k < 1) raf = requestAnimationFrame(step);
+    })(t0);
+  }
+  function render() {
+    if (!snap) return;
+    var m = Math.max(mr, snap.modrinth || 0), c = snap.curseforge || 0;
+    show(m + c);
+    label.textContent = 'downloads · Modrinth ' + fmt(m) + ' · CurseForge ' + fmt(c);
+    live.hidden = false;
+  }
+  function json(u) { return fetch(u, { cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
+  function getSnap() { return json(STATS + '?t=' + Math.floor(Date.now() / 600000)).then(function (d) { if (d && d.total) snap = d; }); }
+  function getMr() { return json(MR).then(function (rows) { var s = 0; rows.forEach(function (r) { s += r.downloads || 0; }); if (s) mr = s; }); }
+  function quiet() {}
+  getSnap().then(function () { return getMr().catch(quiet); }).then(render, quiet);
+  setInterval(function () { if (!document.hidden) getMr().then(render, quiet); }, 60000);
+  setInterval(function () { if (!document.hidden) getSnap().then(render, quiet); }, 600000);
 })();
 </script>
 <script>

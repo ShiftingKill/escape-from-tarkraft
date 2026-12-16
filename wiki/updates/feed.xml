@@ -1,0 +1,672 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+  <title>Escape From Tarkraft patch notes</title>
+  <link>https://tarkraft.net/wiki/updates.html</link>
+  <atom:link href="https://tarkraft.net/wiki/updates/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Every update to Escape From Tarkraft, the free Tarkov-style extraction shooter for Minecraft Java Edition.</description>
+  <language>en</language>
+  <lastBuildDate>Tue, 15 Dec 2026 18:13:03 +0000</lastBuildDate>
+  <image><url>https://tarkraft.net/img/favicon-192.png</url><title>Escape From Tarkraft patch notes</title><link>https://tarkraft.net/wiki/updates.html</link></image>
+  <item>
+    <title>Release 72: Minor Fixes</title>
+    <link>https://tarkraft.net/wiki/updates/release-72.html</link>
+    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-72.html</guid>
+    <pubDate>Tue, 15 Dec 2026 18:13:03 +0000</pubDate>
+    <description>Small fixes and polish.</description>
+    <content:encoded><![CDATA[<p>Small fixes and polish.</p>
+<ul>
+<li>Fixed flickering where the hideout floor wiring runs under the carpet.</li>
+<li>The crate under the Christmas tree now has its drawers on one side only.</li>
+<li>Minor bug fixes.</li>
+</ul>]]></content:encoded>
+  </item>
+  <item>
+    <title>Release 71: Winter Event and Christmas Update</title>
+    <link>https://tarkraft.net/wiki/updates/release-71.html</link>
+    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-71.html</guid>
+    <pubDate>Tue, 15 Dec 2026 13:37:41 +0000</pubDate>
+    <description>Snow falls in every raid, presents drop from the sky, Santa walks the maps and you can build a Christmas tree in your hideout. The hideout gets a new HIDEOUT tab with an overhead view, bosses get new two-handed melee animations, and AI now loots player bodies. Your inventory gains group selection, group moves and sorting by your own priorities.</description>
+    <content:encoded><![CDATA[<p>Snow falls in every raid, presents drop from the sky, Santa walks the maps and you can build a Christmas tree in your hideout. The hideout gets a new HIDEOUT tab with an overhead view, bosses get new two-handed melee animations, and AI now loots player bodies. Your inventory gains group selection, group moves and sorting by your own priorities.</p>
+<p>This update adds new client and server features: update the mod before joining.</p>
+<h2>Winter Event (December 1 to January 1)</h2>
+<ul>
+<li><strong>Snow in every raid:</strong> snow builds up on the ground over the raid, and on Woods the lakes freeze over so you can walk across them. Grass and leaves follow the season; set Seasons to Off in Tarkraft Settings to keep them green.</li>
+<li><strong>Presents:</strong> in about half of winter raids you hear sleigh bells and presents are dropped on open ground. Walk up to one and press F to unwrap it. Bigger boxes hold more.</li>
+<li><strong>Santa:</strong> Santa can turn up in any winter raid. He is friendly: he walks up to players, hands over a gift and moves on. The nicer you are, the better the gift: new players, players with good Scav karma and players who have not been killing much get the best ones. AI enemies leave him alone.</li>
+<li><strong>The naughty list:</strong> hurt Santa and he fights back with an axe, throws flaming vodka bottles when badly hurt and calls up snow soldiers with AKs. You stay on the list for your next 3 winter raids, or 5 if you kill him.</li>
+<li><strong>Christmas tree (December 15 to 24):</strong> build a tree next to the bitcoin farm through 13 event tasks in a new LIMITED group in the QUESTS tab. Jaeger brings the tree, Mechanic adds the lights, then you choose Prapor, Therapist or Skier for the ornaments and the star. The choice is final.</li>
+<li><strong>Christmas Day:</strong> from December 25, Santa leaves presents under every tree, filled from the loot of the trader you helped. Less progress, or being on the naughty list, means more coal.</li>
+<li><strong>Rewards you keep:</strong> finish the tree to keep a Christmas Tree hideout decoration and the Santa Hat cosmetic, shown in the new Event section of the store. They are never sold.</li>
+<li><strong>Fly agaric mushrooms:</strong> red mushrooms grow in winter raids. Eating one starts a 5-minute trip with hallucinated snow soldiers that only you can see. /tarktrip strength 0-100 turns the screen effect down.</li>
+<li>When the event ends on January 2, unopened presents are mailed to Ragman's inbox.</li>
+</ul>
+<h2>Hideout</h2>
+<ul>
+<li><strong>HIDEOUT tab:</strong> a new page lists your hideout modules, with an OVERHEAD VIEW to look over your hideout from above and place decorations.</li>
+<li><strong>Lights:</strong> hideout lamps now light up from their bulbs and fade on and off with power. Light or snuff candles from the hideout, saved per server.</li>
+<li>New power wiring between the generator, farm, ventilation and tree.</li>
+</ul>
+<h2>AI and Bosses</h2>
+<ul>
+<li><strong>New boss melee animations:</strong> the Factory boss's sledgehammer swings, crush, punch, twirl and show-off are redone as real two-handed tool work: the crush goes over the shoulder and lands on the hammer face. the Streets boss's baton is now a two-handed riot push.</li>
+<li><strong>the Factory boss taunts and hunts:</strong> when he spots you at range he usually shows off with his hammer, then sprints at you. Shooting him cancels the show-off. After a kill he shows off over the body and guards it for up to a minute, attacking anyone he sees.</li>
+<li><strong>AI loots bodies:</strong> scavs and PMC AI now walk up to dead players' bodies and take a few items: scavs prefer money, meds and food, PMCs prefer guns, ammo and meds. They never take more than half a body's items, and never the dogtag, backpacks, cases, quest items or insured items. Kill them to get it back.</li>
+</ul>
+<h2>Inventory and Stash</h2>
+<ul>
+<li><strong>Select several items:</strong> drag a box from an empty cell, or hold Left Ctrl and drag from anywhere (add Shift to add to the selection). A plain Ctrl + click is still a quick move. Works in your inventory, hotbar, stash, loot and every open window.</li>
+<li><strong>Group moves:</strong> drag a selection to move it all at once. A preview shows where each item lands: green fits, amber goes to another free cell, red is blocked. The Group Drop setting chooses Fill Available or Must Fit.</li>
+<li>Right click a selected item for <strong>Sort Selection</strong>, <strong>Move to Inventory</strong>, <strong>Move to Stash</strong> or <strong>Clear Selection</strong>.</li>
+<li><strong>Sort Priority:</strong> choose the category order used by every sort in Tarkraft Settings, Inventory, Sort Priority. Every container window (junkbox, backpacks, cases, sorting table) now has its own sort button.</li>
+<li>Worn gear slots now work while your stash is open.</li>
+<li>Fixed an item held on the cursor being dropped on the ground when closing the stash with a full inventory. It now goes into your inventory, stash or sorting table.</li>
+</ul>
+<h2>Combat, Effects and Sound</h2>
+<ul>
+<li><strong>Hit effects:</strong> armour hits now show a glowing armour orb instead of the old flat sprite, and hits draw blood puffs.</li>
+<li><strong>Blood on screen:</strong> blood at the screen edges now follows your limb health and shows the direction of hits. It can be turned off in settings.</li>
+<li><strong>Blood pools:</strong> bodies now bleed pools onto the ground that dry over time.</li>
+<li><strong>Molotov fire rewrite:</strong> fire spreads across the floor, burns limbs, can be put out with smoke and is shown to players who join late.</li>
+<li><strong>Gun sound audit:</strong> reloads and shots re-levelled, suppressed sounds only with a suppressor and per calibre, hearing range by calibre, and shots sound different in front of and behind the muzzle.</li>
+<li><strong>Camera recoil</strong> now feels the same at any frame rate.</li>
+<li><strong>Elbows and knees:</strong> player arms and legs now bend slightly at the joints when walking, crouching, holding a gun or riding. Toggle and strength in Tarkraft Settings, Player Model.</li>
+<li>Third-person recoil on player bodies.</li>
+<li>The hatchet is now held with the blade upright in third person.</li>
+</ul>]]></content:encoded>
+  </item>
+  <item>
+    <title>Release 70: Stash Overhaul and Fair Play Update</title>
+    <link>https://tarkraft.net/wiki/updates/release-70.html</link>
+    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-70.html</guid>
+    <pubDate>Mon, 14 Dec 2026 10:18:52 +0000</pubDate>
+    <description>Open several backpacks and cases at once, filter and sort your stash by category, and lay out your loot on the new sorting table. In raids, other players are now only sent to you when you can actually see them, which shuts down wallhacks, ESP and radar mods. AI fights back at any range and keeps pushing through the whole raid.</description>
+    <content:encoded><![CDATA[<p>Open several backpacks and cases at once, filter and sort your stash by category, and lay out your loot on the new sorting table. In raids, other players are now only sent to you when you can actually see them, which shuts down wallhacks, ESP and radar mods. AI fights back at any range and keeps pushing through the whole raid.</p>
+<p>This update changes how the client and server talk about containers: update the mod before joining.</p>
+<h2>Stash and Containers</h2>
+<ul>
+<li><strong>Several windows at once:</strong> open up to six backpacks, cases and the sorting table at the same time. Drag a window by its title, click the title to collapse it, and close it with X. Clicking a window brings it to the front.</li>
+<li>Open a backpack or case by double-clicking it, or right click it and choose Open. Backpacks open from your inventory, your stash, loot and other windows; cases open from your inventory and your stash.</li>
+<li><strong>Drag and drop</strong> items between windows, your stash, your inventory and your pouch.</li>
+<li><strong>Ctrl + click</strong> sends an item from a backpack or case to your stash, and from your stash to you: a gun goes to a free hotbar slot and a backpack is put on if you are not wearing one.</li>
+<li><strong>Alt + click</strong> equips an item from anywhere. If the slot is taken, the two items swap: guns swap with the gun in your hand, backpacks with the one you wear, and armour by slot.</li>
+<li><strong>Scav junkbox:</strong> now opens a 14x14 grid and takes up a 3x3 block in your stash. It holds anything except guns, backpacks and other cases. Items already inside keep their places. Sold by Therapist.</li>
+<li>The <strong>Ammunition case</strong> (Prapor) only takes ammunition, and the <strong>Medicine case</strong> (Therapist) only takes medical items.</li>
+<li><strong>Categories:</strong> buttons under the stash grid filter it to Weapons, Weapon parts, Ammo, Gear, Backpacks &amp; containers, Meds, Provisions, Keys, Barter &amp; valuables, Info or Special. Everything else is dimmed. All shows everything again.</li>
+<li><strong>Sort:</strong> the SORT button arranges your whole stash by category, then by name.</li>
+<li><strong>Sorting table:</strong> the SORTING TABLE button opens a 10x6 table to lay items out while you organise. When you close your stash, everything on the table goes back into free stash space. If your stash is full, what does not fit is dropped at your feet in your hideout with a warning, so pick it up straight away.</li>
+<li>Logging out, dying or teleporting with items on the table never drops them: they go into your stash, or stay on the table if there is no room.</li>
+<li>Items left on the ground in hideouts are now cleaned up: sorting table drops after 10 minutes, other items after about 15 minutes.</li>
+</ul>
+<h2>Fair Play</h2>
+<ul>
+<li><strong>Players only appear when you can see them:</strong> in raids the server only sends you other players and AI that are in your line of sight. Walls, closed doors, buildings, terrain and solid props such as shipping containers block sight. Glass, fences, leaves and helicopter windows do not.</li>
+<li>Squad members and anyone within 4 metres always show.</li>
+<li><strong>Wallhacks, ESP and radar mods no longer work:</strong> a player who is not sent to you cannot be drawn. Minimap mods such as Xaero's no longer show other players at all.</li>
+<li><strong>Fair peeks:</strong> a player stepping around a corner is sent a moment early, based on their movement and your ping, and stays visible for a short time after ducking out of sight.</li>
+<li>Gunshots, tracers, muzzle flashes and stance changes now only reach players close enough to see or hear them, instead of the whole raid.</li>
+<li>In raids, the player list (Tab) only shows players you can currently see.</li>
+</ul>
+<h2>AI</h2>
+<ul>
+<li><strong>AI fights back at any range:</strong> bosses, guards, PMCs and scavs that are shot or nearly hit now turn on the shooter, even from hundreds of metres away. AI with a scope returns fire, less accurately the further away you are. Others take cover or move up on you.</li>
+<li><strong>No tag-teaming bosses:</strong> AI commits to one target, usually whoever attacked first or carries the most gear, and only switches when it loses sight of them or someone else becomes a clearly bigger threat. Boss guards focus fire together, with one guard covering a second attacker.</li>
+<li><strong>Fight or flight:</strong> AI weighs your gear, health and numbers against its own and decides whether to push, hold or retreat.</li>
+<li><strong>PMC difficulty matches the raid:</strong> PMC squads now range from rookie to elite in gear, aim and reaction time, based on the levels of the players in the raid. Lower level players meet easier PMCs.</li>
+<li><strong>PMCs keep moving:</strong> PMCs travel between points of interest towards an extract, hunt players by sound and last known position, and leave through an extract late in the raid.</li>
+<li>PMCs no longer sit in one spot for the rest of the raid. They now hear gunfire, keep fighting instead of stopping for a long heal, do not give up after losing sight of you for a few seconds, and no longer freeze when their path gets stuck.</li>
+</ul>
+<h2>Hideout and Hub</h2>
+<ul>
+<li><strong>Faster first hideout:</strong> hideouts are now prepared ahead of time, so new players go straight into a ready hideout instead of waiting for one to be built. This also fixes a server crash that could happen while a new hideout was being built.</li>
+<li>New players now spawn straight into the hub.</li>
+<li>You no longer take limb or armour damage in your hideout or in the hub.</li>
+<li>Players stay inside their own hideout plot, or the host's plot while visiting.</li>
+<li>Your health shows as full in the hub. Your real limb health comes back when you leave the hub.</li>
+</ul>
+<h2>Fixes and Server</h2>
+<ul>
+<li>Fixed some sounds not being heard by everyone when one player was in another world.</li>
+<li>Your progress (stash, inventory, quests, levels, skills and TarkCoins) is now backed up automatically every 6 hours.</li>
+</ul>]]></content:encoded>
+  </item>
+  <item>
+    <title>Release 69: Long Range Combat and Instant Terrain Update</title>
+    <link>https://tarkraft.net/wiki/updates/release-69.html</link>
+    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-69.html</guid>
+    <pubDate>Fri, 11 Dec 2026 10:06:34 +0000</pubDate>
+    <description>Fights can now happen at up to 1,000 metres: you can see other players across open ground, and your bullets reach them. Terrain loads far faster and no longer leaves holes, especially on Chernarus.</description>
+    <content:encoded><![CDATA[<p>Fights can now happen at up to 1,000 metres: you can see other players across open ground, and your bullets reach them. Terrain loads far faster and no longer leaves holes, especially on Chernarus.</p>
+<h2>Long Range Combat</h2>
+<ul>
+<li><strong>See players up to 1,000 m away:</strong> other players, bosses and PMC AI now show at long range, with their real skin, armour and gun, including through scopes. Before, players disappeared past about 128 blocks.</li>
+<li><strong>No wallhacks:</strong> a far player is only shown when you have a clear line of sight to them. Hills, buildings, vehicles and thick bushes hide them. They stay visible for a moment after ducking out of sight.</li>
+<li><strong>Gunshots give you away:</strong> firing an unsuppressed weapon briefly reveals you to players in front of you or looking your way, and they see your muzzle flash at range. Suppressed weapons only reveal you up close.</li>
+<li><strong>Long range hits:</strong> bullets now keep flying across the whole map and register hits and kills at long range. Hills and terrain stop them.</li>
+<li>Hip-fire shots now travel out to your gun's full range instead of stopping early.</li>
+</ul>
+<h2>Terrain and Graphics</h2>
+<ul>
+<li><strong>No more holes:</strong> the area around you is always covered while the map loads. Right after spawning, teleporting or flying high, the ground fills in at once instead of showing empty sky.</li>
+<li><strong>Chernarus loads instantly:</strong> terrain around you on Chernarus appears in full detail straight from the map files on your PC, then hands over to the live server terrain without flicker. Until it does, chests, signs and fence connections pop in a moment later.</li>
+<li><strong>Chernarus horizon:</strong> the whole of Chernarus now shows out to the horizon, and its lights glow in the distance at night. The first time you load Chernarus after this update, the horizon and distant lights take a few minutes to build in the background.</li>
+<li><strong>Faster distant terrain on every map:</strong> far terrain builds much faster and fills in ahead of you in the direction you are moving. Once you have visited an area, it loads instantly next time. While you stand still, terrain around you is prepared in the background.</li>
+<li><strong>Faster nearby terrain:</strong> Interchange, Shoreline and Sector Zero load the area around you faster from the second visit on.</li>
+<li><strong>Matching colours:</strong> distant grass is now the same green as nearby grass, and distant water matches nearby water and fades into the fog. No more grey meadows, dark band on the horizon or pink sea.</li>
+<li><strong>No more gap at the edge:</strong> the empty ring between nearby terrain and distant terrain is gone, and so is the smooth blurry band that sometimes replaced it.</li>
+<li><strong>Helicopter shadows:</strong> shadows inside a moving helicopter no longer jitter.</li>
+<li>Sun shadows now fade out gently in a circle instead of ending in a visible edge when seen from the air.</li>
+<li>Distant terrain is cached on your PC next to each map. It can take up to a few hundred MB per map, or more on Chernarus the more of it you explore. It is safe to delete and rebuilds itself.</li>
+</ul>]]></content:encoded>
+  </item>
+  <item>
+    <title>Release 68: Long Range Graphics and Hub Leaderboards Update</title>
+    <link>https://tarkraft.net/wiki/updates/release-68.html</link>
+    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-68.html</guid>
+    <pubDate>Fri, 11 Dec 2026 05:59:45 +0000</pubDate>
+    <description>The world now reaches all the way to the horizon, lights up at night in the distance, and shadows move smoothly. The hub gets new top 10 leaderboards, and squads move into the inventory.</description>
+    <content:encoded><![CDATA[<p>The world now reaches all the way to the horizon, lights up at night in the distance, and shadows move smoothly. The hub gets new top 10 leaderboards, and squads move into the inventory.</p>
+<h2>Graphics</h2>
+<ul>
+<li><strong>Long range terrain:</strong> the map now draws far past your render distance, in layers that blend smoothly into each other, all the way out to the horizon. Distant trees use new low-detail stand-ins, and far terrain matches the time of day.</li>
+<li><strong>Distant lights:</strong> lamps, floodlights and other light sources glow in the distance at night, so lit areas like the airfield can be seen from far away. They fade in at dusk and are gone in daylight.</li>
+<li><strong>Distant props:</strong> past the model distance, world models fade into a simple shape of the same colours instead of popping out, then fade out further away.</li>
+<li><strong>Smooth shadows:</strong> shadows no longer stutter and shake as the sun moves, and no longer jump around noon.</li>
+<li>Shadows no longer cover roads and grass in thin stripes when the sun is low, and no longer stop in a straight line on one side. They now fade out gently at the edge of their range.</li>
+<li><strong>No more dark band:</strong> preloaded parts of the map are now lit from the start, so far terrain no longer shows a dark, unlit band that slowly moves outward. The gap at the edge of the loaded area is gone too.</li>
+<li><strong>World models behind glass:</strong> props no longer disappear when you look at them through iron bars, glass, glass panes, leaves or fences. Large models no longer vanish at the edge of the screen.</li>
+<li>Props hidden behind a wall still cast their shadows.</li>
+<li>Construction vehicles (bulldozer, excavator, dump truck, cement truck, road roller, paver and tractors) no longer flicker or show striped patterns on their panels and stripes.</li>
+<li>Distant terrain no longer shows the invisible barrier wall around the map edge as a grey wall.</li>
+<li>Small clutter now fades out with distance based on its size, while buildings, vehicles and other large models stay visible out to the full model distance.</li>
+</ul>
+<h2>Tarkraft Settings</h2>
+<ul>
+<li>Open Tarkraft Settings from the new gear button in the bottom right corner of the inventory.</li>
+<li><strong>Graphics presets:</strong> Potato, Low, Medium, High and Ultra set every graphics option at once, including the new distance, distant light and prop settings.</li>
+<li><strong>Your own presets:</strong> save your settings under a name, then apply, rename or delete them later. The header shows which preset you are using, or Custom.</li>
+<li>The <strong>Model Render Distance</strong> slider moved here from Video Settings, and it is now saved between launches.</li>
+<li>New options: prop stand-ins and their distance, the fade between them, distant lights with their count and brightness, and a Small Model Cut-off.</li>
+</ul>
+<h2>Hub</h2>
+<ul>
+<li><strong>New leaderboards:</strong> Highest Level, Most PMC Kills and Friendliest Scav, each showing the top 10, next to the Aim Training board in the middle of the street. The old Top 5 kill board is now Most PMC Kills.</li>
+<li>The floating Escape From Tarkraft sign is redesigned and moved closer to spawn.</li>
+<li>Hub boards no longer disappear when another player logs in.</li>
+</ul>
+<h2>Squads and Social</h2>
+<ul>
+<li><strong>Squad panel:</strong> your squad now sits in the bottom left of the inventory as SQUAD with the member count. Click it to open the list of every member, and click a member for options.</li>
+<li>Create a squad, invite, accept, decline, leave, kick and promote from the Friends and Clan screen. /squad still works.</li>
+</ul>
+<h2>Inventory and Stash</h2>
+<ul>
+<li><strong>Backpacks in your stash</strong> can be opened in a panel: double-click a backpack, or right click it and choose Open.</li>
+<li><strong>Quick moves:</strong> Ctrl, Shift and Alt clicks move items quickly between your stash, inventory and open backpacks. The server checks every move.</li>
+<li>Weapons can be quick moved into any free hotbar slot.</li>
+</ul>
+<h2>Hideout</h2>
+<ul>
+<li><strong>Upgrade from your stash:</strong> module upgrades open a picker that takes the required items straight from your stash.</li>
+<li>The Bitcoin Farm shows each graphics card you install.</li>
+</ul>
+<h2>Raids</h2>
+<ul>
+<li><strong>AI:</strong> scavs and AI PMCs now take limb damage, bleed, heal with real medical items, carry real magazines and reload. In a fight they take cover, peek, strafe, retreat and hide.</li>
+<li><strong>Raid queue:</strong> queued players can vote to start a raid early with a clickable vote in chat (/votestart).</li>
+<li>Playing as a Scav no longer changes your PMC's limb health.</li>
+<li><strong>Grenades:</strong> a short cooldown between throws, and they are thrown from the main hand only.</li>
+</ul>
+<h2>Discord</h2>
+<ul>
+<li>The #raid-queue channel shows a live board of the raid queue.</li>
+<li>Fence now reports where the Goons were last seen, and when.</li>
+</ul>
+<h2>Other Changes</h2>
+<ul>
+<li>The sprint stamina bar now appears when it is getting low, and turns amber.</li>
+<li>Chat is now available from level 1.</li>
+<li>Players with the mod no longer see the "Do you have the EFT Mod?" bar.</li>
+<li>The mod has its own icon in the Minecraft mods list.</li>
+</ul>]]></content:encoded>
+  </item>
+  <item>
+    <title>Release 67: Proximity Voice Chat and Smarter AI Update</title>
+    <link>https://tarkraft.net/wiki/updates/release-67.html</link>
+    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-67.html</guid>
+    <pubDate>Wed, 09 Dec 2026 10:40:14 +0000</pubDate>
+    <description>Talk to the players around you with built-in proximity voice chat, and watch out: scavs and bosses can now hear you too.</description>
+    <content:encoded><![CDATA[<p>Talk to the players around you with built-in proximity voice chat, and watch out: scavs and bosses can now hear you too.</p>
+<h2>Proximity Voice Chat</h2>
+<ul>
+<li>New <strong>Voice Chat</strong> section in Tarkraft Settings. It is <strong>off by default</strong>, and the microphone is never touched until you turn it on.</li>
+<li>Voices come from the speaker's position in the world, get quieter with distance and are muffled through walls.</li>
+<li>Three ranges: <strong>whisper</strong>, <strong>normal</strong> and <strong>yell</strong>. Press <strong>;</strong> to switch. Yelling carries further but is not louder.</li>
+<li><strong>Ear protection:</strong> every voice you hear is levelled and capped before it plays, so nobody can blast your ears. Loud microphones are turned down automatically.</li>
+<li>Nothing about voice chat sits on your screen: a small mic icon fades in only while you are talking. Connection status lives in the settings.</li>
+<li>Talk modes: <strong>Push to Talk</strong> (hold <strong>K</strong>, also works with the inventory open), <strong>Voice Activation</strong>, or <strong>Listen Only</strong> (hear others with your microphone off).</li>
+<li>Choose your microphone, voice volume, mic gain and activation level, with a mic test and level meter.</li>
+<li>Your voice goes through the server, never directly to other players, so nobody can see your IP address.</li>
+<li><strong>Bluetooth headsets:</strong> using AirPods or another Bluetooth headset's microphone switches the headset to call mode and makes all game audio sound like a phone call. The Automatic microphone setting now uses your computer's own microphone instead, and Listen Only keeps full audio quality.</li>
+<li>In raids, other players show up as "PMC 3" or "Scav 1" while they talk. Squad mates keep their names.</li>
+</ul>
+<h2>Muting</h2>
+<ul>
+<li><strong>Tab list:</strong> icons next to each name show who has voice chat on, who is talking, who you muted, and who is muted by staff (in italics). In raids, only your own talking is shown.</li>
+<li><strong>Hold the tab list key (=) and right click</strong> (a two-finger click or ctrl + click on a Mac) to free the mouse, then click the speaker next to a name to mute or unmute that player for you. Let go of the key to close it.</li>
+<li>Staff also get a mute-for-everyone button next to each name there.</li>
+<li><strong>F menu</strong> in the hideout: Mute voice / Unmute voice.</li>
+<li>In raids, where voices show as "PMC 3", open any screen (such as your inventory) and click a voice in the list on the right to mute it.</li>
+<li>Your mutes are saved, and Unmute All is in the settings.</li>
+</ul>
+<h2>Key Bindings</h2>
+<ul>
+<li><strong>P</strong> opens Friends and Clan. The Minecraft Social Interactions screen no longer uses P; mute players from the tab list instead.</li>
+<li>The <strong>player list (tab list)</strong> key now defaults to <strong>=</strong>. If yours was on J, it moves to = once, unless = is taken.</li>
+<li>Mod keys no longer clash with Minecraft by default. Minecraft's Advancements (L) and Quick Actions (G) keys are unbound once if they were still on their defaults, since L is the laser and G is drop.</li>
+<li>F3 debug combos that share a key with a Tarkraft key (for example F3+P and F3+G) are unbound once, so Controls no longer shows them as conflicts.</li>
+</ul>
+<h2>AI</h2>
+<ul>
+<li><strong>Scavs and bosses can hear you:</strong> gunshots, explosions, footsteps (sprinting is loud, crouching is nearly silent), hard landings, wading, doors, reloading, looting, healing, and voice chat. Walls muffle what they hear.</li>
+<li>Hearing never gives your position away outright. They turn toward the noise and come to look, and they still have to see you before they shoot. Scavs search harder for a while after hearing something.</li>
+<li>Sniper scavs stay on their post but turn to watch where a noise came from.</li>
+<li>NPCs no longer walk in circles on rails, slabs, debris and small props, and they get unstuck faster.</li>
+<li>the Interchange boss, the Factory boss and the Streets boss patrol and investigate noises when they have no target, instead of wandering in circles.</li>
+<li>the Factory boss and the Streets boss can no longer lock onto you through walls.</li>
+<li>AI PMCs find routes around buildings and rivers on long trips across a map instead of giving up.</li>
+<li>NPCs no longer look at players they cannot see.</li>
+</ul>
+<h2>the Factory boss</h2>
+<ul>
+<li>the Factory boss's sledgehammer now damages AI PMCs (it did nothing before), and they fight back.</li>
+<li>He mixes his swings, jabs, windmill and overhead smash instead of opening almost every fight with a rush.</li>
+<li>The sledgehammer sits lower in the hands and is turned so a hammer face leads the strike instead of the side. This also changes how other players see a held sledgehammer.</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li><strong>Hideout gym:</strong> after smashing through the wall, the doorway no longer stays solid. The same fix applies to any hideout upgrade that changes what is in the room.</li>
+<li><strong>Bench press:</strong> each rep now takes a mouse click (a trackpad tap works) as well as Space, timed at the moment you click. Before, only Space counted, so clicking always failed.</li>
+<li>The bench press is harder: the ring speeds up as it closes and thins to a single line at the gold mark, and the timing window tightens with every rep. The rings are now drawn as true circles, and the camera views the lift head-on from the front of the rack.</li>
+<li>Floor litter patches no longer show long grey strips along their edges.</li>
+<li>The gym room has more in it: plate stacks by the rack, a floor mat, litter, trash and rubble. The rack's posts now stand above the top frame, and a set of red, green and orange resistance bands is draped over each of its top side bars.</li>
+<li><strong>Power rack:</strong> the bar now sits on J-hooks inside the back of the rack, the bench faces the other way, and each rep follows a natural arc: up off the hooks, out over the shoulders, down to the chest and back. The safeties run through the rack's holes, held by pins, and catch the bar at the bottom.</li>
+<li>Footsteps now play when you or other players walk on world models such as vehicles, containers, debris and rails.</li>
+<li>Trades can no longer be requested or started with a player who is in a raid, queued for one, or playing as a Scav. Before this, a trade request sent in the hideout could still be accepted after the other player had deployed.</li>
+<li>Squad invites can no longer be sent to players who are in a raid.</li>
+<li><strong>Chernarus:</strong> disconnecting now leaves a body double holding your gear, like on the other maps, and reconnecting in time puts you back where you were.</li>
+</ul>]]></content:encoded>
+  </item>
+  <item>
+    <title>Release 66: Helicopters, Clans and Hideout Gym Update</title>
+    <link>https://tarkraft.net/wiki/updates/release-66.html</link>
+    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-66.html</guid>
+    <pubDate>Wed, 09 Dec 2026 05:49:07 +0000</pubDate>
+    <description>Fly helicopters over the raid maps, mount a .50 cal on Interchange, train in your own hideout gym, and show your clan tag in chat.</description>
+    <content:encoded><![CDATA[<p>Fly helicopters over the raid maps, mount a .50 cal on Interchange, train in your own hideout gym, and show your clan tag in chat.</p>
+<h2>Helicopters</h2>
+<ul>
+<li>Three flyable helicopters: the <strong>Mi-2</strong>, the <strong>Mi-8</strong> and the <strong>Mi-8AMTSh</strong>, with spinning main and tail rotors and a flight HUD.</li>
+<li>The Mi-2 turns up rarely at airfields. The Mi-8s land on open ground on Shoreline, Woods and Interchange.</li>
+<li>Look at a helicopter and press <strong>F</strong> to open its menu: fly, ride or open the cargo hold. Aim at the cockpit to fly and at the cabin to ride. Scroll or use the arrow keys to choose, and press F to confirm. Only the pilot seat can fly.</li>
+<li>Passengers sit in real seats: a co-pilot and a rear bench in the Mi-2, eight seats in the Mi-8s. Every player sees who sits where.</li>
+<li>From a seat, your view and body turn, pitch and bank with the cabin. Hold <strong>SHIFT</strong> until the bar fills to get out.</li>
+<li>The cabins are hollow, with seats, a dash and glass you can see through. The Mi-8's cabin fans run while the engine does.</li>
+<li>Every helicopter has a cargo hold with some loot inside: three rows on the Mi-2 and six rows on the Mi-8s. Wrecks can be searched too.</li>
+<li>Helicopters take bullet damage, catch fire, trail smoke and crash. A wreck sends up a tall column of smoke you can see from far away.</li>
+<li>New <strong>Enhanced Helicopter</strong> setting: ray-marched smoke trails and fire glow.</li>
+</ul>
+<h2>Mounted M2 .50 Cal</h2>
+<ul>
+<li>A mounted M2 Browning stands on Interchange. Steer it with the mouse; the camera follows when you reach the edge.</li>
+<li>100 rounds of real 12.7x99 per raid, with spent brass ejected.</li>
+<li>Aiming down the iron sights lines up with where the rounds land.</li>
+</ul>
+<h2>Hideout</h2>
+<ul>
+<li><strong>Gym:</strong> break through the cracked wall with a sledgehammer and pay to build a gym room into your hideout. The bench press is a timing minigame with an overhead camera, and every set trains the new <strong>Strength</strong> skill.</li>
+<li><strong>Security PC</strong> behind the white door, with three upgrade levels: a Friends Only lockdown, a Red Alert mode, a camera log and a button to kick every visitor.</li>
+<li><strong>Cosmetics</strong> in a new Store tab: BEAR and USEC uniforms (the standard ones are free) and Atomic Defense masks. Owned for good, with equip, take off and show or hide options.</li>
+<li>The the Factory boss statue has been known to move when nobody is looking.</li>
+</ul>
+<h2>Clans and Social</h2>
+<ul>
+<li>Clans now have a 2 to 4 letter <strong>tag</strong>, set when you start a clan. The leader can change it from the clan screen or with /clan tag.</li>
+<li>The tag shows in public chat and in the tab list, for example: [30] [EPIC] [Mythic] Name.</li>
+<li>Clan chat lines are blue and start with [CLAN]. The [CLAN] label shows in the chat box while you type, in place of the old on-screen notice.</li>
+<li>Every clan member can invite players to the clan.</li>
+<li>New <strong>HIDEOUT</strong> button to invite online friends and clan mates to your hideout.</li>
+<li>Name boxes suggest online players as you type. Press TAB, use the arrow keys or click to pick one.</li>
+</ul>
+<h2>Weapons and Gear</h2>
+<ul>
+<li><strong>Gun presets:</strong> save the build on your bench and rebuild it from loose parts in one click. Presets you already have built are marked as built.</li>
+<li><strong>Bayonets:</strong> fit the 6Kh5 on 19 rifles and press <strong>V</strong> to stab.</li>
+<li><strong>Melee:</strong> the Drive hatchet and the Fierce Blow sledgehammer, held in both hands. the Factory boss carries the sledgehammer and may drop it, and both are rare finds.</li>
+<li><strong>Smoke grenades</strong> now throw a real can that trails smoke and fills the area with a volumetric cloud. A new Smoke setting chooses Ray-Marched or Fast.</li>
+<li><strong>Legendary storage cases:</strong> ammo case, medicine case and scav junkbox. Their contents stay inside the item.</li>
+<li>The AHF1-M stim has its own auto-injector model and can be used straight from your hand.</li>
+<li>New skill <strong>Recoil Management:</strong> every round fired in raids trains it, for up to 20% less recoil at elite.</li>
+<li>The FLIR RS-32 readout now shows the live magnification as you zoom.</li>
+</ul>
+<h2>Raids</h2>
+<ul>
+<li><strong>Shoreline room keys:</strong> 45 resort room keys. Locked rooms keep their loot until the key opens the door.</li>
+<li>New quest pickup: the <strong>Pilot's Note</strong> at the Woods plane crash, for players on the Jaeger task Crash Site.</li>
+<li>Some scavs now carry backpacks, with loot inside.</li>
+<li>Hits leave blood on the ground and walls, and a bleeding player leaves bloody footprints.</li>
+<li><strong>Bushes</strong> you can walk through. They sway and rustle as players move through them, and slow you slightly.</li>
+<li>Grass and leaves vary in colour across the raid maps again.</li>
+<li><strong>Ambience:</strong> each map has its own background sound, muffled under roofs. Shoreline has sea sounds near the water. The hideout background hum has been removed, and all map sounds are kept soft and level.</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li>Clicking a hideout INTERACT prompt now always works, including on doors at sharp angles.</li>
+<li>Trader slot highlights are drawn inside the slot.</li>
+<li>Store masks now face the viewer.</li>
+<li>Knives and bayonets were drawn mirrored in the hand.</li>
+<li>Y mode no longer shows stray slots without a gun.</li>
+<li>The chat line keeps the keyboard while open.</li>
+<li>Disbanding a clan now asks you to type its name.</li>
+</ul>]]></content:encoded>
+  </item>
+  <item>
+    <title>Release 65: Aim Training, Tripwires and Lighting Update</title>
+    <link>https://tarkraft.net/wiki/updates/release-65.html</link>
+    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-65.html</guid>
+    <pubDate>Tue, 08 Dec 2026 09:44:24 +0000</pubDate>
+    <description>Sharpen your aim between raids, rig tripwire mines, light the way with glowsticks, and see through a proper thermal picture on the FLIR RS-32.</description>
+    <content:encoded><![CDATA[<p>Sharpen your aim between raids, rig tripwire mines, light the way with glowsticks, and see through a proper thermal picture on the FLIR RS-32.</p>
+<h2>Aim Training</h2>
+<ul>
+<li>New <strong>Aim Training</strong> mode, opened from the compass in the hub. It takes the place that used to read "Arena Coming Soon".</li>
+<li>Solo levels, Ring and Ruins: hold your spot and turn to meet waves of zombies walking in from every side. One hit drops each zombie.</li>
+<li>From wave 2, armed operatives lean out of cover and shoot back. Their first round is always a warning shot over your head, so you have a moment to react. Being hit costs a life, not health.</li>
+<li>Co-op level, Outpost: form a squad of up to four in the hub with a four-digit code and defend a base station together. The run ends when the zombies overrun the base or the whole squad is down.</li>
+<li>Each wave is faster and busier than the last.</li>
+<li>A new on-screen panel shows the level, run time, wave, score, accuracy and lives left, and in co-op the base health and how many of the squad are still up. Hit markers turn gold on headshots, and a red marker points at whoever cost you a life.</li>
+<li>At the end of a run you see your time, your personal best and your place on the leaderboard, with buttons to play again or leave. Every level has its own leaderboard, and there is a board in the hub as well.</li>
+<li>You are given a loaned kit for each run and it is taken back when you leave. Nothing from your stash is used.</li>
+</ul>
+<h2>Tripwire Mines</h2>
+<ul>
+<li>Prapor sells the <strong>Tripwire mine (RGD-5)</strong> at loyalty level 2.</li>
+<li>In a raid, right-click the ground to set the first stake and right-click again for the second, then hold still for three seconds while your character crouches and ties the wire. Left-click forgets the first stake.</li>
+<li>Stakes stand on any flat surface, including the tops of crates and other objects, 1.2 to 7 blocks apart.</li>
+<li>While you hold the mine, a preview shows where the stake and wire will go: white when the spot is valid, red when it is not.</li>
+<li>Moving away or switching items cancels the setup, and the mine is not used up.</li>
+<li>Anyone who walks into the wire pulls the pin. The grenade drops and goes off after the normal RGD-5 fuse, and the kill counts for the player who set it.</li>
+<li>Up to five mines per player. Mines only last for the raid they were set in.</li>
+<li>the roaming hunter now sets tripwires across his own trail while he patrols. Watch your step when he is near.</li>
+</ul>
+<h2>Glowsticks</h2>
+<ul>
+<li>Green and red chemical glowsticks, sold by Jaeger.</li>
+<li>Right-click to crack one, and right-click again to throw it. It keeps glowing where it lands, and anyone can pick it up.</li>
+<li>A lit glowstick lights the area around it in its own colour, whether it is held or lying on the ground.</li>
+</ul>
+<h2>Lighting</h2>
+<p>Two new settings under <strong>Tarkraft Settings &gt; Lighting</strong>:</p>
+<ul>
+<li><strong>Static Lights</strong> (on by default): floodlight towers and stand lights now light the ground and walls in front of them, and laptop and monitor screens, such as the ones on the Intel Center desk and the level 3 workbench, light up the room around them.</li>
+<li><strong>Ray-Marched Effects</strong> (off by default, meant for stronger graphics cards): visible beams of light through drifting mist in front of floodlights at night, a glow of coloured light around lit glowsticks, and live animated displays on PC and laptop screens. None of these effects show through walls.</li>
+<li>In the hideout, the floodlights and screens are powered by the generator: they light up while it runs and go dark when it stops.</li>
+</ul>
+<h2>FLIR RS-32 Thermal Scope</h2>
+<ul>
+<li>The FLIR RS-32 now shows a real thermal picture. Players, scavs and other living things glow orange and yellow against a cold background, by day and by night.</li>
+<li>Heat does not show through walls, and foliage hides whatever is behind it.</li>
+<li>The picture is now sharp instead of blurry.</li>
+<li>The scope has a new eyepiece: a housing around the screen and a rubber eyecup, so the screen no longer floats at the end of the thin tube.</li>
+</ul>
+<h2>Quests and Loot</h2>
+<ul>
+<li>New Peacekeeper quest <strong>Encrypted Intel</strong>, unlocked after UN Property: hand in a Secure Flash Drive.</li>
+<li>New Mechanic quest <strong>Cold Storage</strong>, unlocked after Bunker Electronics: hand in two Secure Flash Drives and a VPX Flash Storage Module.</li>
+<li>Secure Flash Drives can now be found in computers, file cabinets, safes and tech crates.</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li>Fixed smoke flickering, banding or disappearing while you stand inside it, such as the green extract smoke on Woods.</li>
+<li>Fixed pressing Enter in chat after clicking the <strong>Chat: ALL / CLAN</strong> or <strong>Friends / Clan</strong> button. It switched the chat channel over and over instead of sending your message. Enter now always sends.</li>
+</ul>]]></content:encoded>
+  </item>
+  <item>
+    <title>Release 64: Hideout Store and Social Update</title>
+    <link>https://tarkraft.net/wiki/updates/release-64.html</link>
+    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-64.html</guid>
+    <pubDate>Sat, 05 Dec 2026 08:34:23 +0000</pubDate>
+    <description>Decorate your hideout with furniture from the new in-game store, invite other players in to see it, and keep in touch with a friends list, clans and clan chat.</description>
+    <content:encoded><![CDATA[<p>Decorate your hideout with furniture from the new in-game store, invite other players in to see it, and keep in touch with a friends list, clans and clan chat.</p>
+<h2>Store</h2>
+<ul>
+<li>New <strong>STORE</strong> tab in the Tarkov screen. Furniture, lighting, electronics, kitchen pieces and decorations for your hideout, bought with <strong>TarkCoins</strong>.</li>
+<li>TarkCoins are available on the web store. They only buy hideout decoration: never weapons, gear, loot or any advantage in a raid.</li>
+<li>Every purchase opens a confirmation window that shows the price, your balance and what is left afterwards.</li>
+<li>Each purchase is one copy of the piece. You keep it permanently and can place it, move it or put it away as often as you like.</li>
+<li><strong>MY ITEMS</strong> lists everything you own and how many are placed.</li>
+<li><strong>GET COINS</strong> opens the web store and has a box for redeeming codes. Codes can also be redeemed with <code>/redeem &lt;code&gt;</code>.</li>
+<li>Check your balance at any time with <code>/tarkcoins</code>.</li>
+</ul>
+<h2>Decorating</h2>
+<ul>
+<li>New decorate mode for every player: press <strong>DECORATE HIDEOUT</strong> in the store, or type <code>/decorate</code>.</li>
+<li>Place the pieces you own anywhere inside your hideout, then move, rotate or tilt them. Storing a piece returns it to your items; nothing is used up.</li>
+<li>A hideout holds up to 120 decoration pieces.</li>
+<li>The Statue from the web store is now a normal decoration piece. If you own it, it stands where it always did and can be moved like anything else. It is also sold in the store for TarkCoins, and players who bought it on the web store receive TarkCoins to make up the difference.</li>
+</ul>
+<h2>Hideout Visits</h2>
+<ul>
+<li>Invite other players into your hideout from the <strong>VISITS</strong> page of the store, from the player menu, or with <code>/hideout invite &lt;player&gt;</code>.</li>
+<li>Visitors see your hideout exactly as you built it, including modules and decorations.</li>
+<li>Visitors cannot open your stash, use your modules, craft, trade with your traders or move anything.</li>
+<li>Leave with <code>/hideout leave</code> or the <strong>GO HOME</strong> button. The owner can send a visitor home with <code>/hideout kick &lt;player&gt;</code>. Up to four visitors at a time.</li>
+</ul>
+<h2>Player Menu</h2>
+<ul>
+<li>Look at another player up close in the hideout world to open a menu on them. Scroll to choose an action and press <strong>F</strong> to use it.</li>
+<li>Actions: Trade, Duel, Invite to squad, Add friend, Invite to clan and Invite to hideout. When that player has already asked you, the menu offers Accept instead.</li>
+<li>The menu is only available in the hideout world. It never appears in a raid.</li>
+</ul>
+<h2>Friends</h2>
+<ul>
+<li>New friends list. Add a player from the player menu, from the Friends and Clan screen, or with <code>/friend add &lt;player&gt;</code>.</li>
+<li>Friends are listed with who is online and where they are, online players first.</li>
+<li>You are told when a friend comes online.</li>
+</ul>
+<h2>Clans and Clan Chat</h2>
+<ul>
+<li>Create a clan with <code>/clan create &lt;name&gt;</code> or from the Friends and Clan screen. Clans hold up to 50 members with three ranks: Member, Officer and Owner.</li>
+<li>Officers can invite and remove members. The owner can promote, demote and disband.</li>
+<li>Clan chat is its own channel. Switch between all chat and clan chat with the <strong>.</strong> key or the button in the chat screen, or send a single line with <code>/cc &lt;message&gt;</code>.</li>
+<li>Clan chat is not available during a raid.</li>
+</ul>
+<h2>Controls</h2>
+<ul>
+<li><strong>P</strong> opens the Friends and Clan screen.</li>
+<li><strong>.</strong> switches between all chat and clan chat.</li>
+<li><strong>F</strong> uses the selected action in the player menu.</li>
+<li>All three can be changed in the key binding settings.</li>
+</ul>]]></content:encoded>
+  </item>
+  <item>
+    <title>Release 63: Hideout Store and Social Update</title>
+    <link>https://tarkraft.net/wiki/updates/release-63.html</link>
+    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-63.html</guid>
+    <pubDate>Sat, 05 Dec 2026 07:49:14 +0000</pubDate>
+    <description>Decorate your hideout with furniture from the new in-game store, invite other players in to see it, and keep in touch with a friends list, clans and clan chat.</description>
+    <content:encoded><![CDATA[<p>Decorate your hideout with furniture from the new in-game store, invite other players in to see it, and keep in touch with a friends list, clans and clan chat.</p>
+<h2>Store</h2>
+<ul>
+<li>New <strong>STORE</strong> tab in the Tarkov screen. Furniture, lighting, electronics, kitchen pieces and decorations for your hideout, bought with <strong>TarkCoins</strong>.</li>
+<li>TarkCoins are available on the web store. They only buy hideout decoration: never weapons, gear, loot or any advantage in a raid.</li>
+<li>Every purchase opens a confirmation window that shows the price, your balance and what is left afterwards.</li>
+<li>Each purchase is one copy of the piece. You keep it permanently and can place it, move it or put it away as often as you like.</li>
+<li><strong>MY ITEMS</strong> lists everything you own and how many are placed.</li>
+<li><strong>GET COINS</strong> opens the web store and has a box for redeeming codes. Codes can also be redeemed with <code>/redeem &lt;code&gt;</code>.</li>
+<li>Check your balance at any time with <code>/tarkcoins</code>.</li>
+</ul>
+<h2>Decorating</h2>
+<ul>
+<li>New decorate mode for every player: press <strong>DECORATE HIDEOUT</strong> in the store, or type <code>/decorate</code>.</li>
+<li>Place the pieces you own anywhere inside your hideout, then move, rotate or tilt them. Storing a piece returns it to your items; nothing is used up.</li>
+<li>A hideout holds up to 120 decoration pieces.</li>
+<li>The Statue from the web store is now a normal decoration piece. If you own it, it stands where it always did and can be moved like anything else. It is also sold in the store for TarkCoins, and players who bought it on the web store receive TarkCoins to make up the difference.</li>
+</ul>
+<h2>Hideout Visits</h2>
+<ul>
+<li>Invite other players into your hideout from the <strong>VISITS</strong> page of the store, from the player menu, or with <code>/hideout invite &lt;player&gt;</code>.</li>
+<li>Visitors see your hideout exactly as you built it, including modules and decorations.</li>
+<li>Visitors cannot open your stash, use your modules, craft, trade with your traders or move anything.</li>
+<li>Leave with <code>/hideout leave</code> or the <strong>GO HOME</strong> button. The owner can send a visitor home with <code>/hideout kick &lt;player&gt;</code>. Up to four visitors at a time.</li>
+</ul>
+<h2>Player Menu</h2>
+<ul>
+<li>Look at another player up close in the hideout world to open a menu on them. Scroll to choose an action and press <strong>F</strong> to use it.</li>
+<li>Actions: Trade, Duel, Invite to squad, Add friend, Invite to clan and Invite to hideout. When that player has already asked you, the menu offers Accept instead.</li>
+<li>The menu is only available in the hideout world. It never appears in a raid.</li>
+</ul>
+<h2>Friends</h2>
+<ul>
+<li>New friends list. Add a player from the player menu, from the Friends and Clan screen, or with <code>/friend add &lt;player&gt;</code>.</li>
+<li>Friends are listed with who is online and where they are, online players first.</li>
+<li>You are told when a friend comes online.</li>
+</ul>
+<h2>Clans and Clan Chat</h2>
+<ul>
+<li>Create a clan with <code>/clan create &lt;name&gt;</code> or from the Friends and Clan screen. Clans hold up to 50 members with three ranks: Member, Officer and Owner.</li>
+<li>Officers can invite and remove members. The owner can promote, demote and disband.</li>
+<li>Clan chat is its own channel. Switch between all chat and clan chat with the <strong>.</strong> key or the button in the chat screen, or send a single line with <code>/cc &lt;message&gt;</code>.</li>
+<li>Clan chat is not available during a raid.</li>
+</ul>
+<h2>Controls</h2>
+<ul>
+<li><strong>P</strong> opens the Friends and Clan screen.</li>
+<li><strong>.</strong> switches between all chat and clan chat.</li>
+<li><strong>F</strong> uses the selected action in the player menu.</li>
+<li>All three can be changed in the key binding settings.</li>
+</ul>]]></content:encoded>
+  </item>
+  <item>
+    <title>Release 62: Lighting Settings and Therapist Update</title>
+    <link>https://tarkraft.net/wiki/updates/release-62.html</link>
+    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-62.html</guid>
+    <pubDate>Fri, 04 Dec 2026 11:11:44 +0000</pubDate>
+    <description>New lighting options for slower machines, an end to being kicked for pressing reload too fast, and Therapist now offers to patch you up after a raid.</description>
+    <content:encoded><![CDATA[<p>New lighting options for slower machines, an end to being kicked for pressing reload too fast, and Therapist now offers to patch you up after a raid.</p>
+<h2>Lighting Settings</h2>
+<p>The settings screen has a new <strong>Lighting</strong> section. Every option applies immediately, with no resource reload.</p>
+<ul>
+<li><strong>Sun Shadows</strong>: turn the sun shadow map on or off on its own.</li>
+<li><strong>Flashlights</strong>: Full, No Shadows, or Off.</li>
+<li><strong>Lasers</strong>: On or Off.</li>
+<li><strong>Environment Lighting</strong>: Full, Muzzle Flashes, Own Muzzle Flash, or Off. This controls lamps, muzzle flashes and other point lights.</li>
+<li><strong>Max Point Lights</strong>: how many point lights can be lit at once, from 0 to 32. The limit used to be fixed.</li>
+<li><strong>Body Light</strong>: turn the soft light that follows your character on or off.</li>
+<li><strong>Fast Shading</strong>: a cheaper version of the terrain and gear shaders for low-end graphics cards. With it off, lighting looks exactly as before.</li>
+<li>With Sun Shadows off, or at night, the shadow pass is skipped completely instead of being drawn and thrown away.</li>
+</ul>
+<h2>Therapist</h2>
+<ul>
+<li>A few seconds after you return to the hideout from a raid with wounds, Therapist offers to treat everything at once.</li>
+<li>The treatment screen shows your body on the left and the bill on the right: each wounded limb, missing health, bleeds and fractures, with the cost of each.</li>
+<li>Payment is in Roubles, taken from your stash first and then from what you carry. Choose <strong>Not Now</strong> to keep your wounds and your money.</li>
+</ul>
+<h2>Controls</h2>
+<ul>
+<li>Reload, unload, fire mode, check ammo, check time, traders, hideout modules and gunsmith keys no longer count as chat commands. Pressing them quickly can no longer get you kicked for spamming.</li>
+<li>These keys are rate limited in the client, so holding or mashing one sends a sensible number of requests.</li>
+</ul>
+<h2>Menus</h2>
+<ul>
+<li>New <strong>Quit Game</strong> button on the main screen.</li>
+<li>New <strong>Cinematic HUD</strong> key (F10 by default): hides the HUD, chat and sidebar for recording while keeping your gun on screen.</li>
+</ul>
+<h2>Stash</h2>
+<ul>
+<li>Shift-clicking items into the stash keeps working when the rows on screen are full: the item goes to the next free space further down. Before, you had to scroll first even though empty slots were visible.</li>
+<li>Fixed Roubles being counted or charged incorrectly while the stash was open or still saving.</li>
+</ul>]]></content:encoded>
+  </item>
+  <item>
+    <title>Release 61: Frame Rate Update</title>
+    <link>https://tarkraft.net/wiki/updates/release-61.html</link>
+    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-61.html</guid>
+    <pubDate>Sat, 28 Nov 2026 19:41:31 +0000</pubDate>
+    <description>A large performance pass over raids, the hideout and the Tarkov screens. On our test machine (RX 570 4 GB, i7-4790K) Woods went from about 23 fps to over 150, and the hideout runs at about 250.</description>
+    <content:encoded><![CDATA[<p>A large performance pass over raids, the hideout and the Tarkov screens. On our test machine (RX 570 4 GB, i7-4790K) Woods went from about 23 fps to over 150, and the hideout runs at about 250.</p>
+<h2>Raids</h2>
+<ul>
+<li>Your own gun is built once per frame instead of twice.</li>
+<li>Vests, helmets, backpacks and guns carried on the back are stored on the graphics card once and redrawn from there, for you and for every player and scav in view. They used to be rebuilt every frame.</li>
+<li>With shadows on, the sun shadow map only prepares the terrain it can actually see, not everything in view distance. With shadows off, that work is skipped completely.</li>
+<li>Other players' and scavs' held guns are no longer rebuilt every frame.</li>
+<li>Less work per frame while a scope is on your gun but you are not looking through it.</li>
+<li>Distant terrain finishes loading sooner after you join a raid.</li>
+</ul>
+<h2>Hideout and World Props</h2>
+<ul>
+<li>Crates, furniture and other placed props are stored on the graphics card once and redrawn from there, instead of being rebuilt every frame.</li>
+<li>Props with no see-through parts are no longer sorted by distance every frame. Glass, plexi and other see-through props are still sorted, so they look the same as before.</li>
+<li>Distant props are drawn with less detail where that detail is smaller than a pixel.</li>
+</ul>
+<h2>Stash, Inventory, Traders and Flea Market</h2>
+<ul>
+<li>Fixed the frame rate dropping to around 20 fps with a full stash or inventory open.</li>
+</ul>
+<h2>Shadows</h2>
+<ul>
+<li>Other players, scavs, their gear and their guns now cast shadows from the sun and in flashlight beams. Before, only your own gun did.</li>
+<li>New setting: <strong>Players in Flashlight Shadows</strong> (On by default). Turn it off if you only want your own gun and arms to block flashlight beams.</li>
+<li>Your own gun and arms no longer show speckled shadows on themselves in sunlight. They are still shaded by trees, walls and roofs.</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li>Fixed the flashlight staying on after switching from a gun with a light to another item.</li>
+<li>Fixed the flashlight beam and laser nodding with each step while walking or sprinting at a field of view other than 70.</li>
+<li>Lighting on models uses the true direction each face points, which fixes faces that were lit from the wrong side.</li>
+</ul>]]></content:encoded>
+  </item>
+  <item>
+    <title>Release 60: Performance Update</title>
+    <link>https://tarkraft.net/wiki/updates/release-60.html</link>
+    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-60.html</guid>
+    <pubDate>Sat, 28 Nov 2026 05:53:59 +0000</pubDate>
+    <description>Performance Update</description>
+    <content:encoded><![CDATA[<h2>Inventory and Stash</h2>
+<ul>
+<li>Opening the stash, your inventory, a trader or the Flea Market no longer drops the frame rate. The game used to rebuild every gun, armor piece and attachment in view on every frame; it now builds each item once and only again when the item changes.</li>
+<li>Loading or removing a magazine, firing, swapping an attachment or losing durability still updates the item's picture right away.</li>
+</ul>
+<h2>Moving Around the Map</h2>
+<ul>
+<li>Smoother when crossing chunk borders. New terrain at the edge of your view used to be rebuilt up to three times as it arrived; it is now built once.</li>
+</ul>
+<h2>Other Players</h2>
+<ul>
+<li>Players coming into view no longer cause a freeze. Their guns and gear are prepared a few at a time over the next frames instead of all at once.</li>
+<li>Guns and gear on other players are drawn with less detail at a distance, where that detail is smaller than a pixel on your screen. Up close, and through a scope, nothing changes.</li>
+<li>Guns carried on the back are cheaper to draw.</li>
+</ul>
+<h2>Raids</h2>
+<ul>
+<li>Sniper scavs are sentries now. They hold their post and scan the area instead of wandering off, and they use their voice lines.</li>
+<li>Fixed an error in regular scavs that could stop the "lost sight of you" voice line from playing.</li>
+</ul>
+<h2>Server</h2>
+<ul>
+<li>You get a reminder to vote when you join, if you have not voted in the last day.</li>
+<li>Joining without the mod now shows a message with a link to get it.</li>
+</ul>]]></content:encoded>
+  </item>
+  <item>
+    <title>Release 59: Update</title>
+    <link>https://tarkraft.net/wiki/updates/release-59.html</link>
+    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-59.html</guid>
+    <pubDate>Sat, 28 Nov 2026 03:55:17 +0000</pubDate>
+    <description>Escape From Tarkraft mod, release 59 for Minecraft 1.21.11 (Fabric).</description>
+    <content:encoded><![CDATA[<p>Escape From Tarkraft mod, release 59 for Minecraft 1.21.11 (Fabric).</p>
+<p>Requires Fabric API. Mod version: <code>1.21.11+release.59</code>.</p>]]></content:encoded>
+  </item>
+</channel>
+</rss>

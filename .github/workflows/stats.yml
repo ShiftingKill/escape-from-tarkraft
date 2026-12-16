@@ -1,0 +1,47 @@
+# Download counter for the home page. Every 2 hours: sum Modrinth + CurseForge downloads
+# (.github/scripts/stats.py) and force-push stats.json as the only commit on the `stats`
+# branch, so main's history and the Pages build are untouched. The page reads
+# https://raw.githubusercontent.com/ShiftingKill/escape-from-tarkraft/stats/stats.json
+name: Download stats
+
+on:
+  schedule:
+    - cron: "17 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: download-stats
+  cancel-in-progress: false
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github/scripts
+          persist-credentials: false
+
+      - name: Last published numbers
+        run: |
+          curl -fsS "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/stats/stats.json?t=$(date +%s)" -o prev.json \
+            || echo '{}' > prev.json
+
+      - name: Collect
+        run: python3 .github/scripts/stats.py prev.json out/stats.json
+
+      - name: Publish to the stats branch
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd out
+          git init -q -b stats
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stats.json
+          git commit -qm "Download stats $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -fq "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" stats

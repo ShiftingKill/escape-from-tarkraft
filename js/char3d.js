@@ -9,7 +9,7 @@ const NS = "http://www.w3.org/2000/svg";
 const HERE = import.meta.url;
 const MODELS = new URL("../models/", HERE).href;
 const ICONS = new URL("../img/items/", HERE).href;
-const CSS = new URL("../css/char3d.css?v=1", HERE).href;
+const CSS = new URL("../css/char3d.css?v=2", HERE).href;
 const SAVE_KEY = "tarkraft.char.loadouts";
 const MAX_SAVED = 10;
 const HASH = "#sim=";

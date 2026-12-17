@@ -4,7 +4,7 @@
   color:var(--tkc-text); text-align:left; }
 .tkc-stage { position:relative; border-radius:8px; overflow:hidden;
   background:radial-gradient(ellipse at 50% 38%, #3a3427 0%, #26231c 45%, #17150f 100%); }
-.tkc-canvas { display:block; width:100%; aspect-ratio:27 / 37; max-height:520px; cursor:grab; touch-action:none; outline:none; }
+.tkc-canvas { display:block; width:100%; aspect-ratio:27 / 37; max-height:520px; cursor:grab; touch-action:pan-y; outline:none; }
 .tkc-canvas:active { cursor:grabbing; }
 .tkc-canvas:focus-visible { box-shadow:inset 0 0 0 2px var(--tkc-accent); }
 .tkc-tools { position:absolute; left:6px; right:6px; bottom:6px; display:flex; gap:4px; justify-content:center; flex-wrap:wrap; pointer-events:none; }

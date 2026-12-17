@@ -91,3 +91,11 @@
   }
   window.addEventListener('hashchange', hl); hl();
 })();
+
+// Easter eggs: /js/egg.js decides whether this page hides one.
+(function () {
+  var s = document.createElement('script');
+  s.src = '/js/egg.js';
+  s.defer = true;
+  document.head.appendChild(s);
+})();

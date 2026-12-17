@@ -5,7 +5,8 @@
 // lets each player use a code once, so it does not matter that the code ships in this file.
 // It is scrambled only so a plain-text search of the page does not turn it up.
 // Before an egg goes live, create its code on the server, e.g.
-//   /redeem create FROSTY-E2WB 50 0 17      (50 TarkCoins, no use cap, 17 days)
+//   /redeem create <CODE> 50 0 17      (50 TarkCoins, no use cap, 17 days)
+// Never write a live code in plain text in this file.
 //
 // To hide a new egg: add an entry to EGGS with its page, the element to hide it in, a new code
 // (scramble it with egg.scramble('CODE') in the browser console) and its end time.

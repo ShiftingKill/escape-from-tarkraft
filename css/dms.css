@@ -132,7 +132,7 @@
 
 /* phones: one column at a time */
 @media (max-width:760px) {
-  .dm-page .wrap { padding:0 10px; }
+  .dm-page { --pad:10px; }
   .dm-page .topbar { margin-bottom:12px; padding:12px 0; }
   .dm { grid-template-columns:minmax(0, 1fr); height:calc(100dvh - 150px); min-height:420px; border-radius:10px; }
   .dm.open { height:calc(100dvh - 20px); }

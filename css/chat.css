@@ -46,7 +46,7 @@ a.chat-name:hover, a.chat-name:focus-visible { color:var(--accent); text-decorat
 .chat-login { margin-top:12px; background:var(--panel); border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:8px; padding:12px 16px; }
 
 @media (max-width:560px) {
-  .wrap { padding:0 12px; }
+  :root { --pad:12px; }
   h1 { font-size:26px; }
   .chat-row { padding:6px 10px; gap:8px; }
   .chat-list { height:clamp(300px, calc(100dvh - 400px), 640px); }

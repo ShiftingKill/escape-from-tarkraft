@@ -212,7 +212,7 @@
 .sc-404 h1 span { color:var(--accent); }
 
 @media (max-width:520px) {
-  .wrap { padding:0 12px; }
+  :root { --pad:12px; }
   .sc-post { padding:10px 12px 4px; }
   .sc-acts { max-width:none; }
   .sc-act { min-width:0; padding:6px 7px; }

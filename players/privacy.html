@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Player profile privacy - Escape From Tarkraft</title>
+<meta name="description" content="What the tarkraft.net player profiles show, what stays private, and how to hide your profile.">
+<link rel="canonical" href="https://tarkraft.net/players/privacy.html">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<meta name="theme-color" content="#14130f">
+<link rel="stylesheet" href="/css/portal.css?v=1">
+</head>
+<body>
+<div class="wrap" style="max-width:780px">
+  <div class="topbar" id="topbar"></div>
+  <h1>Player profile privacy</h1>
+  <p class="dim">Last updated 16 December 2026 &middot; applies to tarkraft.net/players, /me and /login</p>
+
+  <h2>What the game server sends to the website</h2>
+  <p>While you play on play.tarkraft.net, the server sends a snapshot of your character to the website every few minutes and when you log off: your Minecraft name and UUID, skin, level, faction, worn gear, raid stats, stash and money.</p>
+
+  <h2>Who can see what</h2>
+  <ul>
+    <li><b>Everyone:</b> your name, skin, level, faction, worn gear, raid stats and when you were last online.</li>
+    <li><b>Only you</b> (logged in): your stash and money. You can choose to show your stash on your public page.</li>
+    <li><b>Hidden players:</b> if you hide your profile, you leave the player list and your page shows nothing.</li>
+  </ul>
+  <p>To hide: tick <b>Hide me</b> on <a href="/me/">My character</a>, or type <code>/web hide</code> in game (<code>/web show</code> undoes it).</p>
+
+  <h2>Logging in</h2>
+  <p><code>/web</code> in game gives you a one-time link. Opening it sets a cookie on api.tarkraft.net that keeps you logged in for 30 days on that browser. Log out removes it. We don't use passwords, ads, trackers or analytics on these pages.</p>
+
+  <h2>Where it's stored</h2>
+  <p>The data is stored by Cloudflare (Workers and D1), which runs api.tarkraft.net. Cloudflare sees your IP address, as any website host does. To have your web data deleted, ask a staff member on <a href="https://discord.gg/7KVa7nMUbP">Discord</a>.</p>
+  <footer>Escape From Tarkraft &middot; <a href="/">Home</a> &middot; <a href="/players/">Players</a></footer>
+</div>
+<script src="/js/portal.js?v=1"></script>
+<script>Portal.topbar("");</script>
+</body>
+</html>

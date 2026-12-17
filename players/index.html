@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Players - Escape From Tarkraft</title>
+<meta name="description" content="Escape From Tarkraft players: levels, factions, gear and raid stats, straight from the server.">
+<link rel="canonical" href="https://tarkraft.net/players/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png">
+<meta name="theme-color" content="#14130f">
+<link rel="stylesheet" href="/css/portal.css?v=1">
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar" id="topbar"></div>
+  <div id="main"></div>
+  <footer>Escape From Tarkraft &middot; <a href="/">Home</a> &middot; <a href="/wiki/">Wiki</a> &middot; <a href="/players/privacy.html">Profile privacy</a> &middot; Updates a few minutes behind the game.</footer>
+</div>
+<script src="/js/vendor/skinview3d-3.4.2.js"></script>
+<script src="/js/portal.js?v=1"></script>
+<script>
+(function () {
+  const { api, el, ago, topbar, renderProfile, drawHead } = Portal;
+  const main = document.getElementById("main");
+  topbar("players");
+  const params = new URLSearchParams(location.search);
+  const name = params.get("n");
+  if (name) return showProfile(name);
+  showList();
+
+  async function showProfile(n) {
+    document.title = `${n} - Escape From Tarkraft players`;
+    main.replaceChildren(el("p", { class: "dim" }, "Loading..."));
+    try {
+      const data = await api(`/v1/players/${encodeURIComponent(n)}`);
+      document.title = `${data.player.name} - Escape From Tarkraft players`;
+      main.replaceChildren(el("p", {}, el("a", { href: "/players/" }, "← All players")));
+      const box = el("div");
+      main.append(box);
+      renderProfile(box, data, { owner: false });
+    } catch (e) {
+      main.replaceChildren(el("div", { class: "msg err" }, e.message), el("p", {}, el("a", { href: "/players/" }, "← All players")));
+    }
+  }
+
+  function showList() {
+    let page = 0;
+    const q = el("input", { type: "search", placeholder: "Search players", value: params.get("q") || "" });
+    const sort = el("select", {},
+      el("option", { value: "recent" }, "Recently seen"),
+      el("option", { value: "level" }, "Highest level"),
+      el("option", { value: "name" }, "Name"));
+    sort.value = params.get("sort") || "recent";
+    const list = el("div", { class: "plist" });
+    const more = el("button", { class: "btn alt", hidden: true, onclick: () => load(page + 1) }, "More players");
+    main.replaceChildren(el("h1", {}, "Players"),
+      el("p", { class: "dim" }, "Everyone who raids on play.tarkraft.net. Click a player to see their gear and stats."),
+      el("div", { class: "toolbar" }, q, sort), list, el("p", {}, more));
+    let t = 0;
+    q.addEventListener("input", () => { clearTimeout(t); t = setTimeout(() => load(0), 300); });
+    sort.addEventListener("change", () => load(0));
+    load(0);
+
+    async function load(p) {
+      page = p;
+      const qs = new URLSearchParams({ sort: sort.value, page: String(p) });
+      if (q.value.trim()) qs.set("q", q.value.trim());
+      try {
+        const data = await api(`/v1/players?${qs}`);
+        if (p === 0) list.replaceChildren();
+        for (const pl of data.players) {
+          const head = el("canvas");
+          drawHead(head, pl);
+          const sum = pl.summary && (pl.summary.primary || pl.summary.armor) ? [pl.summary.primary, pl.summary.armor].filter(Boolean).join(" · ") : "";
+          list.append(el("a", { class: "pcard", href: `/players/?n=${encodeURIComponent(pl.name)}` }, head,
+            el("div", {},
+              el("div", { class: "pn" }, pl.name),
+              el("div", { class: "ps" }, `Level ${pl.level}${pl.faction ? ` · ${pl.faction}` : ""} · `,
+                pl.online ? el("span", {}, el("span", { class: "dot on" }), "online") : `seen ${ago(pl.lastSeen)}`),
+              sum ? el("div", { class: "ps" }, sum) : null)));
+        }
+        if (p === 0 && !data.players.length) list.append(el("p", { class: "dim" }, "No players found."));
+        more.hidden = !data.more;
+      } catch (e) {
+        list.replaceChildren(el("div", { class: "msg err" }, e.message));
+      }
+    }
+  }
+})();
+</script>
+</body>
+</html>

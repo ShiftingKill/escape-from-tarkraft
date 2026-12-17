@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My character - Escape From Tarkraft</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png">
+<meta name="theme-color" content="#14130f">
+<link rel="stylesheet" href="/css/portal.css?v=1">
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar" id="topbar"></div>
+  <div id="main"><p class="dim">Loading your character...</p></div>
+  <footer>Escape From Tarkraft &middot; <a href="/">Home</a> &middot; <a href="/players/">Players</a> &middot; <a href="/players/privacy.html">Profile privacy</a> &middot; Updates a few minutes behind the game.</footer>
+</div>
+<script src="/js/vendor/skinview3d-3.4.2.js"></script>
+<script src="/js/portal.js?v=1"></script>
+<script>
+(async function () {
+  const { api, el, who, topbar, renderProfile } = Portal;
+  const main = document.getElementById("main");
+  topbar("me");
+  let data;
+  try {
+    data = await api("/v1/me");
+  } catch (e) {
+    if (e.status === 401) who.set(null);
+    topbar("me");
+    main.replaceChildren(el("div", { class: e.status === 401 ? "msg" : "msg err" }, e.message),
+      e.status === 401 ? el("p", {}, el("a", { class: "btn", href: "/login/" }, "How to log in")) : "");
+    return;
+  }
+  who.set(data.player.name);
+  topbar("me");
+
+  const save = async (patch, box) => {
+    try { await api("/v1/me/settings", { body: patch }); }
+    catch (e) { alert(e.message); box.checked = !box.checked; }
+  };
+  const stashBox = el("input", { type: "checkbox", checked: data.settings.stashPublic,
+    onchange: (e) => save({ stashPublic: e.target.checked }, e.target) });
+  const hideBox = el("input", { type: "checkbox", checked: data.settings.hidden,
+    onchange: (e) => save({ hidden: e.target.checked }, e.target) });
+  const settings = el("div", { class: "box settings" }, el("h2", {}, "Privacy"),
+    el("label", {}, stashBox, "Show my stash on my public profile"),
+    el("label", {}, hideBox, "Hide me from the player list and make my profile private"),
+    el("p", { class: "dim" }, "Your public page: ",
+      el("a", { href: `/players/?n=${encodeURIComponent(data.player.name)}` }, `tarkraft.net/players/?n=${data.player.name}`)),
+    el("p", {}, el("button", { class: "btn alt", onclick: async () => {
+      try { await api("/v1/auth/logout", { body: {} }); } catch { /* ignore */ }
+      who.set(null);
+      location.href = "/";
+    } }, "Log out")));
+
+  main.replaceChildren();
+  renderProfile(main, data, { owner: true, extra: settings });
+})();
+</script>
+</body>
+</html>

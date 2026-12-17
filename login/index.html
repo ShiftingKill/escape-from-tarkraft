@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Log in - Escape From Tarkraft</title>
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png">
+<meta name="theme-color" content="#14130f">
+<link rel="stylesheet" href="/css/portal.css?v=1">
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar" id="topbar"></div>
+  <h1>Log in to Tarkraft</h1>
+  <div id="status"></div>
+  <div class="box" id="howto">
+    <h2>How to log in</h2>
+    <ol>
+      <li>Join the server (<code>play.tarkraft.net</code>).</li>
+      <li>Type <code>/web</code> in chat.</li>
+      <li>Click the link it gives you. It works once, for 10 minutes, and keeps you logged in on this browser for 30 days.</li>
+    </ol>
+    <p class="dim">No password and no Microsoft sign-in: the game server already knows it's you, so the link proves it.
+      Never share your link. Anyone who opens it first gets logged in as you.</p>
+  </div>
+  <footer>Escape From Tarkraft &middot; <a href="/">Home</a> &middot; <a href="/players/">Players</a> &middot; <a href="/players/privacy.html">Profile privacy</a></footer>
+</div>
+<script src="/js/portal.js?v=1"></script>
+<script>
+(async function () {
+  const { api, el, who, topbar } = Portal;
+  const status = document.getElementById("status");
+  const code = decodeURIComponent(location.hash.slice(1)).trim();
+  history.replaceState(null, "", location.pathname);   // keep the one-time code out of history
+  topbar("");
+  if (!code) return;
+  status.replaceChildren(el("div", { class: "msg" }, "Logging you in..."));
+  try {
+    const r = await api("/v1/auth/redeem", { body: { code } });
+    who.set(r.name);
+    status.replaceChildren(el("div", { class: "msg" }, `Welcome, ${r.name}! Taking you to your character...`));
+    location.replace("/me/");
+  } catch (e) {
+    status.replaceChildren(el("div", { class: "msg err" }, e.message));
+  }
+})();
+</script>
+</body>
+</html>

@@ -844,7 +844,12 @@ function mount(container, player, opts = {}) {
       list.replaceChildren(...rows.slice(0, 400).map((o) => {
         const pic = o.key ? iconFor(slot.k, o.key) || svg("box", 22) : svg("none", 22);
         const b = h("button", { type: "button", role: "option", class: "tkc-opt", "aria-selected": String(o.key === curKey),
-          onclick: () => { S.sim[slot.k] = o.key; closePicker(); refreshSim(); } },
+          onclick: () => {
+            S.sim[slot.k] = o.key;
+            // the live "something is on the head" flag no longer says anything once a helmet is chosen here
+            if (slot.k === "helmet") S.sim.headworn = false;
+            closePicker(); refreshSim();
+          } },
         h("span", { class: "tkc-pic" }, pic), h("span", { class: "tkc-on" }, o.name), o.sub ? h("span", { class: "tkc-sub" }, o.sub) : null);
         return h("li", {}, b);
       }));

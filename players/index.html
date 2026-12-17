@@ -19,7 +19,7 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png">
 <meta name="theme-color" content="#14130f">
-<link rel="stylesheet" href="/css/portal.css?v=6">
+<link rel="stylesheet" href="/css/portal.css?v=7">
 <link rel="stylesheet" href="/css/social.css?v=2">
 </head>
 <body>
@@ -28,8 +28,8 @@
   <div id="main"></div>
   <footer>Escape From Tarkraft &middot; <a href="/">Home</a> &middot; <a href="/wiki/">Wiki</a> &middot; <a href="/players/privacy.html">Profile privacy</a> &middot; Updates a few minutes behind the game.</footer>
 </div>
-<script type="module" src="/js/char3d.js?v=4"></script>
-<script src="/js/portal.js?v=5"></script>
+<script type="module" src="/js/char3d.js?v=5"></script>
+<script src="/js/portal.js?v=6"></script>
 <script src="/js/social.js?v=2"></script>
 <script src="/js/dms.js?v=1"></script>
 <script>
@@ -90,11 +90,11 @@
           const sum = pl.summary && (pl.summary.primary || pl.summary.armor) ? [pl.summary.primary, pl.summary.armor].filter(Boolean).join(" · ") : "";
           list.append(el("a", { class: "pcard", href: `/players/?n=${encodeURIComponent(pl.name)}` }, head,
             el("div", {},
-              el("div", { class: "pn" }, pl.name),
+              el("div", { class: pl.name.length > 13 ? "pn long" : "pn" }, pl.name),
               el("div", { class: "ps" }, `Level ${pl.level}${pl.faction ? ` · ${pl.faction}` : ""} · `,
                 pl.online ? el("span", {}, el("span", { class: "dot on" }), "online") : `seen ${ago(pl.lastSeen)}`),
-              sum ? el("div", { class: "ps" }, sum) : null),
-            pl.summary && pl.summary.icon ? Portal.itemIcon(pl.summary.icon, "gun") : null));
+              sum ? el("div", { class: "ps" }, sum) : null,
+              pl.summary && pl.summary.icon ? Portal.itemIcon(pl.summary.icon, "gun") : null)));
         }
         if (p === 0 && !data.players.length) list.append(el("p", { class: "dim" }, "No players found."));
         more.hidden = !data.more;

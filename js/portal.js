@@ -298,7 +298,7 @@
     const status = p.online ? [el("span", { class: "dot on" }), "Online now"]
       : [el("span", { class: "dot" }), `Last seen ${ago(p.lastSeen)}`];
     const char = el("div", { class: "char" }, stage,
-      el("div", { class: "name" }, p.name),
+      el("div", { class: p.name.length > 13 ? "name long" : "name" }, p.name),
       el("div", { class: "meta" }, el("span", { class: "lvl" }, `${p.level || 0}`), " ", p.faction || ""),
       el("div", { class: "meta" }, status),
       p.updated ? el("div", { class: "meta" }, `Updated ${ago(p.updated)}`) : el("div", { class: "meta" }, "No game data yet: join the server once."));

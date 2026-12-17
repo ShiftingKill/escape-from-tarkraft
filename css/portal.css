@@ -30,7 +30,8 @@ footer a { color:var(--dim); }
 .profile { display:grid; grid-template-columns:300px minmax(0,1fr); gap:22px; align-items:start; }
 .char { background:radial-gradient(ellipse at 50% 30%, #2b2820, var(--panel) 70%); border:1px solid var(--line); border-radius:10px; padding:14px; text-align:center; }
 .char .char3d { text-align:center; }
-.char .name { font-size:24px; font-weight:700; margin:6px 0 0; word-break:break-all; }
+.char .name { font-size:24px; font-weight:700; margin:6px 0 0; white-space:nowrap; }
+.char .name.long { font-size:20px; }
 .char .meta { color:var(--dim); font-size:14px; }
 .lvl { display:inline-block; min-width:34px; padding:1px 8px; border-radius:6px; background:var(--accent); color:#14130f; font-weight:800; font-size:14px; }
 .dot { display:inline-block; width:9px; height:9px; border-radius:50%; background:#666; margin-right:5px; vertical-align:middle; }
@@ -47,7 +48,7 @@ footer a { color:var(--dim); }
 .cosm { margin-top:12px; font-size:14px; display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
 .chip { background:var(--panel2); border:1px solid var(--line); border-radius:999px; padding:2px 10px; }
 .chip b { font-weight:600; color:var(--dim); }
-.pcard img.gun { margin-left:auto; width:96px; height:40px; object-fit:contain; flex:none; filter:drop-shadow(0 1px 2px #0008); }
+.pcard img.gun { display:block; margin:6px 0 0; width:110px; height:34px; object-position:left center; object-fit:contain; flex:none; filter:drop-shadow(0 1px 2px #0008); }
 .slot .sub { font-size:13px; color:var(--dim); }
 .bar { height:4px; background:#3a362e; border-radius:2px; margin-top:6px; overflow:hidden; }
 .bar i { display:block; height:100%; background:var(--accent); }
@@ -75,7 +76,9 @@ footer a { color:var(--dim); }
 .pcard { display:flex; gap:12px; align-items:center; background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:12px; color:var(--text); text-decoration:none; }
 .pcard:hover { border-color:var(--accent); }
 .pcard canvas { width:48px; height:48px; image-rendering:pixelated; border-radius:6px; flex:none; background:#2a2721; }
-.pcard .pn { font-weight:700; word-break:break-all; }
+.pcard .pn { font-weight:700; white-space:nowrap; }
+.pcard .pn.long { font-size:14px; }
+.pcard > div { min-width:0; flex:1; }
 .pcard .ps { font-size:13px; color:var(--dim); }
 
 @media (max-width:820px) { .profile { grid-template-columns:minmax(0,1fr); } }

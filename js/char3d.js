@@ -208,8 +208,7 @@ function mount(container, player, opts = {}) {
     h("form", { class: "tkc-saverow", onsubmit: (e) => { e.preventDefault(); saveLoadout(); } },
       saveName, h("button", { type: "submit", class: "tkc-btn" }, "Save")),
     savedList);
-  const credit = h("p", { class: "tkc-credit" }, "Gun models by maxinablender (modified), ",
-    h("a", { href: "https://creativecommons.org/licenses/by/4.0/", rel: "license noopener", target: "_blank" }, "CC BY 4.0"), ".");
+  const credit = h("p", { class: "tkc-credit" }, "Models by several artists: ", h("a", { href: "/credits/" }, "credits"), ".");
   const root = h("div", { class: "tkc" }, stage, modes, note, liveNote, simPanel, credit);
   container.replaceChildren(root);
   tabSim.addEventListener("keydown", tabKeys);

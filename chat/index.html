@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chat - Escape From Tarkraft</title>
+<meta name="description" content="Chat with Escape From Tarkraft players in the hub and hideouts, live from the web.">
+<link rel="canonical" href="https://tarkraft.net/chat/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png">
+<meta name="theme-color" content="#14130f">
+<link rel="stylesheet" href="/css/portal.css?v=4">
+<link rel="stylesheet" href="/css/chat.css?v=1">
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar" id="topbar"></div>
+  <main id="main">
+    <div class="chat-head">
+      <div>
+        <h1>Chat</h1>
+        <p class="dim chat-note">Talk with players in the hub and hideouts. Players in a raid don't see web chat, and nothing said in a raid shows here.</p>
+      </div>
+      <div class="chat-status" id="chat-status" role="status" aria-live="polite"></div>
+    </div>
+    <div class="chat-box">
+      <div class="chat-list" id="chat-list" role="log" aria-live="polite" aria-relevant="additions" aria-label="Chat messages" tabindex="0"></div>
+      <button type="button" class="chat-jump" id="chat-jump" hidden></button>
+    </div>
+    <div id="chat-send"></div>
+  </main>
+  <footer>Escape From Tarkraft &middot; <a href="/">Home</a> &middot; <a href="/players/">Players</a> &middot; <a href="/wiki/">Wiki</a> &middot; Chat keeps the last 2 days. Be kind: staff can remove messages.</footer>
+</div>
+<script src="/js/portal.js?v=5"></script>
+<script src="/js/chat.js?v=2"></script>
+</body>
+</html>

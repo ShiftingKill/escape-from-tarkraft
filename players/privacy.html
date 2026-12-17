@@ -8,33 +8,42 @@
 <link rel="canonical" href="https://tarkraft.net/players/privacy.html">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <meta name="theme-color" content="#14130f">
-<link rel="stylesheet" href="/css/portal.css?v=1">
+<link rel="stylesheet" href="/css/portal.css?v=4">
 </head>
 <body>
 <div class="wrap" style="max-width:780px">
   <div class="topbar" id="topbar"></div>
   <h1>Player profile privacy</h1>
-  <p class="dim">Last updated 16 December 2026 &middot; applies to tarkraft.net/players, /me and /login</p>
+  <p class="dim">Last updated 17 December 2026 &middot; applies to the player pages on tarkraft.net: profiles, feed, inbox, chat and login</p>
 
   <h2>What the game server sends to the website</h2>
-  <p>While you play on play.tarkraft.net, the server sends a snapshot of your character to the website every few minutes and when you log off: your Minecraft name and UUID, skin, level, faction, worn gear, raid stats, stash and money.</p>
+  <p>While you play on play.tarkraft.net, the server sends a snapshot of your character to the website every few minutes and when you log off: your Minecraft name and UUID, skin, level, faction, worn gear, store cosmetics, raid stats, stash and money, and whether you are staff. The character customizer (Sim) runs only in your browser: nothing you pick there is sent anywhere.</p>
 
   <h2>Who can see what</h2>
   <ul>
     <li><b>Everyone:</b> your name, skin, level, faction, worn gear, raid stats and when you were last online.</li>
     <li><b>Only you</b> (logged in): your stash and money. You can choose to show your stash on your public page.</li>
-    <li><b>Hidden players:</b> if you hide your profile, you leave the player list and your page shows nothing.</li>
+    <li><b>Hidden players:</b> if you hide your profile, you leave the player list, your page shows nothing and your posts are hidden from everyone else.</li>
   </ul>
-  <p>To hide: tick <b>Hide me</b> on <a href="/me/">My character</a>, or type <code>/web hide</code> in game (<code>/web show</code> undoes it).</p>
+  <p>To hide: tick <b>Hide me</b> on <a href="/me/">My character</a>, or type <code>/web hide</code> in game (<code>/web show</code> undoes it). It can take up to a minute to show everywhere.</p>
+
+  <h2>Posts, messages and chat</h2>
+  <ul>
+    <li><b>Posts</b>, replies, reposts, likes, follows and your bio are public. Bookmarks are only yours. Deleting your post removes its text. If staff remove a post, the staff log keeps a copy.</li>
+    <li><b>Direct messages</b> are readable by you and the person you write to. They are not end-to-end encrypted. Staff have no page to read them; if someone reports a message, staff see that one message.</li>
+    <li><b>Chat</b> is public and shared with the game: what you write in public chat in the hub or hideout can appear on the website, and web chat appears in game. Nothing you type in a raid is sent. Chat messages are deleted after 48 hours.</li>
+    <li><b>Reports and blocks:</b> a report stores a copy of the reported text, who sent it and who reported it. We don't notify people you block, but they can no longer see your posts or message you.</li>
+  </ul>
+  <p>Be careful what you share: don't post your real name, address, school or passwords. Staff will never ask for your password.</p>
 
   <h2>Logging in</h2>
-  <p><code>/web</code> in game gives you a one-time link. Opening it sets a cookie on api.tarkraft.net that keeps you logged in for 30 days on that browser. Log out removes it. We don't use passwords, ads, trackers or analytics on these pages.</p>
+  <p><code>/web</code> in game gives you a one-time link. Opening it sets a cookie on api.tarkraft.net that keeps you logged in for 30 days on that browser. Log out removes it. The PC in your hideout's Intel Center logs you in by itself, for up to 12 hours, only inside the game. We don't use passwords, ads, trackers or analytics on these pages.</p>
 
   <h2>Where it's stored</h2>
   <p>The data is stored by Cloudflare (Workers and D1), which runs api.tarkraft.net. Cloudflare sees your IP address, as any website host does. To have your web data deleted, ask a staff member on <a href="https://discord.gg/7KVa7nMUbP">Discord</a>.</p>
   <footer>Escape From Tarkraft &middot; <a href="/">Home</a> &middot; <a href="/players/">Players</a></footer>
 </div>
-<script src="/js/portal.js?v=1"></script>
+<script src="/js/portal.js?v=5"></script>
 <script>Portal.topbar("");</script>
 </body>
 </html>

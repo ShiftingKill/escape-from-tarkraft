@@ -3,7 +3,8 @@
 (function () {
   "use strict";
   const LOCAL = location.hostname === "127.0.0.1" || location.hostname === "localhost";
-  const API = LOCAL ? `http://${location.hostname}:8787` : "https://api.tarkraft.net";
+  // local test sites: site port 8765 talks to API port 8787, 8766 to 8788, ...
+  const API = LOCAL ? `http://${location.hostname}:${Number(location.port || 8765) + 22}` : "https://api.tarkraft.net";
 
   async function api(path, opts = {}) {
     const init = { credentials: "include", headers: {}, ...opts };
@@ -56,18 +57,68 @@
     set: (n) => (n ? localStorage.setItem("tk_name", n) : localStorage.removeItem("tk_name")),
   };
 
+  const NAV = [["feed", "/feed/", "Feed"], ["players", "/players/", "Players"], ["chat", "/chat/", "Chat"],
+    ["inbox", "/inbox/", "Inbox"], ["me", "/me/", "My character"], ["wiki", "/wiki/", "Wiki"]];
+
   function topbar(active) {
     const host = document.getElementById("topbar");
     if (!host) return;
     const name = who.get();
+    const links = NAV.map(([k, href, label]) => el("a", { href, class: active === k ? "on" : null, "data-nav": k }, label));
     host.replaceChildren(
       el("a", { class: "brand", href: "/" }, el("img", { src: "/img/icon.png", alt: "" }),
         el("span", {}, "Tarkraft")),
-      el("nav", {},
-        el("a", { href: "/players/", class: active === "players" ? "on" : null }, "Players"),
-        el("a", { href: "/me/", class: active === "me" ? "on" : null }, "My character"),
-        el("a", { href: "/wiki/" }, "Wiki")),
+      el("nav", {}, links),
       el("span", { class: "who" }, name ? `Logged in as ${name}` : el("a", { href: "/login/" }, "Log in")));
+    if (name) refreshBadges(true);
+  }
+
+  /** Splits a rendered profile's right column into two tabs, Posts and Gear & stash. Returns the empty Posts pane. */
+  function profileTabs(root) {
+    const cols = root.querySelector(".cols");
+    const gear = el("div", { class: "cols", role: "tabpanel", id: "pane-gear", "aria-labelledby": "tab-gear" }, [...cols.children]);
+    const posts = el("div", { role: "tabpanel", id: "pane-posts", "aria-labelledby": "tab-posts" });
+    const panes = { posts, gear };
+    const tabs = {};
+    const show = (k, focus, first) => {
+      for (const n of Object.keys(panes)) {
+        panes[n].hidden = n !== k;
+        tabs[n].setAttribute("aria-selected", String(n === k));
+        tabs[n].tabIndex = n === k ? 0 : -1;
+      }
+      if (focus) tabs[k].focus();
+      // The customizer's share links live in the hash too (#sim=...): leave those alone on load.
+      if (!first) history.replaceState(null, "", location.pathname + location.search + (k === "gear" ? "#gear" : ""));
+    };
+    for (const [k, label] of [["posts", "Posts"], ["gear", "Gear & stash"]]) {
+      tabs[k] = el("button", { type: "button", role: "tab", id: `tab-${k}`, "aria-controls": `pane-${k}`, onclick: () => show(k),
+        onkeydown: (e) => { if (e.key === "ArrowLeft" || e.key === "ArrowRight") show(k === "posts" ? "gear" : "posts", true); } }, label);
+    }
+    cols.replaceChildren(el("div", { class: "ptabs", role: "tablist", "aria-label": "Profile" }, tabs.posts, tabs.gear), posts, gear);
+    show(location.hash === "#gear" ? "gear" : "posts", false, true);
+    return posts;
+  }
+
+  /** Unread counts on Feed (notifications) and Inbox. Call again after reading either. */
+  let badgeAsk = null;
+  async function refreshBadges(reuse) {
+    try {
+      // Pages draw the bar twice while loading: both draws share one request.
+      if (!reuse || !badgeAsk) {
+        const ask = api("/v1/badges");
+        badgeAsk = ask;
+        setTimeout(() => { if (badgeAsk === ask) badgeAsk = null; }, 5000);
+      }
+      const b = await badgeAsk;
+      for (const [k, n] of [["feed", b.notifications], ["inbox", b.dms]]) {
+        const a = document.querySelector(`#topbar [data-nav="${k}"]`);
+        if (!a) continue;
+        a.querySelector(".badge")?.remove();
+        if (k === "feed") a.href = n > 0 ? "/feed/?tab=notifications" : "/feed/";
+        if (n > 0) a.append(el("span", { class: "badge", "aria-label": `${n} unread` }, n > 99 ? "99+" : String(n)));
+      }
+      return b;
+    } catch { return null; /* logged out or offline: no badges */ }
   }
 
   // ---- skins
@@ -87,21 +138,6 @@
   }
 
   const skinUrl = (p) => (p && p.skin ? API + p.skin : null);
-
-  function skinViewer(canvas, player) {
-    if (!window.skinview3d) return null;
-    const v = new skinview3d.SkinViewer({ canvas, width: 270, height: 380 });
-    v.zoom = 0.85;
-    v.fov = 45;
-    v.controls.enableZoom = false;
-    v.animation = new skinview3d.IdleAnimation();
-    v.playerObject.rotation.y = -0.45;
-    const url = skinUrl(player);
-    const model = player && player.slim ? "slim" : "default";
-    if (url) v.loadSkin(url, { model }).catch(() => v.loadSkin(defaultSkin(), { model }));
-    else v.loadSkin(defaultSkin(), { model });
-    return v;
-  }
 
   function drawHead(canvas, player) {
     const g = canvas.getContext("2d");
@@ -258,10 +294,10 @@
   async function renderProfile(root, data, opts = {}) {
     await iconsReady;
     const p = data.player;
-    const canvas = el("canvas", { "aria-label": `${p.name}'s character` });
+    const stage = el("div", { class: "char3d" });
     const status = p.online ? [el("span", { class: "dot on" }), "Online now"]
       : [el("span", { class: "dot" }), `Last seen ${ago(p.lastSeen)}`];
-    const char = el("div", { class: "char" }, canvas,
+    const char = el("div", { class: "char" }, stage,
       el("div", { class: "name" }, p.name),
       el("div", { class: "meta" }, el("span", { class: "lvl" }, `${p.level || 0}`), " ", p.faction || ""),
       el("div", { class: "meta" }, status),
@@ -293,8 +329,10 @@
     if (opts.extra) right.append(opts.extra);
 
     root.replaceChildren(el("div", { class: "profile" }, char, right));
-    skinViewer(canvas, p);
+    // js/char3d.js is a module, so it may finish loading after this page script.
+    const mountChar = () => window.TarkChar.mount(stage, p, { owner: !!opts.owner });
+    if (window.TarkChar) mountChar(); else window.addEventListener("tarkchar:ready", mountChar, { once: true });
   }
 
-  window.Portal = { API, api, el, ago, fmt, who, topbar, renderProfile, drawHead, itemIcon, iconsReady };
+  window.Portal = { API, api, el, ago, fmt, who, topbar, renderProfile, drawHead, itemIcon, iconsReady, refreshBadges, profileTabs };
 })();

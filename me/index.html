@@ -8,7 +8,8 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png">
 <meta name="theme-color" content="#14130f">
-<link rel="stylesheet" href="/css/portal.css?v=1">
+<link rel="stylesheet" href="/css/portal.css?v=4">
+<link rel="stylesheet" href="/css/social.css?v=1">
 </head>
 <body>
 <div class="wrap">
@@ -16,8 +17,9 @@
   <div id="main"><p class="dim">Loading your character...</p></div>
   <footer>Escape From Tarkraft &middot; <a href="/">Home</a> &middot; <a href="/players/">Players</a> &middot; <a href="/players/privacy.html">Profile privacy</a> &middot; Updates a few minutes behind the game.</footer>
 </div>
-<script src="/js/vendor/skinview3d-3.4.2.js"></script>
-<script src="/js/portal.js?v=1"></script>
+<script type="module" src="/js/char3d.js?v=2"></script>
+<script src="/js/portal.js?v=5"></script>
+<script src="/js/social.js?v=2"></script>
 <script>
 (async function () {
   const { api, el, who, topbar, renderProfile } = Portal;
@@ -56,7 +58,8 @@
     } }, "Log out")));
 
   main.replaceChildren();
-  renderProfile(main, data, { owner: true, extra: settings });
+  await renderProfile(main, data, { owner: true, extra: settings });
+  TarkSocial.mountProfile(Portal.profileTabs(main), data.player, { owner: true });
 })();
 </script>
 </body>

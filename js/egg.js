@@ -20,7 +20,7 @@
       pages: ['/'],                                 // site paths, without .html / index
       target: '#maps .card:nth-child(6) img.shot',  // the "Your hideout" picture
       spot: { left: '24%', bottom: '5%', width: 'max(24px, 6.5%)' }, // on the floor left of the desk
-      code: [85, 64, 37, 82, 58, 78, 67, 68, 88, 69, 81],
+      code: [65, 68, 93, 84, 58, 78, 67, 68, 88, 69, 81],
       coins: 50,
       until: 'January 2',
       ends: '2027-01-03T08:00:00Z'                  // end of January 2, Pacific time

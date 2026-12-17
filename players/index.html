@@ -67,7 +67,7 @@
       const qs = new URLSearchParams({ sort: sort.value, page: String(p) });
       if (q.value.trim()) qs.set("q", q.value.trim());
       try {
-        const data = await api(`/v1/players?${qs}`);
+        const [data] = await Promise.all([api(`/v1/players?${qs}`), Portal.iconsReady]);
         if (p === 0) list.replaceChildren();
         for (const pl of data.players) {
           const head = el("canvas");
@@ -78,7 +78,8 @@
               el("div", { class: "pn" }, pl.name),
               el("div", { class: "ps" }, `Level ${pl.level}${pl.faction ? ` · ${pl.faction}` : ""} · `,
                 pl.online ? el("span", {}, el("span", { class: "dot on" }), "online") : `seen ${ago(pl.lastSeen)}`),
-              sum ? el("div", { class: "ps" }, sum) : null)));
+              sum ? el("div", { class: "ps" }, sum) : null),
+            pl.summary && pl.summary.icon ? Portal.itemIcon(pl.summary.icon, "gun") : null));
         }
         if (p === 0 && !data.players.length) list.append(el("p", { class: "dim" }, "No players found."));
         more.hidden = !data.more;

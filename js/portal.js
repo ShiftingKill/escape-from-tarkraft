@@ -124,20 +124,50 @@
     ["bossKills", "Boss kills"], ["deaths", "Deaths"], ["playtimeMin", "Play time"],
   ];
 
-  function itemIcon(item) {
-    if (!item || !item.icon) return null;
-    const src = item.icon.startsWith("/") ? item.icon : `/img/items/${item.icon}.png`;
-    return el("img", { class: "icon", src, alt: "", loading: "lazy", onerror: (e) => e.target.remove() });
+  // ---- item icons (rendered from the mod's models by TAV: AssetWorkbench/awb/web_icons.py)
+  // File names: <mat>-<cmd>, <mat>, g-<fnv1a32(att)> for a gun build / loose part, r-<receiver> as the
+  // fallback for a build that was never rendered. index.json lists every file, so nothing 404s.
+  let ICONS = new Set();
+  const iconsReady = fetch("/img/items/index.json", { cache: "default" })
+    .then((r) => (r.ok ? r.json() : []))
+    .then((a) => { ICONS = new Set(a); })
+    .catch(() => {});
+
+  function fnv1a32(str) {
+    let h = 0x811c9dc5;
+    for (let i = 0; i < str.length; i++) {
+      h ^= str.charCodeAt(i) & 0xff;
+      h = Math.imul(h, 0x01000193) >>> 0;
+    }
+    return h.toString(16).padStart(8, "0");
+  }
+
+  function iconName(item) {
+    if (!item || !item.mat) return null;
+    const want = [];
+    if (item.att) {
+      want.push(`g-${fnv1a32(item.att)}`);
+      const rc = item.att.split("_")[5];
+      if (rc && rc !== "null") want.push(`r-${rc}`);
+    } else {
+      if (item.cmd !== undefined && item.cmd !== null) want.push(`${item.mat}-${item.cmd}`);
+      want.push(item.mat);
+    }
+    return want.find((n) => ICONS.has(n)) || null;
+  }
+
+  function itemIcon(item, cls = "icon") {
+    const n = iconName(item);
+    return n ? el("img", { class: cls, src: `/img/items/${n}.webp`, alt: "", loading: "lazy", decoding: "async" }) : null;
   }
 
   function slotTile(s) {
     const it = s.item;
     const kids = [el("div", { class: "lab" }, s.label || s.slot)];
     if (!it) {
-      return el("div", { class: "slot empty" }, kids, el("div", { class: "it" }, "Empty"));
+      return el("div", { class: "slot empty" }, kids, el("div", { class: "pic" }), el("div", { class: "it" }, "Empty"));
     }
-    const icon = itemIcon(it);
-    if (icon) kids.unshift(icon);
+    kids.push(el("div", { class: "pic" }, itemIcon(it)));
     kids.push(el("div", { class: "it" }, it.name || it.id || "?"));
     if (it.ammo) kids.push(el("div", { class: "sub" }, `Ammo: ${it.ammo}`));
     if (Array.isArray(it.attachments) && it.attachments.length) {
@@ -225,7 +255,8 @@
       el("div", { class: "money" }, items)) : null;
   }
 
-  function renderProfile(root, data, opts = {}) {
+  async function renderProfile(root, data, opts = {}) {
+    await iconsReady;
     const p = data.player;
     const canvas = el("canvas", { "aria-label": `${p.name}'s character` });
     const status = p.online ? [el("span", { class: "dot on" }), "Online now"]
@@ -238,7 +269,16 @@
 
     const right = el("div", { class: "cols" });
     const slots = p.gear && Array.isArray(p.gear.slots) ? p.gear.slots : [];
-    if (slots.length) right.append(el("div", { class: "box" }, el("h2", {}, "Gear"), el("div", { class: "slots" }, slots.map(slotTile))));
+    if (slots.length) {
+      const gearBox = el("div", { class: "box" }, el("h2", {}, "Gear"), el("div", { class: "slots" }, slots.map(slotTile)));
+      const cos = p.gear.cosmetics;
+      if (cos && typeof cos === "object") {
+        const worn = [["uniform", "Uniform"], ["mask", "Mask"], ["hat", "Hat"]].filter(([k]) => cos[k])
+          .map(([k, l]) => el("span", { class: "chip" }, el("b", {}, `${l}: `), cos[k].name || cos[k].id));
+        if (worn.length) gearBox.append(el("div", { class: "cosm" }, el("span", { class: "dim" }, "Cosmetics "), worn));
+      }
+      right.append(gearBox);
+    }
     const st = statsBlock(p.stats);
     if (st) right.append(st);
     const rb = raidsBlock(p.extra);
@@ -256,5 +296,5 @@
     skinViewer(canvas, p);
   }
 
-  window.Portal = { API, api, el, ago, fmt, who, topbar, renderProfile, drawHead };
+  window.Portal = { API, api, el, ago, fmt, who, topbar, renderProfile, drawHead, itemIcon, iconsReady };
 })();

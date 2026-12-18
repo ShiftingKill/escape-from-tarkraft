@@ -6,8 +6,55 @@
   <atom:link href="https://tarkraft.net/wiki/updates/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Every update to Escape From Tarkraft, the free Tarkov-style extraction shooter for Minecraft Java Edition.</description>
   <language>en</language>
-  <lastBuildDate>Tue, 15 Dec 2026 18:13:03 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 00:32:55 +0000</lastBuildDate>
   <image><url>https://tarkraft.net/img/favicon-192.png</url><title>Escape From Tarkraft patch notes</title><link>https://tarkraft.net/wiki/updates.html</link></image>
+  <item>
+    <title>Release 73: Intel Center PC and Player Profiles Update</title>
+    <link>https://tarkraft.net/wiki/updates/release-73.html</link>
+    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-73.html</guid>
+    <pubDate>Fri, 18 Dec 2026 00:32:55 +0000</pubDate>
+    <description>Your hideout's Intel Center now has a working computer, and every player has a profile on tarkraft.net with a 3D character, a feed, messages and live chat. New armor, a new smoke grenade, a gas mask and military vehicles join the game.</description>
+    <content:encoded><![CDATA[<p>Your hideout's Intel Center now has a working computer, and every player has a profile on tarkraft.net with a 3D character, a feed, messages and live chat. New armor, a new smoke grenade, a gas mask and military vehicles join the game.</p>
+<p>Update the mod to use the Intel Center PC and to see the new items and vehicles.</p>
+<h2>Intel Center PC</h2>
+<ul>
+<li><strong>Sit down at your own computer:</strong> with Intel Center level 2 or 3 and the generator running, right click the desk to sit down, then lean in to use the screens with your mouse.</li>
+<li><strong>More screens with each level:</strong> level 2 has a laptop. Level 3 adds a separate rig with three monitors, and your mouse moves across all of them.</li>
+<li><strong>Tarkraft app:</strong> read the feed, post, like, repost, answer messages and chat from inside the game. You are signed in automatically.</li>
+<li><strong>Intel app:</strong> your Intel Center module, its upgrades and its services on the PC.</li>
+<li><strong>Snake:</strong> a first game for the PC, with a high score.</li>
+<li>If the power goes out, the PC turns off and you stand up.</li>
+<li>The power box behind the laptop moved up the wall, so it no longer overlaps the screen.</li>
+</ul>
+<h2>Player Profiles on tarkraft.net</h2>
+<ul>
+<li><strong>Your character in 3D:</strong> type /web in game for a login link and see your character with the gear you are wearing, updated within about 30 seconds. Drag to turn it, or switch to Sim and try on any armor, helmet, backpack and gun.</li>
+<li><strong>Profile:</strong> level, stats, recent raids and, if you want, your stash.</li>
+<li><strong>Feed:</strong> posts, replies, reposts, quotes, likes and follows. No ads.</li>
+<li><strong>Messages and live chat:</strong> write to other players directly. The website chat and the in-game hub and hideout chat are connected. Raid chat is never shared.</li>
+<li><strong>Privacy:</strong> hide your profile with /web hide, and choose who sees your stash with /web stash public or /web stash private.</li>
+</ul>
+<h2>New Gear</h2>
+<ul>
+<li><strong>Recon Plate Carrier:</strong> class 4 body armor in Multicam, Woodland and Black. Sold by Ragman at loyalty level 3, and found in raids.</li>
+<li><strong>RGD-2 smoke grenade:</strong> a second smoke grenade. Sold by Prapor at loyalty level 1 and Skier at loyalty level 2, and found in raids.</li>
+<li><strong>Gas Mask:</strong> a new cosmetic for 100 TarkCoins. In first person you look through its lenses, which fog with your breath. It shows when you wear no helmet. The view can be turned off in Tarkraft Settings.</li>
+</ul>
+<h2>Maps and Hideout</h2>
+<ul>
+<li><strong>Military vehicles:</strong> light armored vehicles, some with cages or camouflage nets, and cargo trucks now stand on Interchange, Shoreline, Woods and Reserve. They have full collision and stop bullets.</li>
+<li><strong>New Year Tree:</strong> a new hideout decoration in the store for 40 TarkCoins. It is separate from the Christmas event tree.</li>
+<li><strong>More decorations in the store:</strong> a plain New Year Tree, garland lights, a Christmas stocking, five gift boxes, enamel mugs, a Soviet desk and a cargo box, from 5 to 35 TarkCoins. All of them, and the New Year Tree, are modeled by Max.</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li>The SA-58 suppressor now shows on the gun and can be attached on its own. Attaching it replaces the muzzle brake.</li>
+<li>Raid time in your raid history no longer counts the time after your death or after a disconnect.</li>
+<li>Play time experience no longer counts the hours you were offline.</li>
+<li>Loose gun parts and magazines no longer hang on your back. Only guns do.</li>
+<li>Store links in the game open store.tarkraft.net.</li>
+</ul>]]></content:encoded>
+  </item>
   <item>
     <title>Release 72: Minor Fixes</title>
     <link>https://tarkraft.net/wiki/updates/release-72.html</link>

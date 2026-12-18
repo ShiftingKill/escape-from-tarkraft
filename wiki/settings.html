@@ -49,10 +49,12 @@
 <a href="ai-enemies.html">AI enemies</a>
 <a href="health.html">Health and medical</a>
 <a href="survival.html">Survival and skills</a>
+<a href="replays.html">Raid replays</a>
 <h4>Gear</h4>
 <a href="weapons.html">Weapons</a>
 <a href="weapon-mods.html">Weapon mods</a>
 <a href="ammo.html">Ammunition</a>
+<a href="ammo-boxes.html">Ammo boxes</a>
 <a href="armor.html">Armor</a>
 <a href="melee.html">Melee weapons</a>
 <h4>Loot</h4>
@@ -107,10 +109,26 @@ body light, static lights, ray-marched effects, smoke and helicopter effects. Th
 from Medium up, simpler flames on Potato and Low.</li>
 <li><b>World and Distance:</b> gas effects, level of detail (LOD), detailed and medium render distance, distant terrain for the whole map,
 LOD rings, trees and blending, model stand-ins, distant lights and <b>Seasons</b> (Auto: grass and leaves follow the season; Off: always summer).</li>
+<li id="cold"><b>Cold weather</b> (under World and Distance): <b>Cold Breath</b>, <b>Cold Look</b> and <b>Crisp Footsteps</b>
+(Off, When Cold or Always). See <a href="raids.html#cold">cold weather</a>.</li>
+<li id="replays"><b>Raid Replays:</b> <b>Record Raids</b> (Off, Keep With Key or Keep Every Raid), how many automatically
+saved raids are kept, and the list of recorded raids. See <a href="replays.html">Raid replays</a>.</li>
 </ul>
+<h2 id="anti-aliasing">Anti-aliasing and upscaling</h2>
+<ul>
+<li><b>Anti-Aliasing</b> smooths jagged edges on blocks, guns and gear. <b>SMAA</b> keeps the picture sharper, <b>FXAA</b> is cheaper. <b>Auto</b> picks SMAA
+on a dedicated graphics card and FXAA on integrated graphics. Anti-Aliasing Strength sets how much is smoothed.</li>
+<li><b>AMD FSR 1</b> draws the world at a lower resolution and sharpens it back up, for more FPS. It works on every graphics card, not only AMD. Ultra Quality
+draws 77% of your screen size, Quality 67%, Balanced 59% and Performance 50%. Sharpen Only keeps the full resolution. The HUD always stays sharp.</li>
+<li><b>FSR Sharpness</b> sets how much it sharpens. Too high makes edges look crunchy.</li>
+<li><b>Texture Filtering</b> and <b>Anisotropic Filtering</b> are Minecraft's own options. They calm down textures in the distance and at flat angles.</li>
+<li><b>CPU Threads</b> sets how many processor cores load models and gear in the background. Auto leaves two cores free for the game and Windows.</li>
+</ul>
+<p>DLSS, FSR 2 and 3 and frame generation need a renderer Minecraft does not have, so they are not available.</p>
 <h2 id="tips">Performance tips</h2>
 <ul>
 <li>Start from <b>Low</b> or <b>Potato</b> on older computers and laptops.</li>
+<li>If the graphics card is the limit, try AMD FSR 1 on Ultra Quality or Quality before you lower anything else.</li>
 <li>Shadows (sun and flashlight), ray-marched effects and many point lights cost the most.</li>
 <li>Lower the distant terrain and LOD settings on the big maps.</li>
 <li>Don't add a shader pack: lighting and shadows are built in.</li>

@@ -15,7 +15,7 @@ const MAX_SAVED = 10;
 const HASH = "#sim=";
 
 let libP = null, store = null, iconSet = null, iconsP = null;
-const lib = () => (libP ||= import("./gear3d.js?v=1"));
+const lib = () => (libP ||= import("./gear3d.js?v=2"));
 
 function ensureCss() {
   if (document.querySelector("link[data-tkc]")) return;

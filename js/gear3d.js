@@ -30,6 +30,18 @@ function cz(part, name) {
   return m && m.length ? (m[2] + m[5]) / 2 : null;
 }
 
+/** A barrel with rail_thread + rail_thread_anchor moves every muzzle device of the gun by the difference, so one
+ *  set of muzzle files fits barrels of any length (AttachmentRails.snapMuzzleToBarrel). */
+function threadMuzzle(placed) {
+  for (const [b] of placed) {
+    const at = b.c === 4 && (b.k || {}).rail_thread, home = b.c === 4 && (b.k || {}).rail_thread_anchor;
+    if (!at || !home || !at.length || !home.length) continue;
+    const d = [0, 1, 2].map((i) => (at[i] + at[i + 3] - home[i] - home[i + 3]) / 2);
+    for (const p of placed) if (p[0].c === 1) p[1] = p[1].map((v, i) => v + d[i]);
+    return;
+  }
+}
+
 /** names: the attachment string's part names (no "null"). own / shared: name -> part. Returns [[part, [dx,dy,dz]]]
  *  in the order of names (offsets in file pixels), or null when a part is unknown. */
 export function assemble(names, own, shared) {
@@ -105,6 +117,7 @@ export function assemble(names, own, shared) {
     }
   }
   for (const p of pending) if (own[p[0].n]) p[0] = own[p[0].n]; // no socket: the gun's own copy
+  threadMuzzle(placed);
   return names.map((n) => by.get(n));
 }
 

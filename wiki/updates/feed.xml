@@ -6,8 +6,29 @@
   <atom:link href="https://tarkraft.net/wiki/updates/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Every update to Escape From Tarkraft, the free Tarkov-style extraction shooter for Minecraft Java Edition.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 18 Dec 2026 10:44:34 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 11:28:43 +0000</lastBuildDate>
   <image><url>https://tarkraft.net/img/favicon-192.png</url><title>Escape From Tarkraft patch notes</title><link>https://tarkraft.net/wiki/updates.html</link></image>
+  <item>
+    <title>Release 78: Rail, Mount and Intel Center Fixes</title>
+    <link>https://tarkraft.net/wiki/updates/release-78.html</link>
+    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-78.html</guid>
+    <pubDate>Fri, 18 Dec 2026 11:28:43 +0000</pubDate>
+    <description>Optics sit correctly on several rails that were off, and a disconnect at the Intel Center is fixed.</description>
+    <content:encoded><![CDATA[<p>Optics sit correctly on several rails that were off, and a disconnect at the Intel Center is fixed.</p>
+<p>Update the mod to get the fixes.</p>
+<h2>Sights and optics</h2>
+<ul>
+<li><strong>G36:</strong> the top rail and its iron sights are back on the weapon. They had been missing, which left optics floating above the receiver.</li>
+<li><strong>AK-75M B-13V mount:</strong> optics sit on the centre line of the rail instead of slightly to one side, and no longer slide to the very back of the mount.</li>
+<li><strong>SVDM:</strong> optics are centred on the receiver rail.</li>
+<li><strong>SCAR PDW, SCAR SBR and SKS Golden:</strong> optics sit down on the rail instead of slightly above it.</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li><strong>Disconnect when a screen was closed by the server:</strong> the client no longer drops to "Network Protocol Error" when the server closes a screen at the same moment the screen is closing itself, for example the Intel Center PC while aiming.</li>
+<li><strong>Intel Center while aiming:</strong> holding aim and sweeping across the Intel Center screens no longer sits you down at them (server update).</li>
+</ul>]]></content:encoded>
+  </item>
   <item>
     <title>Release 77: Third-Person Gun Handling and Rail-Mounted Iron Sights</title>
     <link>https://tarkraft.net/wiki/updates/release-77.html</link>

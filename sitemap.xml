@@ -147,11 +147,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://tarkraft.net/wiki/replays.html</loc>
-    <lastmod>2026-12-17</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://tarkraft.net/wiki/weapons.html</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.7</priority>
@@ -702,16 +697,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://tarkraft.net/wiki/weapons/tx-15-dml.html</loc>
-    <lastmod>2026-12-17</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://tarkraft.net/wiki/weapons/tx-15-dml-d-warrior.html</loc>
-    <lastmod>2026-12-17</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://tarkraft.net/wiki/weapons/thunderbird.html</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.5</priority>
@@ -748,31 +733,6 @@
   </url>
   <url>
     <loc>https://tarkraft.net/wiki/weapons/z-15.html</loc>
-    <lastmod>2026-12-17</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://tarkraft.net/wiki/weapons/mp-133.html</loc>
-    <lastmod>2026-12-17</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://tarkraft.net/wiki/weapons/mp-153.html</loc>
-    <lastmod>2026-12-17</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://tarkraft.net/wiki/weapons/mp-155.html</loc>
-    <lastmod>2026-12-17</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://tarkraft.net/wiki/weapons/toz-106.html</loc>
-    <lastmod>2026-12-17</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://tarkraft.net/wiki/weapons/ks-23m.html</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.5</priority>
   </url>
@@ -838,11 +798,6 @@
   </url>
   <url>
     <loc>https://tarkraft.net/wiki/ammo.html</loc>
-    <lastmod>2026-12-17</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://tarkraft.net/wiki/ammo-boxes.html</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.7</priority>
   </url>
@@ -1010,6 +965,11 @@
     <loc>https://tarkraft.net/wiki/barters.html</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tarkraft.net/wiki/updates/release-74.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://tarkraft.net/wiki/updates/release-73.html</loc>

@@ -6,8 +6,79 @@
   <atom:link href="https://tarkraft.net/wiki/updates/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Every update to Escape From Tarkraft, the free Tarkov-style extraction shooter for Minecraft Java Edition.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 18 Dec 2026 00:32:55 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 00:59:33 +0000</lastBuildDate>
   <image><url>https://tarkraft.net/img/favicon-192.png</url><title>Escape From Tarkraft patch notes</title><link>https://tarkraft.net/wiki/updates.html</link></image>
+  <item>
+    <title>Release 74: Shotguns, TX-15, Raid Replays and Graphics Update</title>
+    <link>https://tarkraft.net/wiki/updates/release-74.html</link>
+    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-74.html</guid>
+    <pubDate>Fri, 18 Dec 2026 00:59:33 +0000</pubDate>
+    <description>Five shotguns, two TX-15 rifles, about 100 new stocks and grips, 103 new rounds and ammo boxes join the game. Raids can now be recorded and watched again from any camera. Winter raids and night raids now look and sound cold. Scopes have their real magnification and show your own gun in front of the lens, everyone in the raid sees your reloads, and there are new anti-aliasing and upscaling settings.</description>
+    <content:encoded><![CDATA[<p>Five shotguns, two TX-15 rifles, about 100 new stocks and grips, 103 new rounds and ammo boxes join the game. Raids can now be recorded and watched again from any camera. Winter raids and night raids now look and sound cold. Scopes have their real magnification and show your own gun in front of the lens, everyone in the raid sees your reloads, and there are new anti-aliasing and upscaling settings.</p>
+<p>Update the mod to see the new weapons and items.</p>
+<h2>New Weapons</h2>
+<ul>
+<li><strong>MP-133:</strong> pump-action 12 gauge. Sold by Prapor at loyalty level 1.</li>
+<li><strong>MP-153:</strong> semi-automatic 12 gauge with wood or polymer furniture. Sold by Prapor at loyalty level 2.</li>
+<li><strong>MP-155:</strong> semi-automatic 12 gauge with walnut furniture. Sold by Jaeger at loyalty level 2.</li>
+<li><strong>TOZ-106:</strong> bolt-action 20 gauge with a folding stock. Sold by Jaeger at loyalty level 1.</li>
+<li><strong>KS-23M:</strong> pump-action 23 mm carbine, with buckshot, a slug and a flashbang round. Sold by Prapor at loyalty level 3.</li>
+<li><strong>TX-15 DML:</strong> semi-automatic 5.56x45mm rifle. Sold by Mechanic and Peacekeeper at loyalty level 3.</li>
+<li><strong>TX-15 DML D-WARRIOR:</strong> a short, fully equipped TX-15 in tan and black. Sold by Peacekeeper at loyalty level 4.</li>
+<li>The MP shotguns share magazine tubes from 4 to 8 shells. Longer tubes need a longer barrel.</li>
+</ul>
+<h2>Weapon Mods</h2>
+<ul>
+<li><strong>AR-15 stocks, grips and buffer tubes:</strong> 101 new parts. They fit the AR platform rifles that take them, not only the TX-15.</li>
+<li><strong>TX-15 parts:</strong> barrels from 10.3 to 20 inches, handguards, suppressors, muzzle brakes, magazines and iron sights. Many also fit other AR platform rifles.</li>
+</ul>
+<h2>Ammunition</h2>
+<ul>
+<li><strong>103 new rounds</strong> across nearly every caliber, plus the new calibers 20x70mm and 23x75mmR.</li>
+<li><strong>Ammo boxes:</strong> 175 boxes with a full pack of one round. Right click to unpack one. Traders sell them and they can be found in raids.</li>
+</ul>
+<h2>Reloading</h2>
+<ul>
+<li><strong>Quick reload:</strong> press R twice to reload about a third faster. The old magazine drops to the ground, and anyone can pick it up. A normal reload still puts it back in your inventory.</li>
+<li><strong>Visible to everyone:</strong> other players now see you reload, work the bolt or pump, draw and inspect your weapon, and you see them.</li>
+</ul>
+<h2>Raid Replays</h2>
+<ul>
+<li><strong>Record your raids:</strong> every raid is recorded while you play. Press F9 during the raid or right after it to keep the recording. Tarkraft Settings has Keep Every Raid and Off.</li>
+<li><strong>Watch them again:</strong> RAID REPLAYS on the main menu lists your recordings. Jump to any moment, slow it down or speed it up, and leave your own eyes with a free camera.</li>
+<li><strong>Cameras:</strong> a camera can stand still, follow a player or stay behind the shoulder, and your own first-person view is there too. Set keyframes and a camera glides through them on a smooth path.</li>
+<li><strong>Final cut and video:</strong> line up shots from different cameras and save them as a video of up to 4K and 120 frames per second, with motion blur and game sound. There is a vertical size for Shorts.</li>
+<li>A replay holds only what your game was shown in the raid. It contains no chat and no voice chat, and it stays on your computer.</li>
+</ul>
+<h2>Cold Weather</h2>
+<ul>
+<li><strong>Cold breath:</strong> when it is cold, players and AI breathe out a faint, soft wisp from the mouth that stays with the face as they move. It is quicker and a little thicker for a while after running. Your own breath shows in first person as a soft, nearly clear haze at the bottom of the view and is left out while aiming.</li>
+<li><strong>Colder look:</strong> the picture turns slightly bluer and clearer in the cold, most of all inside Factory.</li>
+<li><strong>Crisp footsteps:</strong> footsteps have a clear, hard edge that changes with the ground: tile clicks, metal rings, wood knocks, snow and gravel crunch, and the room around you answers. The sounds are the same ones, and the distance at which footsteps are heard has not changed.</li>
+<li>It is cold in winter raids on every map and in night raids all year. Winter nights are the coldest.</li>
+<li>These are looks and sounds only. The cold never damages or slows you. Each of the three can be turned off in Tarkraft Settings.</li>
+</ul>
+<h2>Scopes</h2>
+<ul>
+<li><strong>Real magnification:</strong> every scope now enlarges by the number it carries, at any field of view setting. ACOG and PSO-1 are 4x, the EOTech HHS is 3x, the 2x AK scope is 2x, and the FLIR RS-32 goes from 2.25x to 9x.</li>
+<li>The 1-6x scopes now go from a true 1x to 6x.</li>
+<li>Your own barrel, handguard and front sight are now visible through magnified scopes, as sharp as the world behind them. It can be turned off in Tarkraft Settings.</li>
+<li><strong>EOTech HHS:</strong> press Alt and T to flip the magnifier aside or back in. Your hand moves it, and the picture changes from 3x to the plain holographic sight.</li>
+</ul>
+<h2>Graphics and Performance</h2>
+<ul>
+<li><strong>Anti-aliasing:</strong> FXAA or SMAA with adjustable strength. The default picks the right one for your graphics card.</li>
+<li><strong>AMD FSR 1:</strong> renders at a lower resolution and sharpens the picture for more frames per second. Works on every graphics card.</li>
+<li><strong>CPU Threads:</strong> gun, armor and prop models now load on several processor cores.</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li>Bodies fall all the way to the ground or into the water, for example after a death in a helicopter, and are looted where they land.</li>
+<li>Dropped items no longer stop in the air on long falls.</li>
+<li>The eyepieces of the ACOG and the FLIR sight no longer show as a bright white ring.</li>
+<li>Peacekeeper's prices for 28 guns and 6 rounds were far too high and are now correct.</li>
+</ul>]]></content:encoded>
+  </item>
   <item>
     <title>Release 73: Intel Center PC and Player Profiles Update</title>
     <link>https://tarkraft.net/wiki/updates/release-73.html</link>

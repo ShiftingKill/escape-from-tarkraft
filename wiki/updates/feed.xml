@@ -6,8 +6,47 @@
   <atom:link href="https://tarkraft.net/wiki/updates/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Every update to Escape From Tarkraft, the free Tarkov-style extraction shooter for Minecraft Java Edition.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 18 Dec 2026 00:59:33 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 04:12:25 +0000</lastBuildDate>
   <image><url>https://tarkraft.net/img/favicon-192.png</url><title>Escape From Tarkraft patch notes</title><link>https://tarkraft.net/wiki/updates.html</link></image>
+  <item>
+    <title>Release 75: Weapon Handling, Grenade Blast Waves and Visibility Update</title>
+    <link>https://tarkraft.net/wiki/updates/release-75.html</link>
+    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-75.html</guid>
+    <pubDate>Fri, 18 Dec 2026 04:12:25 +0000</pubDate>
+    <description>Aiming has weight now, grenades send a blast wave through the grass, and players and AI are no longer hidden while they are in plain view. The new ammunition and several new weapon parts were brought in line with the original models.</description>
+    <content:encoded><![CDATA[<p>Aiming has weight now, grenades send a blast wave through the grass, and players and AI are no longer hidden while they are in plain view. The new ammunition and several new weapon parts were brought in line with the original models.</p>
+<p>Update the mod to get the new aiming, the blast waves and the model fixes.</p>
+<h2>Weapon Handling</h2>
+<ul>
+<li><strong>Weighted aiming:</strong> raising a weapon to the sights is no longer a fixed, instant blend. The weapon speeds up, arrives at the eye and settles, and it tilts slightly while it is on its way.</li>
+<li><strong>Ergonomics matter:</strong> a light, ergonomic weapon is on target in about a fifth of a second. A heavy build takes about twice as long.</li>
+<li><strong>Momentum when turning:</strong> the weapon follows a quick turn a little behind your view and then catches up. The effect is much smaller while aiming, so the sight stays on the target.</li>
+<li><strong>Breathing:</strong> the sight drifts very slightly while you hold an aim.</li>
+</ul>
+<h2>Grenades and Explosions</h2>
+<ul>
+<li><strong>Blast wave:</strong> frag grenades, explosive rounds, mines and mortar strikes send a pressure wave across the ground. Grass, plants and bushes lean away from the blast and settle again within about a second.</li>
+<li>The wave follows the ground and stops at walls and large objects, so plants behind cover do not move.</li>
+<li><strong>Debris:</strong> an explosion throws up pieces and dust of the ground it went off on: dirt from dirt, snow from snow, chips from concrete.</li>
+<li>Flashbangs give a much weaker wave. Smoke grenades give none.</li>
+<li>Tarkraft Settings has a Blast Waves option to turn it off.</li>
+</ul>
+<h2>Visibility</h2>
+<ul>
+<li>Players and AI standing behind low walls, slabs, stairs and other half-height cover are now shown whenever part of them is in view.</li>
+<li>A shoulder or an arm showing around a corner is enough to see someone, for example down a long hallway.</li>
+<li>Anyone who fires at you from close range is shown right away, and two players who can see each other always appear to each other at the same moment.</li>
+<li>Tree cover hides players less at long range and no longer makes them flicker in and out.</li>
+<li><strong>Thermal scope:</strong> players and AI at long range now have a heat signature in the FLIR sight.</li>
+</ul>
+<h2>Ammunition and Weapon Models</h2>
+<ul>
+<li><strong>Ammunition:</strong> the 103 rounds added in the last update now use the same brass, copper and proportions as the original rounds, and their icons sit centred in the inventory like the originals. Marked tips and shotgun hull colours still tell them apart.</li>
+<li><strong>TX-15 and AR magazines:</strong> the new 5.56 magazines were too small and now match the size of the original ones.</li>
+<li><strong>KS-23M:</strong> the pistol grip was mounted backwards and now faces the right way.</li>
+<li><strong>EOTech HHS:</strong> the magnified picture is now centred in the magnifier's eyepiece.</li>
+</ul>]]></content:encoded>
+  </item>
   <item>
     <title>Release 74: Shotguns, TX-15, Raid Replays and Graphics Update</title>
     <link>https://tarkraft.net/wiki/updates/release-74.html</link>

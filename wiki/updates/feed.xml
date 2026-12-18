@@ -6,8 +6,53 @@
   <atom:link href="https://tarkraft.net/wiki/updates/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Every update to Escape From Tarkraft, the free Tarkov-style extraction shooter for Minecraft Java Edition.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 18 Dec 2026 05:06:38 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 10:44:34 +0000</lastBuildDate>
   <image><url>https://tarkraft.net/img/favicon-192.png</url><title>Escape From Tarkraft patch notes</title><link>https://tarkraft.net/wiki/updates.html</link></image>
+  <item>
+    <title>Release 77: Third-Person Gun Handling and Rail-Mounted Iron Sights</title>
+    <link>https://tarkraft.net/wiki/updates/release-77.html</link>
+    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-77.html</guid>
+    <pubDate>Fri, 18 Dec 2026 10:44:34 +0000</pubDate>
+    <description>Players and NPCs now hold, aim, fire and reload their weapons properly when seen from outside, flip-up iron sights become their own rail-mounted parts, and several sights get lens glass.</description>
+    <content:encoded><![CDATA[<p>Players and NPCs now hold, aim, fire and reload their weapons properly when seen from outside, flip-up iron sights become their own rail-mounted parts, and several sights get lens glass.</p>
+<p>Update the mod before joining: the server will be updated after this release.</p>
+<h2>Third person</h2>
+<ul>
+<li><strong>Weapon hold:</strong> rifles, battle rifles, SMGs, shotguns, LMGs, bolt-action rifles and pistols each have a low ready and a shouldered aim, with elbows and hands placed on the weapon's own grip points. The old crossbow-style pose is gone.</li>
+<li><strong>Aiming is visible:</strong> when another player or an NPC aims down sights or fires, their character raises the weapon to eye level with the stock at the shoulder. The muzzle follows where they look, standing and crouched.</li>
+<li><strong>Recoil:</strong> each shot rocks the torso back slightly while the head stays on target. Automatic fire reads as a sustained push.</li>
+<li><strong>Reloads:</strong> the support hand takes the magazine out, moves it to the vest (or to the hip when no rig is worn), brings a fresh one back and seats it, with the magazine in the hand.</li>
+<li><strong>Seated players</strong> keep the weapon shouldered and clear of their legs.</li>
+<li><strong>Slung weapons:</strong> weapons carried on the back lie flat against the back, centred and angled over a shoulder, instead of standing high above the head. They lean and crouch with the body and sit outside a backpack.</li>
+<li>The same hold is used for your own character in F5 and in the inventory preview.</li>
+<li>The Elbows and Knees toggle and slider were removed from Tarkraft Settings. Limb bending is always on.</li>
+</ul>
+<h2>Iron sights</h2>
+<ul>
+<li><strong>Flip-up sights are separate parts.</strong> The front and rear sights of the HK416C, Mk18, Mk18 Burst, SR-16, Mk 11, AR-762 and Beowulf TCR are now their own items in two new weapon slots and sit on the weapon's rails.</li>
+<li><strong>No more floating front sight:</strong> the HK416C front sight sits on the handguard rail and comes off with the handguard.</li>
+<li><strong>Sights fold under an optic:</strong> fitting any optic folds the flip-up sights down; with no optic they stand up.</li>
+<li>Existing weapons keep their sights. Removing a sight in the gunsmith is remembered.</li>
+<li>Mechanic sells both flip-up pairs.</li>
+</ul>
+<h2>Sights and optics</h2>
+<ul>
+<li><strong>Lens glass:</strong> EOTech-type holographic sights, the OKP-7, the UTG tube sight and the open red dots now have subtle glass in their windows instead of an empty frame.</li>
+<li><strong>AK-75M UTG and T-12:</strong> the aiming plane is centred in the sight window, and the T-12 faces the shooter.</li>
+</ul>
+<h2>Weapons</h2>
+<ul>
+<li><strong>TX-15 DML and TX-15 DML D-WARRIOR:</strong> rebuilt lower receiver, controls and charging handle, a magazine well that fits 5.56 magazines, and working eye points for optics on the D-WARRIOR.</li>
+<li><strong>Shotgun inspection:</strong> the KS-23M, MP-133, MP-153, MP-155 and M870T now turn the right way when inspected and stay fully in view.</li>
+<li><strong>Hot barrels:</strong> the glow on a hot barrel or suppressor no longer shows bright lines along the model's edges.</li>
+<li><strong>Weapon loading:</strong> a weapon whose model is still loading is drawn as empty until it is ready, instead of briefly showing a carrot on a stick.</li>
+</ul>
+<h2>Raid replays</h2>
+<ul>
+<li><strong>Smoother playback:</strong> the recorded player no longer stutters during playback and export, most visibly at 30 fps, and first-person turning is smoother.</li>
+<li><strong>Exports:</strong> each frame waits for weapon models that are still loading, and MP4 files carry complete colour information for video players and editors.</li>
+</ul>]]></content:encoded>
+  </item>
   <item>
     <title>Release 76: Offset Sight Fix</title>
     <link>https://tarkraft.net/wiki/updates/release-76.html</link>

@@ -99,3 +99,69 @@
   s.defer = true;
   document.head.appendChild(s);
 })();
+
+// In-game pictures (tw/media.py): before/after slider for two-picture comparisons, keyboard-friendly lightbox.
+// Without JavaScript both still work: comparisons show side by side, picture links open the full-size image.
+(function () {
+  document.querySelectorAll('.cmp2').forEach(function (c) {
+    var f = c.querySelectorAll('figure');
+    if (f.length !== 2) return;
+    var a = f[0].querySelector('img'), b = f[1].querySelector('img');
+    if (!a || !b) return;
+    var ra = a.getAttribute('width') / a.getAttribute('height'), rb = b.getAttribute('width') / b.getAttribute('height');
+    if (!(Math.abs(ra - rb) < 0.02)) return;
+    function lab(fig, d) { var x = fig.querySelector('figcaption b'); return x ? x.textContent.replace(/\.$/, '') : d; }
+    var la = lab(f[0], 'Before'), lb = lab(f[1], 'After');
+    var caps = [f[0], f[1]].map(function (fig) { var x = fig.querySelector('figcaption'); return x ? x.innerHTML : ''; });
+    var stage = document.createElement('div'); stage.className = 'cmp-stage';
+    var base = b.cloneNode(); base.removeAttribute('loading');
+    var top = document.createElement('div'); top.className = 'cmp-top';
+    var over = a.cloneNode(); over.removeAttribute('loading'); top.appendChild(over);
+    var line = document.createElement('div'); line.className = 'cmp-line';
+    var r = document.createElement('input'); r.type = 'range'; r.min = 0; r.max = 100; r.value = 50; r.className = 'cmp-range';
+    r.setAttribute('aria-label', 'Compare ' + la + ' (left) and ' + lb + ' (right)');
+    var tl = document.createElement('span'); tl.className = 'cmp-tag l'; tl.textContent = la;
+    var tr = document.createElement('span'); tr.className = 'cmp-tag r'; tr.textContent = lb;
+    [base, top, line, tl, tr, r].forEach(function (n) { stage.appendChild(n); });
+    var fig = document.createElement('figure'); fig.appendChild(stage);
+    var cap = document.createElement('figcaption');
+    cap.innerHTML = 'Drag to compare. Left: ' + caps[0] + ' &middot; Right: ' + caps[1];
+    fig.appendChild(cap);
+    function set() { stage.style.setProperty('--x', r.value + '%'); }
+    r.addEventListener('input', set); set();
+    c.innerHTML = ''; c.appendChild(fig); c.classList.add('cmp-on');
+  });
+
+  var links = Array.prototype.slice.call(document.querySelectorAll('a.lb'));
+  if (!links.length || typeof HTMLDialogElement !== 'function') return;
+  var d = document.createElement('dialog');
+  d.className = 'lbx'; d.setAttribute('aria-label', 'Picture viewer');
+  d.innerHTML = '<img alt=""><p></p><button type="button" class="lbx-x" aria-label="Close">&times;</button>' +
+    '<button type="button" class="lbx-p" aria-label="Previous picture">&lsaquo;</button>' +
+    '<button type="button" class="lbx-n" aria-label="Next picture">&rsaquo;</button>';
+  document.body.appendChild(d);
+  var img = d.querySelector('img'), cap = d.querySelector('p'), cur = 0, from = null;
+  function show(i) {
+    cur = (i + links.length) % links.length;
+    var a = links[cur], t = a.querySelector('img');
+    img.src = a.getAttribute('href'); img.alt = t ? t.alt : '';
+    cap.textContent = a.getAttribute('data-cap') || '';
+  }
+  links.forEach(function (a, i) {
+    a.addEventListener('click', function (e) {
+      if (e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+      e.preventDefault(); from = a; show(i);
+      d.querySelector('.lbx-p').hidden = d.querySelector('.lbx-n').hidden = links.length < 2;
+      d.showModal();
+    });
+  });
+  d.querySelector('.lbx-x').addEventListener('click', function () { d.close(); });
+  d.querySelector('.lbx-p').addEventListener('click', function () { show(cur - 1); });
+  d.querySelector('.lbx-n').addEventListener('click', function () { show(cur + 1); });
+  d.addEventListener('click', function (e) { if (e.target === d || e.target === img) d.close(); });
+  d.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft') { e.preventDefault(); show(cur - 1); }
+    else if (e.key === 'ArrowRight') { e.preventDefault(); show(cur + 1); }
+  });
+  d.addEventListener('close', function () { img.removeAttribute('src'); if (from) from.focus(); });
+})();

@@ -6,8 +6,21 @@
   <atom:link href="https://tarkraft.net/wiki/updates/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Every update to Escape From Tarkraft, the free Tarkov-style extraction shooter for Minecraft Java Edition.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 19 Dec 2026 13:14:54 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 14:46:30 +0000</lastBuildDate>
   <image><url>https://tarkraft.net/img/favicon-192.png</url><title>Escape From Tarkraft patch notes</title><link>https://tarkraft.net/wiki/updates.html</link></image>
+  <item>
+    <title>Release 82: Facility Directory Clean-up</title>
+    <link>https://tarkraft.net/wiki/updates/release-82.html</link>
+    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-82.html</guid>
+    <pubDate>Sat, 19 Dec 2026 14:46:30 +0000</pubDate>
+    <description>A small fix for the Hangout's facility directory.</description>
+    <content:encoded><![CDATA[<p>A small fix for the Hangout's facility directory.</p>
+<h2>The Hangout</h2>
+<ul>
+<li><strong>Gate list:</strong> the list of gates on the right is back as it was, with each gate's name, what is near it and how many players stand there. It is now in order, A to H.</li>
+<li><strong>Plan:</strong> the plan on the left no longer prints room names over each other. It shows the ring, the gate letters and the traders; hover a trader or a gate for its name.</li>
+</ul>]]></content:encoded>
+  </item>
   <item>
     <title>Release 81: The Location Board, a Rebuilt Chernarus, the Insurance Screen and a Smoother Hangout</title>
     <link>https://tarkraft.net/wiki/updates/release-81.html</link>

@@ -1,0 +1,17 @@
+{
+ "updated": "2026-12-19T18:30:21Z",
+ "total": 105600,
+ "modrinth": 68412,
+ "curseforge": 37188,
+ "parts": {
+  "mr_pack": 61497,
+  "mr_mod": 6915,
+  "cf_pack": 15674,
+  "cf_mod": 21514
+ },
+ "checked": {
+  "modrinth": "2026-12-19T18:30:18Z",
+  "curseforge": "2026-12-19T18:30:21Z"
+ },
+ "errors": []
+}

@@ -75,51 +75,6 @@
 </ul>]]></content:encoded>
   </item>
   <item>
-    <title>Release 79: The Hangout, Squad Voice and the New Raid Queue</title>
-    <link>https://tarkraft.net/wiki/updates/release-79.html</link>
-    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-79.html</guid>
-    <pubDate>Sat, 19 Dec 2026 07:42:44 +0000</pubDate>
-    <description>A shared bunker for everyone between raids, a PLAY screen with live queue numbers, a voice channel for your squad, and a raid queue that fills raids before it opens new ones.</description>
-    <content:encoded><![CDATA[<p>A shared bunker for everyone between raids, a PLAY screen with live queue numbers, a voice channel for your squad, and a raid queue that fills raids before it opens new ones.</p>
-<p>Update the mod to visit the Hangout.</p>
-<h2>The Hangout</h2>
-<ul>
-<li><strong>A shared bunker:</strong> a ring-shaped underground facility built round a garden under a glass dome, with four wings of labs, offices, clinics and workshops, and four halls between them: the Mess Hall, the Lounge, Operations and Hydroponics. Nobody can be hurt there, no weapon works, and nothing can be lost.</li>
-<li><strong>Getting there:</strong> the security door in your hideout now lists Security and Hangout. The hideout overhead view has a HANGOUT button, the main UI has a HANGOUT tab, and the /hangout command works too.</li>
-<li><strong>Pick your gate:</strong> a map of the ring shows the eight gates and how many players stand near each one. Choose where you arrive, or move from gate to gate.</li>
-<li><strong>Raid boards:</strong> screens all through the facility show the queue for every map, the raids in progress, and the latest kills and extracts. A four-sided jumbotron hangs from the dome over the garden with a ticker ring under it.</li>
-<li><strong>Raid terminals:</strong> queue for a raid at a terminal. One player uses a terminal at a time, and everyone nearby sees the choice being made on its screen. Operations has twelve of them in front of a video wall, and every gate hall has two.</li>
-<li><strong>Traders:</strong> all eight traders stand at their counters round the ring. Walk up to one and press F to trade.</li>
-<li><strong>Travelators:</strong> moving walkways on the upper gallery of each wing carry you along, standing or walking.</li>
-<li><strong>Sliding doors:</strong> frosted glass doors slide open as you walk up to them.</li>
-<li><strong>Day and night:</strong> the garden is bright by day and dim at night. The rooms and corridors stay lit.</li>
-<li><strong>Meet people:</strong> the F menu on other players and proximity voice chat work as they do in a hideout.</li>
-</ul>
-<h2>PLAY Screen</h2>
-<ul>
-<li><strong>New PLAY screen:</strong> a card for every map with live numbers: raids running, lobbies filling and the wait. Deploy, leave the queue and insure your gear from one screen, in your hideout or in the Hangout.</li>
-<li><strong>Tabs on every screen:</strong> the tab strip now stays at the top of the store, the traders, the flea market, the hideout page, PLAY and the Hangout map, in the same place as on the inventory. Any tab takes you to any other.</li>
-</ul>
-<h2>Raid Queue</h2>
-<ul>
-<li><strong>Raids fill up first:</strong> when few raids of a map are still free, a new lobby waits longer for more players before it deploys. On a quiet server the wait is the same as before.</li>
-<li><strong>A place in line:</strong> when every raid of a map is taken, you get a place in line and an estimate of the wait. You are no longer told the crew is full.</li>
-<li><strong>Ready votes:</strong> a majority vote still deploys a lobby early, once it has been open for 20 seconds, or longer when raids of that map are running short.</li>
-<li><strong>Squads stay together:</strong> a squad is placed in a raid as a whole or not at all.</li>
-</ul>
-<h2>Squad Voice</h2>
-<ul>
-<li><strong>Talk to your squad only:</strong> hold J to speak to your squad mates wherever they are. They hear you like a radio, without direction or distance, and nobody else hears it.</li>
-<li><strong>Settings:</strong> Tarkraft Settings has Squad Voice on or off, and the key can be changed in Controls. Proximity voice works as before.</li>
-</ul>
-<h2>Fixes</h2>
-<ul>
-<li><strong>Queue:</strong> squad members who are offline, in the hub or on Chernarus are no longer pulled into the queue with their leader (server update).</li>
-<li><strong>Queue:</strong> a raid no longer starts early, or gets stuck, after a player quits from its lobby (server update).</li>
-<li><strong>Queue:</strong> you can no longer travel to Chernarus while queued for a raid. Leave the queue first (server update).</li>
-</ul>]]></content:encoded>
-  </item>
-  <item>
     <title>Release 78: Rail, Mount and Intel Center Fixes</title>
     <link>https://tarkraft.net/wiki/updates/release-78.html</link>
     <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-78.html</guid>

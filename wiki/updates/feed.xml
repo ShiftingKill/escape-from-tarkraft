@@ -6,8 +6,61 @@
   <atom:link href="https://tarkraft.net/wiki/updates/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Every update to Escape From Tarkraft, the free Tarkov-style extraction shooter for Minecraft Java Edition.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 19 Dec 2026 09:01:04 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 13:14:54 +0000</lastBuildDate>
   <image><url>https://tarkraft.net/img/favicon-192.png</url><title>Escape From Tarkraft patch notes</title><link>https://tarkraft.net/wiki/updates.html</link></image>
+  <item>
+    <title>Release 81: The Location Board, a Rebuilt Chernarus, the Insurance Screen and a Smoother Hangout</title>
+    <link>https://tarkraft.net/wiki/updates/release-81.html</link>
+    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-81.html</guid>
+    <pubDate>Sat, 19 Dec 2026 13:14:54 +0000</pubDate>
+    <description>A new way to pick your raid, a Chernarus full of loot, wrecks and hordes, insurance you can use without a chest screen, Hangout boards that show in your scope, and a Hangout that stays smooth when it is crowded.</description>
+    <content:encoded><![CDATA[<p>A new way to pick your raid, a Chernarus full of loot, wrecks and hordes, insurance you can use without a chest screen, Hangout boards that show in your scope, and a Hangout that stays smooth when it is crowded.</p>
+<p>Update the mod to get the new screens.</p>
+<h2>Picking a Raid</h2>
+<ul>
+<li><strong>Location board:</strong> the PLAY screen now shows every location on a dark map board. Each location is a slot with a map in it, joined to the others by dotted lines. A filled map is a location you can raid; an empty map is one that is not open yet.</li>
+<li><strong>Click to select:</strong> click a location to select it. The panel on the right shows its name, a short description, the raid length and what is happening there right now.</li>
+<li><strong>Same quick start:</strong> DEPLOY, INSURE, PMC or SCAV and LEAVE QUEUE are where they were. Joining a raid is still two clicks.</li>
+<li><strong>Chernarus:</strong> Chernarus is on the board. Select it and pick the town you start in: Cherno, Elektro or Berenzino. It is an open world for PMCs with no raid timer.</li>
+<li><strong>Your choice stays:</strong> at the raid terminals in the Hangout, the selection used to follow the mouse, so moving to DEPLOY could change the location. A location is now selected only when you click it.</li>
+<li><strong>Terminal screens:</strong> while someone uses a raid terminal, its wall screen shows the same board with the location they picked.</li>
+</ul>
+<h2>Insurance</h2>
+<ul>
+<li><strong>A real screen:</strong> insurance no longer opens a chest. Your gear is laid out as in your inventory, with the premium on every item.</li>
+<li><strong>Compare insurers:</strong> Prapor and Therapist stand side by side with their rate and return time. Click one and every price follows.</li>
+<li><strong>One payment:</strong> click the gear you want covered, or use SELECT ALL, check the total, and pay once.</li>
+<li><strong>Stash and carried money:</strong> insurance, weapon and armor repairs and the gym wall now take roubles from your stash first, then from what you carry, like the trader screens.</li>
+<li><strong>Anywhere before a raid:</strong> insure from your hideout, from a hideout you are visiting or from the Hangout.</li>
+<li><strong>Chernarus:</strong> insurance now works in Chernarus. Insured gear left on your body comes back through the insurer.</li>
+<li><strong>From the traders:</strong> Prapor and Therapist have an INSURANCE button on their trading pages.</li>
+<li><strong>Back works:</strong> BACK and Esc return you to the screen you came from, whether that was PLAY or a trader.</li>
+</ul>
+<h2>Chernarus</h2>
+<ul>
+<li><strong>A lived-in map:</strong> almost three thousand props, wrecks and vehicles now stand in the towns, on the roads, in the fields and on the airfields.</li>
+<li><strong>Loot containers:</strong> more than eight hundred weapon boxes, crates, safes, toolboxes, medical bags and cabinets can be searched across the map. Villages hold the least, military sites and airfields the most.</li>
+<li><strong>Rebalanced loot:</strong> Chernarus has its own loot tables, tiered by place.</li>
+<li><strong>Helicopters need fuel:</strong> a helicopter you find is nearly empty. Pour an Expedkanistra or a Kanistra into it from the helicopter menu. A full Expedkanistra is 15 minutes of flying and a full Kanistra is 30. The flight time left is on the helicopter HUD, and an empty tank in the air means a hard landing.</li>
+<li><strong>Rarer helicopters:</strong> fewer helicopters spawn on Chernarus.</li>
+<li><strong>Roaming bosses:</strong> two raid bosses and a three-man squad now roam Chernarus, walking from airfields to towns to industrial sites across the whole map.</li>
+<li><strong>Fair fights:</strong> players are hidden from each other behind walls and terrain on Chernarus, as on the raid maps.</li>
+<li><strong>Gunshots draw the dead:</strong> zombies that hear a shot come to it, and now and then a horde arrives. A suppressor draws far less attention.</li>
+</ul>
+<h2>The Hangout</h2>
+<ul>
+<li><strong>Boards in scopes:</strong> the jumbotron, the glass halo, the garden board, the wall screens and the party show are now visible through a scope.</li>
+<li><strong>Lasers and glass:</strong> party lasers no longer appear washed over by the dome glass behind them. Lasers seen through the sliding glass doors look as before.</li>
+<li><strong>Facility directory:</strong> the gate list is now eight lettered tiles, A to H in order, each with the number of players near that gate.</li>
+<li><strong>Crowds:</strong> in a busy Hangout you are shown the players nearest to you, and players behind solid walls are not sent to you at all. Glass counts as see-through, so you still see people through windows and doors.</li>
+<li><strong>Less network traffic:</strong> backpacks and back weapons of other players are sent to you once when a player comes into view, in place of being asked for many times a second.</li>
+</ul>
+<h2>Sound</h2>
+<ul>
+<li><strong>Factory:</strong> the looping machine hum and clanking in Factory raids is removed.</li>
+<li><strong>Birds:</strong> the bird chirps are removed from the woodland maps, the spawn and the Hangout garden.</li>
+</ul>]]></content:encoded>
+  </item>
   <item>
     <title>Release 80: The Hangout, Squad Voice, the New Raid Queue and Timed Medical Items</title>
     <link>https://tarkraft.net/wiki/updates/release-80.html</link>

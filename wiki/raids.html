@@ -93,13 +93,21 @@
 <ol>
 <li>Open the <b>PLAY</b> tab of the inventory in your hideout or in <a href="hangout.html">the Hangout</a>, or use a
 <a href="hangout.html#terminals">raid terminal</a> there. In the hideout, <code>/eft</code> opens a map menu too.</li>
-<li>Pick a <a href="maps.html">map</a>. Each one shows how many of its raids are free and how long its lobby still waits.</li>
+<li>Pick a <a href="maps.html">map</a> on the <b>location board</b>: every location is a slot with a map in it, joined to the
+others by dotted lines. A filled map is a location you can go to, an empty map is one that is not open yet. Click a location to select it. Only a
+click selects: moving the mouse over another location changes nothing, at a raid terminal too. The panel on the right shows the location's name, a
+short description, the raid length, how many of its raids are free and how long its lobby still waits.</li>
 <li>Choose <b>PMC</b> (your own character and gear: high risk, high reward) or <b>SCAV</b> (see below).</li>
 <li>As a PMC you can press <b>INSURE</b> to <a href="#insurance">insure</a> your gear first.</li>
 <li>Press <b>DEPLOY</b>. You are now queued. <b>LEAVE QUEUE</b> takes you out again.</li>
 </ol>
 <p>Empty spots are filled with AI PMCs, alone or in squads of up to four. The time of day is random, so some raids are at night.
 Text chat is off inside raids.</p>
+<h2 id="chernarus">Chernarus on the board</h2>
+<p><a href="maps/chernarus.html">Chernarus</a> is on the board too. It is an open world for PMCs with no queue and no raid timer, so the
+panel shows how many players are in it and, where the other maps have DEPLOY, the three towns you can start in: <b>CHERNO</b>, <b>ELEKTRO</b> and
+<b>BERENZINO</b>. Click a town and a short countdown takes you there. In a squad, only the leader starts it, and nobody in the squad may be in a
+raid queue.</p>
 <h2 id="queue">The queue</h2>
 <p>Each map has a fixed number of raids that can run at the same time. When you queue, you join the lobby of that map that has the most players
 and still has room for you. If there is none, a free raid opens a new lobby. If every raid of the map is running, you wait in line.</p>
@@ -151,10 +159,22 @@ Stand within the extract zone for <b>10 seconds</b> to leave; stepping out cance
 and you can't use it as a Scav.</li>
 </ul>
 <h2 id="insurance">Insurance</h2>
-<p>Insure gear before a PMC raid (the <b>INSURE</b> button on the PLAY screen, or <code>/insure</code>). If you die and your insured item is still in a
+<p>Insure gear before a PMC raid (the <b>INSURE</b> button on the PLAY screen, the <b>INSURANCE</b> button on Prapor's or Therapist's trading page, or <code>/insure</code>). If you die and your insured item is still in a
 body when the raid ends, it comes back to you through the trader:</p><div class="tablewrap"><table class="wt"><thead><tr><th>Insurer</th><th>Price</th><th>Returns after</th></tr></thead><tbody><tr><td>Prapor</td><td>30% of the item's value</td><td>3 hours</td></tr><tr><td>Therapist</td><td>40% of the item's value</td><td>2 hours</td></tr></tbody></table></div>
-<p>The minimum is ₽250 per item, paid from your stash. If another player extracts with your item, it's theirs and the insurance ends.
+<p>The premium is a share of the item's fair value, and at least ₽250 per item. It is paid in roubles from your stash first,
+then from the roubles you carry. If another player extracts with your item, it's theirs and the insurance ends.
 Items dropped, taken out of a body or destroyed are not returned.</p>
+<h3 id="insurance-screen">The INSURANCE screen</h3>
+<p>The screen lays out your gear as in your inventory, with the premium on every item. Prapor and Therapist stand side by side with their rate and
+return time; click one and every price follows. Click the items you want covered, or press <b>SELECT ALL</b>, check the total against your roubles
+and pay once with the button at the bottom. <b>BACK</b> and <kbd>Esc</kbd> return you to the screen you came from.</p>
+<ul>
+<li><b>Where:</b> anywhere before a raid as a PMC: your own hideout, a hideout you are visiting, or <a href="hangout.html">the Hangout</a>.</li>
+<li><b>From the traders:</b> Prapor's and Therapist's trading pages have an <b>INSURANCE</b> button that opens the screen with that insurer chosen.</li>
+<li><b>Already insured:</b> items that carry your policy are marked and listed, and cannot be insured twice.</li>
+<li><b>Chernarus:</b> there is no raid end there. An insured item still in your body when the body disappears comes back through the insurer.
+What somebody took out of it is lost.</li>
+</ul>
 <h2 id="scav">Playing as a Scav</h2>
 <p>A Scav run costs nothing: you spawn with simple random gear and a full health bar, separate from your PMC. AI Scavs leave you alone unless you
 shoot them. Scavs queue alone. If a raid on that map is already running with at least 40% of its time left and room for another player Scav, you join it, so the timer may be partly gone. Otherwise you wait in a lobby like a PMC. Extract and everything you carry is dropped at your

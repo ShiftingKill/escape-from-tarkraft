@@ -68,6 +68,7 @@
 <a href="flea-market.html">Flea market</a>
 <h4>Hideout</h4>
 <a href="hideout.html">Hideout</a>
+<a href="hangout.html">The Hangout</a>
 <a href="social.html">Squads and social</a>
 <a href="website.html">Website and profiles</a>
 <a href="store.html">Store and cosmetics</a>
@@ -90,17 +91,37 @@
 <b>extract</b> before the timer runs out. Get out and you keep everything you carry. Die, or still be inside when time is up, and you lose it.</p>
 <h2 id="start">Starting a raid</h2>
 <ol>
-<li>In your hideout, open the <b>PLAY</b> tab of the inventory or type <code>/eft</code>, and pick a <a href="maps.html">map</a>.</li>
-<li>Choose <b>PMC</b> (your own character and gear: high risk, high reward) or <b>Scav</b> (see below).</li>
-<li>As a PMC you can <a href="#insurance">insure</a> your gear before you go in.</li>
-<li>You wait in the queue. The raid starts straight away once enough players are queued (5 on Factory, 10 on the other maps). Otherwise it starts after a
-countdown of 60 seconds, shorter when few players are around. Everyone in the queue can type <code>/votestart</code>; a majority starts it at once.</li>
+<li>Open the <b>PLAY</b> tab of the inventory in your hideout or in <a href="hangout.html">the Hangout</a>, or use a
+<a href="hangout.html#terminals">raid terminal</a> there. In the hideout, <code>/eft</code> opens a map menu too.</li>
+<li>Pick a <a href="maps.html">map</a>. Each one shows how many of its raids are free and how long its lobby still waits.</li>
+<li>Choose <b>PMC</b> (your own character and gear: high risk, high reward) or <b>SCAV</b> (see below).</li>
+<li>As a PMC you can press <b>INSURE</b> to <a href="#insurance">insure</a> your gear first.</li>
+<li>Press <b>DEPLOY</b>. You are now queued. <b>LEAVE QUEUE</b> takes you out again.</li>
 </ol>
 <p>Empty spots are filled with AI PMCs, alone or in squads of up to four. The time of day is random, so some raids are at night.
 Text chat is off inside raids.</p>
+<h2 id="queue">The queue</h2>
+<p>Each map has a fixed number of raids that can run at the same time. When you queue, you join the lobby of that map that has the most players
+and still has room for you. If there is none, a free raid opens a new lobby. If every raid of the map is running, you wait in line.</p>
+<p>A lobby goes into its raid when one of these happens:</p>
+<ul>
+<li><b>It is full:</b> 5 PMCs on Factory, 10 on the other maps.</li>
+<li><b>Its wait runs out.</b> While at least half of the map's raids are free, the wait is 20 seconds if no other player is free to join
+(in a hideout or the Hangout and not queued), 30 seconds with one to three such players, and 60 seconds with more.</li>
+<li><b>A vote passes.</b> Everyone in the lobby can type <code>/votestart</code>. Once more than half have voted, the raid starts as soon as the lobby
+has been open for 20 seconds.</li>
+</ul>
+<p>When a map's raids fill up, its lobbies wait longer, so that more players share one raid and the last free raids are not used up by players
+going in alone. Every player who joins the lobby shortens the wait, and the countdown can move both ways as raids end and players come and go.
+The PLAY screen shows the state of each map:</p><div class="tablewrap"><table class="wt"><thead><tr><th>PLAY screen</th><th>Raids of the map still free</th><th>Longest wait</th><th>A passed vote starts the raid after</th></tr></thead><tbody><tr><td>OPEN</td><td>Half or more</td><td>60 seconds</td><td>20 seconds</td></tr><tr><td>BUSY</td><td>A quarter to a half</td><td>2 minutes</td><td>20 seconds</td></tr><tr><td>TIGHT</td><td>Less than a quarter</td><td>3 minutes</td><td>30 seconds</td></tr><tr><td>LAST</td><td>One</td><td>4 minutes</td><td>45 seconds</td></tr></tbody></table></div>
+<p><b>Waiting in line:</b> when every raid of a map is running, a bar at the top of the screen shows your place in line and when the next raid
+ends at the latest. You are moved into a lobby as soon as a raid ends. The line is first come, first served, but a smaller party behind you may take
+seats that your party is too big for.</p>
+<p>You can wait anywhere in your hideout or in the Hangout: <b>WAIT IN THE HANGOUT</b> on the PLAY screen takes you there and you keep your place.
+A guest in another player's hideout cannot queue.</p>
 <h2 id="squads">Squads</h2>
-<p>Form a squad of up to 5 in the hideout with <code>/squad</code> or the <kbd>P</kbd> screen <b>before</b> queueing. The squad leader picks the map and the
-whole squad goes in together as PMCs.</p>
+<p>Form a squad of up to 5 with <code>/squad</code> or the <kbd>P</kbd> screen <b>before</b> queueing. The squad leader picks the map and the
+whole squad goes in together as PMCs. Every member must be online and in their own hideout or the Hangout.</p>
 <h2 id="cold">Cold weather</h2>
 <p>Some raids are cold: every map in winter, and night raids all year round. Winter nights are the coldest. The cold is something you see and
 hear, nothing more. It never damages you, drains anything or slows you down.</p>
@@ -130,13 +151,13 @@ Stand within the extract zone for <b>10 seconds</b> to leave; stepping out cance
 and you can't use it as a Scav.</li>
 </ul>
 <h2 id="insurance">Insurance</h2>
-<p>Insure gear before a PMC raid (the prompt after you pick PMC, or <code>/insure</code> in the hideout). If you die and your insured item is still in a
+<p>Insure gear before a PMC raid (the <b>INSURE</b> button on the PLAY screen, or <code>/insure</code>). If you die and your insured item is still in a
 body when the raid ends, it comes back to you through the trader:</p><div class="tablewrap"><table class="wt"><thead><tr><th>Insurer</th><th>Price</th><th>Returns after</th></tr></thead><tbody><tr><td>Prapor</td><td>30% of the item's value</td><td>3 hours</td></tr><tr><td>Therapist</td><td>40% of the item's value</td><td>2 hours</td></tr></tbody></table></div>
 <p>The minimum is ₽250 per item, paid from your stash. If another player extracts with your item, it's theirs and the insurance ends.
 Items dropped, taken out of a body or destroyed are not returned.</p>
 <h2 id="scav">Playing as a Scav</h2>
 <p>A Scav run costs nothing: you spawn with simple random gear and a full health bar, separate from your PMC. AI Scavs leave you alone unless you
-shoot them. You join a raid on that map that is already running, so the timer may be partly gone. Extract and everything you carry is dropped at your
+shoot them. Scavs queue alone. If a raid on that map is already running with at least 40% of its time left and room for another player Scav, you join it, so the timer may be partly gone. Otherwise you wait in a lobby like a PMC. Extract and everything you carry is dropped at your
 feet in the hideout; die and you lose only the Scav's gear. You can go in as a Scav once every 30 minutes (down to 15 with a better
 <a href="hideout.html#modules">Intel Center</a>).</p>
 <h2 id="disconnect">If you disconnect</h2>

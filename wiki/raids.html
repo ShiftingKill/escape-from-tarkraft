@@ -111,17 +111,15 @@ raid queue.</p>
 <h2 id="queue">The queue</h2>
 <p>Each map has a fixed number of raids that can run at the same time. When you queue, you join the lobby of that map that has the most players
 and still has room for you. If there is none, a free raid opens a new lobby. If every raid of the map is running, you wait in line.</p>
-<p>A lobby goes into its raid when one of these happens:</p>
+<p>A lobby goes into its raid when one of these happens (there is no vote to start a raid; the queue decides by itself):</p>
 <ul>
 <li><b>It is full:</b> 5 PMCs on Factory, 10 on the other maps.</li>
 <li><b>Its wait runs out.</b> While at least half of the map's raids are free, the wait is 20 seconds if no other player is free to join
 (in a hideout or the Hangout and not queued), 30 seconds with one to three such players, and 60 seconds with more.</li>
-<li><b>A vote passes.</b> Everyone in the lobby can type <code>/votestart</code>. Once more than half have voted, the raid starts as soon as the lobby
-has been open for 20 seconds.</li>
 </ul>
 <p>When a map's raids fill up, its lobbies wait longer, so that more players share one raid and the last free raids are not used up by players
 going in alone. Every player who joins the lobby shortens the wait, and the countdown can move both ways as raids end and players come and go.
-The PLAY screen shows the state of each map:</p><div class="tablewrap"><table class="wt"><thead><tr><th>PLAY screen</th><th>Raids of the map still free</th><th>Longest wait</th><th>A passed vote starts the raid after</th></tr></thead><tbody><tr><td>OPEN</td><td>Half or more</td><td>60 seconds</td><td>20 seconds</td></tr><tr><td>BUSY</td><td>A quarter to a half</td><td>2 minutes</td><td>20 seconds</td></tr><tr><td>TIGHT</td><td>Less than a quarter</td><td>3 minutes</td><td>30 seconds</td></tr><tr><td>LAST</td><td>One</td><td>4 minutes</td><td>45 seconds</td></tr></tbody></table></div>
+The PLAY screen shows the state of each map:</p><div class="tablewrap"><table class="wt"><thead><tr><th>PLAY screen</th><th>Raids of the map still free</th><th>Longest wait</th></tr></thead><tbody><tr><td>OPEN</td><td>Half or more</td><td>60 seconds</td></tr><tr><td>BUSY</td><td>A quarter to a half</td><td>2 minutes</td></tr><tr><td>TIGHT</td><td>Less than a quarter</td><td>3 minutes</td></tr><tr><td>LAST</td><td>One</td><td>4 minutes</td></tr></tbody></table></div>
 <p><b>Waiting in line:</b> when every raid of a map is running, a bar at the top of the screen shows your place in line and when the next raid
 ends at the latest. You are moved into a lobby as soon as a raid ends. The line is first come, first served, but a smaller party behind you may take
 seats that your party is too big for.</p>

@@ -6,8 +6,49 @@
   <atom:link href="https://tarkraft.net/wiki/updates/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Every update to Escape From Tarkraft, the free Tarkov-style extraction shooter for Minecraft Java Edition.</description>
   <language>en</language>
-  <lastBuildDate>Sun, 20 Dec 2026 08:46:41 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 12:23:05 +0000</lastBuildDate>
   <image><url>https://tarkraft.net/img/favicon-192.png</url><title>Escape From Tarkraft patch notes</title><link>https://tarkraft.net/wiki/updates.html</link></image>
+  <item>
+    <title>Release 86: Flares, Airdrops and the Party Room</title>
+    <link>https://tarkraft.net/wiki/updates/release-86.html</link>
+    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-86.html</guid>
+    <pubDate>Sun, 20 Dec 2026 12:23:05 +0000</pubDate>
+    <description>Flares, Airdrops and the Party Room</description>
+    <content:encoded><![CDATA[<figure><img loading="lazy" alt="Party mode in the Hangout garden with lasers, flares and balloons" src="https://tarkraft.net/img/hangout-party.jpg" /></figure>
+<h2>Signal flares</h2>
+<ul>
+<li><strong>Hand-held signal flare:</strong> a new single-use cartridge in red, green, white, yellow and blue. Right click pulls the cord: a rocket climbs for about two seconds, then a bright star lights, hangs under its small parachute and sinks slowly with the wind for close to half a minute before it burns out in the air. The star lights the ground beneath it and can be seen from across the map.</li>
+<li><strong>Party flare:</strong> a sixth flare whose star cycles through every colour.</li>
+<li><strong>Indoors:</strong> under a high roof the star lights early, below the ceiling. In a low room the rocket bounces and sputters out on the floor.</li>
+<li><strong>Where:</strong> flares can be fired in raids, on Chernarus and in the Hangout. They do no damage.</li>
+<li><strong>Where to find them:</strong> flares turn up in loot across the maps and can be sold to traders. Prapor sells the red flare.</li>
+</ul>
+<h2>Ground flares and smoke</h2>
+<ul>
+<li><strong>Ground flares:</strong> burning flares now lie at several infiltration points (yellow) and extraction points (green) on every raid map, with green flares at Chernarus extractions. Each has a flame, sparks, a flickering light and a glow that can be seen from far away.</li>
+<li><strong>New smoke:</strong> the green smoke on Woods is replaced by dense, dry coloured smoke that billows from the flare, leans with the wind, pools under ceilings and thins out downwind.</li>
+<li><strong>Wind:</strong> the server now sets the wind for each map. It turns and changes strength slowly and picks up in rain and storms. Grass, flare smoke, signal flares and airdrops all follow the same wind.</li>
+<li><strong>Glowsticks on the maps:</strong> lit green and red glowsticks now lie at points of interest on every map. They are part of the map and cannot be picked up.</li>
+</ul>
+<h2>Airdrops</h2>
+<ul>
+<li><strong>A real airdrop:</strong> a four-engine transport plane crosses high overhead with a low rumble that tells you where it is, and releases the crate. The crate falls, the parachute opens, and it drifts down smoothly with the wind.</li>
+<li><strong>Landing:</strong> on touchdown the parachute collapses downwind over the ground and fades, and red smoke marks the crate for a few minutes.</li>
+<li><strong>Visible from afar:</strong> the plane, the parachute and the crate can be seen from across the map.</li>
+<li><strong>Looting:</strong> the landed crate opens like any other loot container.</li>
+</ul>
+<h2>Hangout party room</h2>
+<ul>
+<li><strong>Balloons:</strong> during party mode, balloons of every size fall across the garden. Walk into one or punch it to pop it. Some hold roubles, flares or other items, and bigger balloons hold better things.</li>
+<li><strong>Party Chest:</strong> a new kiosk in the garden takes gifts from players. Gifts are hidden in balloons during the next party, and whoever pops the balloon gets the item. You can take your own gifts back until a party is triggered, and a gift nobody finds stays in the chest for the next party.</li>
+<li><strong>Party Chest parties:</strong> once the gifts in the chest are worth 100,000 roubles, a three minute countdown starts and a party follows. From that moment the gifts are locked in and can no longer be taken back, and anything added during the countdown or the party joins the pot.</li>
+<li><strong>Bigger pot, better loot:</strong> the value of the pot sets the party's tier, from 100,000 up to 10,000,000 roubles. Each tier brings more balloons, more of them with loot inside, and better items. The kiosk shows the pot, the current tier and the next one.</li>
+<li><strong>Legendary gift:</strong> with 10,000,000 roubles or more in the pot, a very rare item may be hidden in one of the biggest balloons.</li>
+<li><strong>Flare show:</strong> each party opens with a volley of colour-changing flares under the dome, and loose flares are scattered over the garden floor to pick up and fire.</li>
+<li><strong>Lasers and lights:</strong> each laser now leaves from its own nozzle that turns with the beam, four pin spots light the mirror ball, and lasers and spotlights stop at trees, benches and walls.</li>
+<li><strong>Dropping items:</strong> items can now be dropped on the floor in the Hangout and picked up by anybody. The floor is swept from time to time, and after a party a "Party cleaning up!" notice appears before it is cleared.</li>
+</ul>]]></content:encoded>
+  </item>
   <item>
     <title>Release 85: Near Misses and Raid Queue</title>
     <link>https://tarkraft.net/wiki/updates/release-85.html</link>

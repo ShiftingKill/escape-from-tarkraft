@@ -6,8 +6,22 @@
   <atom:link href="https://tarkraft.net/wiki/updates/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Every update to Escape From Tarkraft, the free Tarkov-style extraction shooter for Minecraft Java Edition.</description>
   <language>en</language>
-  <lastBuildDate>Sun, 20 Dec 2026 08:01:49 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 08:46:41 +0000</lastBuildDate>
   <image><url>https://tarkraft.net/img/favicon-192.png</url><title>Escape From Tarkraft patch notes</title><link>https://tarkraft.net/wiki/updates.html</link></image>
+  <item>
+    <title>Release 85: Near Misses and Raid Queue</title>
+    <link>https://tarkraft.net/wiki/updates/release-85.html</link>
+    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-85.html</guid>
+    <pubDate>Sun, 20 Dec 2026 08:46:41 +0000</pubDate>
+    <description>Near Misses and Raid Queue</description>
+    <content:encoded><![CDATA[<ul>
+<li><strong>Bullets passing close:</strong> every bullet that passes near you now cracks overhead at the point where it passes, with suppression to match, whoever fired it: players, scavs, bosses, mounted guns and Santa's snow soldiers. Subsonic rounds make a softer hiss and only very close. A bullet that stops in a wall before it reaches you makes no crack.</li>
+<li><strong>Deploy:</strong> clicking DEPLOY on the PLAY screen or a raid terminal now closes the screen. The queue bar at the top shows the wait, and opening PLAY again shows the lobby with LEAVE QUEUE.</li>
+<li><strong>Vote start removed:</strong> the chat line asking you to vote to start the raid, and the votestart command, are gone. The queue decides by itself how long a lobby waits.</li>
+<li><strong>AI in Factory:</strong> scavs and bosses now walk through the shallow flooded floor instead of treating it as deep water.</li>
+<li><strong>Snow soldiers:</strong> they hold their gun pointing forward now, and each one carries one of several rifles with its own sound, both Santa's soldiers and the ones seen after eating a fly agaric.</li>
+</ul>]]></content:encoded>
+  </item>
   <item>
     <title>Release 84: Grass and Terrain</title>
     <link>https://tarkraft.net/wiki/updates/release-84.html</link>

@@ -6,8 +6,24 @@
   <atom:link href="https://tarkraft.net/wiki/updates/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Every update to Escape From Tarkraft, the free Tarkov-style extraction shooter for Minecraft Java Edition.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 19 Dec 2026 14:46:30 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 04:01:19 +0000</lastBuildDate>
   <image><url>https://tarkraft.net/img/favicon-192.png</url><title>Escape From Tarkraft patch notes</title><link>https://tarkraft.net/wiki/updates.html</link></image>
+  <item>
+    <title>Release 83: Minor Bug Fixes</title>
+    <link>https://tarkraft.net/wiki/updates/release-83.html</link>
+    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-83.html</guid>
+    <pubDate>Sun, 20 Dec 2026 04:01:19 +0000</pubDate>
+    <description>Minor Bug Fixes</description>
+    <content:encoded><![CDATA[<ul>
+<li><strong>Hangout:</strong> the last gate in the facility directory is no longer covered by the line under the list.</li>
+<li><strong>Long range:</strong> scavs and sniper scavs are now drawn at long range when you have a clear line of sight, the same as bosses, PMC AI and players. They used to disappear at about 128 blocks.</li>
+<li><strong>Raid terminals:</strong> the INSURE button is now on the raid terminal screen too, next to DEPLOY. The terminal stays yours while you insure, and BACK returns to it.</li>
+<li><strong>Location board:</strong> the dotted routes between maps now run right up to each label. Only the words themselves interrupt a route, so the long gaps next to short names are gone.</li>
+<li><strong>Flip magnifier:</strong> the 3x magnifier of the HHS sight keeps its dark lens when it is swung aside with Alt+T. It no longer shows as a hollow tube at the edge of the view.</li>
+<li><strong>Weapon switching:</strong> changing from one gun to another is as quick as any other hotbar change. A new pick no longer waits for the previous gun to finish being drawn.</li>
+<li><strong>Carried weight:</strong> what you carry now slows you in the hideout and the Hangout as well, and it updates as you go. Loot you pick up or drop during a raid changes your speed right away; before, it was set once when the raid started.</li>
+</ul>]]></content:encoded>
+  </item>
   <item>
     <title>Release 82: Facility Directory Clean-up</title>
     <link>https://tarkraft.net/wiki/updates/release-82.html</link>

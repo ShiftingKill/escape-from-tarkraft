@@ -6,8 +6,27 @@
   <atom:link href="https://tarkraft.net/wiki/updates/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Every update to Escape From Tarkraft, the free Tarkov-style extraction shooter for Minecraft Java Edition.</description>
   <language>en</language>
-  <lastBuildDate>Sun, 20 Dec 2026 04:01:19 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 08:01:49 +0000</lastBuildDate>
   <image><url>https://tarkraft.net/img/favicon-192.png</url><title>Escape From Tarkraft patch notes</title><link>https://tarkraft.net/wiki/updates.html</link></image>
+  <item>
+    <title>Release 84: Grass and Terrain</title>
+    <link>https://tarkraft.net/wiki/updates/release-84.html</link>
+    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-84.html</guid>
+    <pubDate>Sun, 20 Dec 2026 08:01:49 +0000</pubDate>
+    <description>Grass and Terrain</description>
+    <content:encoded><![CDATA[<ul>
+<li><strong>New grass:</strong> grass blocks are now covered by a thick lawn, with short grass, tall grass, ferns and dry grass drawn as real blades in several growth styles. It moves in the wind, bends away under your feet and thins out smoothly with distance.</li>
+<li><strong>Flowers and bushes:</strong> flowers, berry bushes, bushes and dead bushes are drawn as small plants a few inches tall that sway with the grass, using the familiar flower pictures.</li>
+<li><strong>Photo terrain:</strong> dirt, sand, gravel, stone, cobblestone, bricks, concrete, planks, bark, terracotta and other common blocks, with their slabs, stairs and walls, now use photo-scanned surfaces that run seamlessly across neighbouring blocks, with relief in sunlight and under flashlights and real depth on cobbles, bricks and rock.</li>
+<li><strong>Rain:</strong> open ground darkens as it gets wet, low spots fill with puddles and wet surfaces mirror the sky. Ground under cover stays dry.</li>
+<li><strong>Grass setting:</strong> Tarkraft Settings has one Grass switch, Tarkov or Vanilla. Vanilla turns the new grass and the photo terrain off. The Potato and Low presets use Vanilla.</li>
+<li><strong>Plant shadows:</strong> grass, flowers and other plants now cast shadows in the shape of their leaves, in sunlight and in flashlight beams. They used to cast square, blocky shadows.</li>
+<li><strong>Sun glare on grass:</strong> grass no longer shows a harsh bright patch in sunlight that cut off suddenly.</li>
+<li><strong>Your own shadow:</strong> your shadow in sunlight has a head again in first person.</li>
+<li><strong>Fewer settings:</strong> Seasons, Cold Breath, Cold Look and Crisp Footsteps are no longer settings. Seasons always follow the raid, and the cold weather effects are always on when it is cold.</li>
+<li><strong>Smaller download:</strong> unused truck models and textures were removed, about 167 MB.</li>
+</ul>]]></content:encoded>
+  </item>
   <item>
     <title>Release 83: Minor Bug Fixes</title>
     <link>https://tarkraft.net/wiki/updates/release-83.html</link>

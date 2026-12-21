@@ -6,8 +6,60 @@
   <atom:link href="https://tarkraft.net/wiki/updates/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Every update to Escape From Tarkraft, the free Tarkov-style extraction shooter for Minecraft Java Edition.</description>
   <language>en</language>
-  <lastBuildDate>Sun, 20 Dec 2026 12:23:05 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 05:47:41 +0000</lastBuildDate>
   <image><url>https://tarkraft.net/img/favicon-192.png</url><title>Escape From Tarkraft patch notes</title><link>https://tarkraft.net/wiki/updates.html</link></image>
+  <item>
+    <title>Release 87: War on the Maps: Smarter PMCs, Burning Fuel and New Snow</title>
+    <link>https://tarkraft.net/wiki/updates/release-87.html</link>
+    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-87.html</guid>
+    <pubDate>Mon, 21 Dec 2026 05:47:41 +0000</pubDate>
+    <description>War on the Maps: Smarter PMCs, Burning Fuel and New Snow</description>
+    <content:encoded><![CDATA[<h2>AI fighters</h2>
+<ul>
+<li><strong>PMC personalities:</strong> every AI PMC squad now has a character. Juicers bring heavy kit and push hard, rats hide and ambush, speedrunners head for the exit, gear-fear PMCs avoid trouble, and the rest decide fight by fight.</li>
+<li><strong>Assaults and corner peeks:</strong> AI PMCs push the last place they saw or heard you, with one squad member covering while another moves. They stop short of corners, lean out to shoot, tuck back, and sometimes fire just before the angle opens.</li>
+<li><strong>Return fire:</strong> scavs, sniper scavs, PMCs, bosses and guards now react to bullets that land close to them. They turn toward the shooter, may fire back, and either take cover or hold their ground depending on how strong they are. Quiet shots from long range are harder for them to place.</li>
+<li><strong>No more standing around:</strong> PMCs keep moving after a fight, patrol, loot the bodies of scavs they killed and repack their magazines. A PMC that runs dry draws a sidearm or breaks away instead of freezing.</li>
+<li><strong>Squads share targets:</strong> a squad member who spots a player keeps calling it out, and a player is always a more urgent target than a scav.</li>
+<li><strong>Healing:</strong> hurt PMCs break contact, patch up behind cover and come back.</li>
+<li><strong>Player-like kits:</strong> AI bodies carry what a player would bring: the gun, a varying number of magazines, ammunition that varies in type and quality, a few medical items and little else. Random filler is gone. Map keys are now a rare find on bodies instead of a certain one.</li>
+<li><strong>Raid balance:</strong> the strength of AI PMC squads follows the levels of everyone entering the raid, so one high-level player in a lobby of new players no longer makes the whole raid harder.</li>
+</ul>
+<h2>Fire and explosions</h2>
+<ul>
+<li><strong>Molotov remade:</strong> the bottle shatters and throws burning fuel forward. A wet, shiny film spreads over the floor, flames race out across it, burn tallest in the middle and die from the edges. Dark smoke rises, drifts with the wind outdoors and gathers under ceilings. A soot stain is left behind. New sounds for the break, the ignition and the burn.</li>
+<li><strong>Burning players and AI:</strong> the flames on a burning body are now the mod's own.</li>
+<li><strong>Propane cylinders:</strong> a shot cylinder vents a jet of flame and explodes after a short, unpredictable delay. More hits shorten it; sustained fire or a grenade sets it off at once.</li>
+<li><strong>Fuel cans, drums and generators:</strong> bullet holes leak fuel from the height of the hole. The puddle grows, can catch fire from shots, blasts, flares and molotovs, and the container can cook off.</li>
+<li><strong>Vehicles:</strong> some vehicles in each raid can be destroyed. They leak, burn, explode and stay for the rest of the raid as blackened, crumpled wrecks. They give the same cover as before.</li>
+<li><strong>Shrapnel and chain reactions:</strong> explosions throw glowing fragments and debris, and can set off other props nearby.</li>
+<li><strong>Reset:</strong> everything is whole again when the raid resets.</li>
+<li><strong>New setting, Destruction:</strong> off on the Potato, Low and Medium presets, on from High. With it off you still see the blast, the fire and a darkened wreck, without the extra effects.</li>
+</ul>
+<h2>Snow, smoke and performance</h2>
+<ul>
+<li><strong>New snowfall:</strong> falling snow is remade. Small soft flakes in layers drift with the wind, fade into the distance and catch the light of flashlights and muzzle flashes. It costs a fraction of the old snowfall on every preset, from a few hundred flakes on Potato to a dense snowfall on Ultra.</li>
+<li><strong>No snow indoors:</strong> flakes no longer fall through roofs.</li>
+<li><strong>Smoother winter raids:</strong> ground snow now settles in patches, which removes a steady source of stutter.</li>
+<li><strong>Flare smoke stays in the room:</strong> smoke from ground flares, signal flares and airdrop markers no longer passes through walls, ceilings and props. Indoors it rises, gathers under the ceiling and leaves through openings.</li>
+<li><strong>Cheap smoke on low presets:</strong> Potato and Low draw a far lighter flare plume and no flare lights. Smoke grenades block vision the same on every preset.</li>
+</ul>
+<h2>Blocks and materials</h2>
+<ul>
+<li><strong>More photo materials:</strong> about a hundred more blocks now use the detailed materials, so builds no longer mix two looks. Iron bars, iron doors, copper grates, glazed tiles, wooden doors and bookshelves keep their own picture and gain relief and surface detail.</li>
+<li><strong>Hideout floors:</strong> the parquet floor is now varnished wood panels and the dark red floor is real brick with depth. Lamps light the relief of every material and glint on polished surfaces.</li>
+<li><strong>Stripped logs:</strong> stripped logs look like bare wood with the grain running along the log, and bark runs the right way on logs lying down.</li>
+<li><strong>Grass mat:</strong> the short ground cover barely stirs in the wind. Tall grass moves as before.</li>
+</ul>
+<h2>Hideout and hub</h2>
+<ul>
+<li><strong>Generator sound:</strong> the small generator putters like a portable petrol set, and the large ones rumble like a diesel behind a wall. Each has its own start-up and run-down.</li>
+<li><strong>Generator screen:</strong> a new screen shows whether the generator is running, off or out of fuel, the fuel left in each can and the runtime remaining. The switch always names what it will do. A generator that runs dry switches itself off.</li>
+<li><strong>Full health in the hub:</strong> the hub always shows full health, also after logging back in. Your real condition returns when you enter your hideout or a raid.</li>
+<li><strong>Board prompts:</strong> walk up to the Aim Training board and an interact prompt takes you there. The other leaderboards offer to enter EFT.</li>
+<li><strong>Aim Training menu:</strong> the menu is a proper screen.</li>
+</ul>]]></content:encoded>
+  </item>
   <item>
     <title>Release 86: Flares, Airdrops and the Party Room</title>
     <link>https://tarkraft.net/wiki/updates/release-86.html</link>

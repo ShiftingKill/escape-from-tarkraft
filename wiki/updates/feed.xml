@@ -6,8 +6,66 @@
   <atom:link href="https://tarkraft.net/wiki/updates/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Every update to Escape From Tarkraft, the free Tarkov-style extraction shooter for Minecraft Java Edition.</description>
   <language>en</language>
-  <lastBuildDate>Mon, 21 Dec 2026 05:47:41 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 13:46:24 +0000</lastBuildDate>
   <image><url>https://tarkraft.net/img/favicon-192.png</url><title>Escape From Tarkraft patch notes</title><link>https://tarkraft.net/wiki/updates.html</link></image>
+  <item>
+    <title>Release 88: New Gear Screen, Ground Game and Raid Endings</title>
+    <link>https://tarkraft.net/wiki/updates/release-88.html</link>
+    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-88.html</guid>
+    <pubDate>Tue, 22 Dec 2026 13:46:24 +0000</pubDate>
+    <description>New Gear Screen, Ground Game and Raid Endings</description>
+    <content:encoded><![CDATA[<h2>Inventory and gear</h2>
+<ul>
+<li><strong>New character screen:</strong> your gear, pockets, rig and backpack now sit in one clean screen split into thirds, with large item pictures and short names on every item.</li>
+<li><strong>Real gear slots:</strong> body armor, rig, backpack, headwear, earpiece, face cover, armband and eyewear each have their own slot. An armored rig takes both the armor and rig slots.</li>
+<li><strong>Weapon slots:</strong> on sling, on back, holster and sheath, plus quick-use slots for meds and grenades.</li>
+<li><strong>Open your backpack from its slot</strong> to see and use its grid without leaving the screen.</li>
+<li><strong>Pockets by rank:</strong> 4 pockets for everyone, 5 for supporter ranks, 6 for Mythic. Special slots take flares and the MS2000 marker.</li>
+<li><strong>Full inventories are safe:</strong> on your first login, everything you carried is packed into your new pockets, rig and backpack. Whatever doesn't fit goes to your stash, or onto the ground at your hideout spawn if the stash is full.</li>
+<li><strong>Better hover and drag:</strong> slots light up to show where an item can go.</li>
+<li><strong>Empty slot pictures:</strong> every gear slot shows a clear silhouette of what goes in it, from the headset to the backpack.</li>
+<li><strong>Secure container:</strong> Alpha, Beta and Kappa now stand upright in the pouch slot with their name readable.</li>
+</ul>
+<h2>Menus and pages</h2>
+<ul>
+<li><strong>New tabs:</strong> Overall, Gear, Health, Skills, Map and Tasks, all in one style.</li>
+<li><strong>Health page:</strong> your limb figure sits faded behind clean health plates, with status icons for bleeding, fractures and more. Drag a med onto a limb to treat it, or use Heal All to treat the most important wounds first.</li>
+<li><strong>Skills page:</strong> each skill shows its level and a progress bar.</li>
+<li><strong>Traders:</strong> buy, sell and tasks tabs. You can now sell straight from your stash.</li>
+<li><strong>Hideout modules, gunsmith, decorator, settings and every server menu</strong> now use the same screens instead of chest menus.</li>
+<li><strong>Sharper text</strong> in a new font, and every screen keeps the same size and layout at any GUI scale.</li>
+<li><strong>One hotbar</strong> that looks the same everywhere.</li>
+</ul>
+<h2>Ground game</h2>
+<ul>
+<li><strong>Prone crawling</strong> with bending arms and legs, and a hard belly flop when you hit the dirt.</li>
+<li><strong>Combat rolls:</strong> press Q or E while prone to roll left or right, with a full camera roll.</li>
+<li><strong>Dolphin dive and knee slide:</strong> dive forward or slide into cover at a sprint, with dirt kicking up.</li>
+<li><strong>Momentum:</strong> sprinting builds up over a few steps, and your body leans into speed, stops and turns.</li>
+<li><strong>Last stand:</strong> when you go down you can keep fighting while crawling, give up, or get helped up by a teammate (H). Kill the player who downed you and you may get a second wind.</li>
+<li><strong>Lost limbs:</strong> a close grenade can take an arm or leg. You'll see it on your body and on the health figure, and it changes what you can do.</li>
+</ul>
+<h2>Raid endings</h2>
+<ul>
+<li><strong>Smooth fades</strong> when you enter a raid, die or extract. No more stuck or flashing screens.</li>
+<li><strong>Raid Success:</strong> after an extract, your character walks toward the camera on a dark stage under a spotlight, with your raid stats. Skip whenever you like.</li>
+<li><strong>Killed and Missing in Action endings,</strong> and sometimes a bodycam view of a boss who is still alive in your raid.</li>
+<li><strong>Killed by the Interchange boss:</strong> you see your own last moment. Your PMC, in the gear you died with, clears a room toward the camera while the Interchange boss steps out of the dark behind you. One shot, a red tracer, and the blood cracks the lens.</li>
+<li><strong>Dragged off by the Factory boss:</strong> go down near him and he may grab you by the rig, haul you to his lair and finish it with the sledgehammer. Your squad can stop him before he gets there. If they don't, you see where he sends you.</li>
+</ul>
+<h2>Other</h2>
+<ul>
+<li><strong>Molotov:</strong> a real beer bottle with a burning rag, flames rising from the cloth, and breaking glass. The ground fire looks as before, just less fuzzy.</li>
+<li><strong>Generators</strong> sound cleaner: a smooth motor with no grainy rumble. The big generator now starts like a diesel.</li>
+<li><strong>Cars and other placed world models</strong> now match the cold, fog and frost of the map around them.</li>
+<li><strong>Halloween night</strong> may hold a surprise.</li>
+<li><strong>Bullet marks stick to what they hit:</strong> shoot a swinging range plate and the hole, the hot glow and the sparks swing with it.</li>
+<li><strong>Marks go with their surface:</strong> when glass shatters, a door opens or a block breaks, its bullet holes and scorch marks disappear instead of floating in the air.</li>
+<li><strong>Bosses, scavs and AI PMCs walk around props:</strong> barrels, crates and other placed models in their way are no longer walked through.</li>
+<li><strong>Fixed:</strong> the Hatchet had a missing texture, and its picture now shows it from the side.</li>
+<li><strong>Fixed:</strong> a gun could stop firing mid-shot when its accuracy bonuses added up to exactly 100%.</li>
+</ul>]]></content:encoded>
+  </item>
   <item>
     <title>Release 87: War on the Maps: Smarter PMCs, Burning Fuel and New Snow</title>
     <link>https://tarkraft.net/wiki/updates/release-87.html</link>

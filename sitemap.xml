@@ -82,6 +82,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://tarkraft.net/wiki/inventory.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://tarkraft.net/wiki/controls.html</loc>
     <lastmod>2026-12-22</lastmod>
     <priority>0.7</priority>

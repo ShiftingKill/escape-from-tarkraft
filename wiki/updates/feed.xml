@@ -6,8 +6,21 @@
   <atom:link href="https://tarkraft.net/wiki/updates/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Every update to Escape From Tarkraft, the free Tarkov-style extraction shooter for Minecraft Java Edition.</description>
   <language>en</language>
-  <lastBuildDate>Tue, 22 Dec 2026 13:46:24 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 14:22:18 +0000</lastBuildDate>
   <image><url>https://tarkraft.net/img/favicon-192.png</url><title>Escape From Tarkraft patch notes</title><link>https://tarkraft.net/wiki/updates.html</link></image>
+  <item>
+    <title>Release 89: Key Bind and Pouch Fixes</title>
+    <link>https://tarkraft.net/wiki/updates/release-89.html</link>
+    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-89.html</guid>
+    <pubDate>Tue, 22 Dec 2026 14:22:18 +0000</pubDate>
+    <description>Key Bind and Pouch Fixes</description>
+    <content:encoded><![CDATA[<h2>Fixes</h2>
+<ul>
+<li><strong>Quick use keys stay set:</strong> items assigned to keys 5 to 9, such as magazines in your rig, no longer lose their key when you rejoin, return from the hub, finish a duel or come back from a scav raid. Keys that were already lost have to be set once more.</li>
+<li><strong>Secure container picture:</strong> Alpha, Beta and Kappa are centered in the pouch slot again.</li>
+<li><strong>Gear saving:</strong> what you carry is now saved every minute, when a stash or menu closes and when the server restarts, not only when you leave. Leaving while your hideout loads can no longer save an empty inventory, and duel wagers are returned if a duel is called off.</li>
+</ul>]]></content:encoded>
+  </item>
   <item>
     <title>Release 88: New Gear Screen, Ground Game and Raid Endings</title>
     <link>https://tarkraft.net/wiki/updates/release-88.html</link>

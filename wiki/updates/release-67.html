@@ -23,7 +23,7 @@
 <meta property="og:image:alt" content="Escape From Tarkraft logo: a masked soldier holding an AK">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://tarkraft.net/img/logo-share.jpg">
-<link rel="stylesheet" href="../wiki.css?v=2026-12-22">
+<link rel="stylesheet" href="../wiki.css?v=2026-12-25">
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Tarkraft Wiki", "item": "https://tarkraft.net/wiki/"}, {"@type": "ListItem", "position": 2, "name": "Patch notes", "item": "https://tarkraft.net/wiki/updates.html"}, {"@type": "ListItem", "position": 3, "name": "Release 67: Proximity Voice Chat and Smarter AI Update", "item": "https://tarkraft.net/wiki/updates/release-67.html"}]}, {"@context": "https://schema.org", "@type": "Article", "headline": "Proximity Voice Chat and Smarter AI Update (release 67)", "datePublished": "2026-12-09T10:40:14+00:00", "dateModified": "2026-12-09T10:40:14+00:00", "author": {"@type": "Organization", "name": "Escape From Tarkraft", "url": "https://tarkraft.net/"}, "publisher": {"@type": "Organization", "name": "Escape From Tarkraft", "logo": {"@type": "ImageObject", "url": "https://tarkraft.net/img/favicon-192.png"}}, "image": "https://tarkraft.net/img/logo-share.jpg", "mainEntityOfPage": "https://tarkraft.net/wiki/updates/release-67.html", "description": "Escape From Tarkraft release 67 patch notes (December 9, 2026): Talk to the players around you with built-in proximity voice chat, and watch out: scavs..."}]</script>
 </head>
 <body>
@@ -38,6 +38,12 @@
 <h4>Tarkraft Wiki</h4>
 <a href="../">Main page</a>
 <a href="../updates.html" class="cur">Patch notes</a>
+<h4>Tools</h4>
+<a href="../ammo-vs-armor.html">Ammo against armor</a>
+<a href="../compare-guns.html">Compare guns</a>
+<a href="../crafting.html">What can I craft?</a>
+<a href="../items-to-keep.html">Items to keep</a>
+<a href="../medicine.html">Medicine compared</a>
 <h4>Getting started</h4>
 <a href="../getting-started.html">Install and join</a>
 <a href="../controls.html">Controls</a>
@@ -88,7 +94,7 @@
 <h1>Release 67: Proximity Voice Chat and Smarter AI Update</h1>
 
 
-<p class="lead">Released December 9, 2026 &middot; mod version 1.21.11+release.67 &middot; <a href="https://tarkraft.net/wiki/updates/feed.xml">RSS feed</a></p><p>Talk to the players around you with built-in proximity voice chat, and watch out: scavs and bosses can now hear you too.</p>
+<p class="lead">Released December 9, 2026 &middot; mod version 1.21.11+release.67 &middot; <a href="https://tarkraft.net/wiki/updates/feed.xml">RSS feed</a></p><div class="ctabs" role="group" aria-label="Social voice icon"><input type="radio" name="ct226" id="ct226-0" checked><label for="ct226-0">Normal</label><input type="radio" name="ct226" id="ct226-1"><label for="ct226-1">Whisper</label><input type="radio" name="ct226" id="ct226-2"><label for="ct226-2">Yell</label><div class="ct-panels"><figure><a class="lb" href="../../img/wiki/guides/s/social-voice-icon-normal-10d69741-538.webp" data-cap="The microphone shows while others can hear you. Your normal voice reaches 24 meters."><img src="../../img/wiki/guides/s/social-voice-icon-normal-10d69741-538.webp" srcset="../../img/wiki/guides/s/social-voice-icon-normal-10d69741-538.webp 538w" sizes="(max-width:900px) 100vw, 900px" width="538" height="440" alt="A green microphone at the edge of the screen in Escape From Tarkraft." decoding="async"></a><figcaption><b>Normal.</b> The microphone shows while others can hear you. Your normal voice reaches 24 meters.</figcaption></figure><figure><a class="lb" href="../../img/wiki/guides/s/social-voice-icon-whisper-42493864-538.webp" data-cap="The microphone shows while others can hear you. Whispering reaches 6 meters."><img src="../../img/wiki/guides/s/social-voice-icon-whisper-42493864-538.webp" srcset="../../img/wiki/guides/s/social-voice-icon-whisper-42493864-538.webp 538w" sizes="(max-width:900px) 100vw, 900px" width="538" height="440" alt="A blue microphone at the edge of the screen in Escape From Tarkraft." decoding="async"></a><figcaption><b>Whisper.</b> The microphone shows while others can hear you. Whispering reaches 6 meters.</figcaption></figure><figure><a class="lb" href="../../img/wiki/guides/s/social-voice-icon-yell-af68da53-538.webp" data-cap="The microphone shows while others can hear you. Yelling reaches 48 meters."><img src="../../img/wiki/guides/s/social-voice-icon-yell-af68da53-538.webp" srcset="../../img/wiki/guides/s/social-voice-icon-yell-af68da53-538.webp 538w" sizes="(max-width:900px) 100vw, 900px" width="538" height="440" alt="An orange microphone at the edge of the screen in Escape From Tarkraft." decoding="async"></a><figcaption><b>Yell.</b> The microphone shows while others can hear you. Yelling reaches 48 meters.</figcaption></figure></div></div><p>Talk to the players around you with built-in proximity voice chat, and watch out: scavs and bosses can now hear you too.</p>
 <h2>Proximity Voice Chat</h2>
 <ul>
 <li>New <strong>Voice Chat</strong> section in Tarkraft Settings. It is <strong>off by default</strong>, and the microphone is never touched until you turn it on.</li>
@@ -124,14 +130,14 @@
 <li>Hearing never gives your position away outright. They turn toward the noise and come to look, and they still have to see you before they shoot. Scavs search harder for a while after hearing something.</li>
 <li>Sniper scavs stay on their post but turn to watch where a noise came from.</li>
 <li>NPCs no longer walk in circles on rails, slabs, debris and small props, and they get unstuck faster.</li>
-<li>the Interchange boss, the Factory boss and the Streets boss patrol and investigate noises when they have no target, instead of wandering in circles.</li>
-<li>the Factory boss and the Streets boss can no longer lock onto you through walls.</li>
+<li>The Interchange boss, the Factory boss and the Streets boss patrol and investigate noises when they have no target, instead of wandering in circles.</li>
+<li>The Factory boss and the Streets boss can no longer lock onto you through walls.</li>
 <li>AI PMCs find routes around buildings and rivers on long trips across a map instead of giving up.</li>
 <li>NPCs no longer look at players they cannot see.</li>
 </ul>
-<h2>the Factory boss</h2>
+<h2>The Factory boss</h2>
 <ul>
-<li>the Factory boss's sledgehammer now damages AI PMCs (it did nothing before), and they fight back.</li>
+<li>The Factory boss's sledgehammer now damages AI PMCs (it did nothing before), and they fight back.</li>
 <li>He mixes his swings, jabs, windmill and overhead smash instead of opening almost every fight with a rush.</li>
 <li>The sledgehammer sits lower in the hands and is turned so a hammer face leads the strike instead of the side. This also changes how other players see a held sledgehammer.</li>
 </ul>
@@ -151,12 +157,12 @@
 <div class="navbox"><div class="nb-title">More patch notes</div><table><tr><td>&larr; <a href="../updates/release-66.html">Release 66: Helicopters, Clans and Hideout Gym Update</a> &middot; <a href="../updates.html">All patch notes</a> &middot; <a href="../updates/release-68.html">Release 68: Long Range Graphics and Hub Leaderboards Update</a> &rarr;</td></tr></table></div>
 
 <footer class="wf">
-<p>The Tarkraft Wiki is the official guide to <a href="../../">Escape From Tarkraft</a>, a free Tarkov-style extraction shooter for Minecraft Java Edition. Item, weapon, trader and quest data is generated from the game files (2026-12-22); numbers can change with updates. Spotted a mistake? Tell us on <a href="https://discord.gg/7KVa7nMUbP">Discord</a>.</p>
+<p>The Tarkraft Wiki is the official guide to <a href="../../">Escape From Tarkraft</a>, a free Tarkov-style extraction shooter for Minecraft Java Edition. Item, weapon, trader and quest data is generated from the game files (2026-12-25); numbers can change with updates. Spotted a mistake? Tell us on <a href="https://discord.gg/7KVa7nMUbP">Discord</a>.</p>
 <p>Support the project: the <a href="https://store.tarkraft.net/">Tarkraft Store</a> sells optional cosmetics, ranks and TarkCoins, and you can leave a tip on <a href="https://ko-fi.com/tarkraft">Ko-fi</a>. Play free with the <a href="../../#launcher">Tarkraft Launcher</a>, watch on <a href="https://www.youtube.com/@ShiftingKill">YouTube</a>.</p>
 <p>Escape From Tarkraft is a fan-made project inspired by Escape from Tarkov. It is not affiliated with or endorsed by Battlestate Games, Mojang or Microsoft.</p>
 </footer>
 </main>
 </div>
-<script src="../wiki.js?v=2026-12-22"></script>
+<script src="../wiki.js?v=2026-12-25"></script>
 </body>
 </html>

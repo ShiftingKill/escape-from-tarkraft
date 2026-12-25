@@ -75,7 +75,7 @@
 <li><strong>Mk 23, Mauser C96, Thunderbird:</strong> in other hands they are held in both hands like the other pistols, and a long barrel no longer points down at the legs.</li>
 <li><strong>DB Long and DB Short:</strong> your hands are on the gun now, in your own view and when others look at you. In your own view no hand was on it.</li>
 <li><strong>Muzzle flash:</strong> newer pistols, shotguns and big rifles have the flash of their kind, not a small rifle's. On the Colt 933, Mk 23, DB Long, DB Short, Luty, AKS-74UB, Mojave .223, Remington MSR and AI AWS it comes out at the end of the barrel.</li>
-<li><strong>the Factory boss:</strong> with his mask off you see his face. The mask painted on his skin is gone, so nothing flickers through the one he wears any more.</li>
+<li><strong>The Factory boss:</strong> with his mask off you see his face. The mask painted on his skin is gone, so nothing flickers through the one he wears any more.</li>
 <li><strong>Raid end screens:</strong> your character stands in the light of a lamp, on a floor with a faint reflection, with dust in the air.</li>
 <li><strong>Reloading:</strong> the other arm no longer turns over at the elbow when you watch somebody change a magazine.</li>
 <li><strong>Shotguns in other hands:</strong> MP-133, MP-153, MP-155 and KS-23M are loaded round by round when you watch somebody else. Their hands used to stay still.</li>
@@ -257,7 +257,7 @@
     <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-86.html</guid>
     <pubDate>Sun, 20 Dec 2026 12:23:05 +0000</pubDate>
     <description>Flares, Airdrops and the Party Room</description>
-    <content:encoded><![CDATA[<figure><img loading="lazy" alt="Party mode in the Hangout garden with lasers, flares and balloons" src="https://tarkraft.net/img/hangout-party.jpg" /></figure>
+    <content:encoded><![CDATA[<figure><img loading="lazy" width="1600" height="856" alt="Party mode in the Hangout garden with lasers, flares and balloons" src="https://tarkraft.net/img/hangout-party.jpg" /></figure>
 <h2>Signal flares</h2>
 <ul>
 <li><strong>Hand-held signal flare:</strong> a new single-use cartridge in red, green, white, yellow and blue. Right click pulls the cord: a rocket climbs for about two seconds, then a bright star lights, hangs under its small parachute and sinks slowly with the wind for close to half a minute before it burns out in the air. The star lights the ground beneath it and can be seen from across the map.</li>
@@ -751,8 +751,8 @@
 </ul>
 <h2>AI and Bosses</h2>
 <ul>
-<li><strong>New boss melee animations:</strong> the Factory boss's sledgehammer swings, crush, punch, twirl and show-off are redone as real two-handed tool work: the crush goes over the shoulder and lands on the hammer face. the Streets boss's baton is now a two-handed riot push.</li>
-<li><strong>the Factory boss taunts and hunts:</strong> when he spots you at range he usually shows off with his hammer, then sprints at you. Shooting him cancels the show-off. After a kill he shows off over the body and guards it for up to a minute, attacking anyone he sees.</li>
+<li><strong>New boss melee animations:</strong> the Factory boss's sledgehammer swings, crush, punch, twirl and show-off are redone as real two-handed tool work: the crush goes over the shoulder and lands on the hammer face. The Streets boss's baton is now a two-handed riot push.</li>
+<li><strong>The Factory boss taunts and hunts:</strong> when he spots you at range he usually shows off with his hammer, then sprints at you. Shooting him cancels the show-off. After a kill he shows off over the body and guards it for up to a minute, attacking anyone he sees.</li>
 <li><strong>AI loots bodies:</strong> scavs and PMC AI now walk up to dead players' bodies and take a few items: scavs prefer money, meds and food, PMCs prefer guns, ammo and meds. They never take more than half a body's items, and never the dogtag, backpacks, cases, quest items or insured items. Kill them to get it back.</li>
 </ul>
 <h2>Inventory and Stash</h2>
@@ -922,7 +922,7 @@
 <h2>Discord</h2>
 <ul>
 <li>The #raid-queue channel shows a live board of the raid queue.</li>
-<li>Fence now reports where the Goons were last seen, and when.</li>
+<li>Fence now reports where the roaming bosses were last seen, and when.</li>
 </ul>
 <h2>Other Changes</h2>
 <ul>
@@ -974,14 +974,14 @@
 <li>Hearing never gives your position away outright. They turn toward the noise and come to look, and they still have to see you before they shoot. Scavs search harder for a while after hearing something.</li>
 <li>Sniper scavs stay on their post but turn to watch where a noise came from.</li>
 <li>NPCs no longer walk in circles on rails, slabs, debris and small props, and they get unstuck faster.</li>
-<li>the Interchange boss, the Factory boss and the Streets boss patrol and investigate noises when they have no target, instead of wandering in circles.</li>
-<li>the Factory boss and the Streets boss can no longer lock onto you through walls.</li>
+<li>The Interchange boss, the Factory boss and the Streets boss patrol and investigate noises when they have no target, instead of wandering in circles.</li>
+<li>The Factory boss and the Streets boss can no longer lock onto you through walls.</li>
 <li>AI PMCs find routes around buildings and rivers on long trips across a map instead of giving up.</li>
 <li>NPCs no longer look at players they cannot see.</li>
 </ul>
-<h2>the Factory boss</h2>
+<h2>The Factory boss</h2>
 <ul>
-<li>the Factory boss's sledgehammer now damages AI PMCs (it did nothing before), and they fight back.</li>
+<li>The Factory boss's sledgehammer now damages AI PMCs (it did nothing before), and they fight back.</li>
 <li>He mixes his swings, jabs, windmill and overhead smash instead of opening almost every fight with a rush.</li>
 <li>The sledgehammer sits lower in the hands and is turned so a hammer face leads the strike instead of the side. This also changes how other players see a held sledgehammer.</li>
 </ul>
@@ -1029,7 +1029,7 @@
 <li><strong>Gym:</strong> break through the cracked wall with a sledgehammer and pay to build a gym room into your hideout. The bench press is a timing minigame with an overhead camera, and every set trains the new <strong>Strength</strong> skill.</li>
 <li><strong>Security PC</strong> behind the white door, with three upgrade levels: a Friends Only lockdown, a Red Alert mode, a camera log and a button to kick every visitor.</li>
 <li><strong>Cosmetics</strong> in a new Store tab: BEAR and USEC uniforms (the standard ones are free) and Atomic Defense masks. Owned for good, with equip, take off and show or hide options.</li>
-<li>The the Factory boss statue has been known to move when nobody is looking.</li>
+<li>The Factory boss statue has been known to move when nobody is looking.</li>
 </ul>
 <h2>Clans and Social</h2>
 <ul>
@@ -1044,7 +1044,7 @@
 <ul>
 <li><strong>Gun presets:</strong> save the build on your bench and rebuild it from loose parts in one click. Presets you already have built are marked as built.</li>
 <li><strong>Bayonets:</strong> fit the 6Kh5 on 19 rifles and press <strong>V</strong> to stab.</li>
-<li><strong>Melee:</strong> the Drive hatchet and the Fierce Blow sledgehammer, held in both hands. the Factory boss carries the sledgehammer and may drop it, and both are rare finds.</li>
+<li><strong>Melee:</strong> the Drive hatchet and the Fierce Blow sledgehammer, held in both hands. The Factory boss carries the sledgehammer and may drop it, and both are rare finds.</li>
 <li><strong>Smoke grenades</strong> now throw a real can that trails smoke and fills the area with a volumetric cloud. A new Smoke setting chooses Ray-Marched or Fast.</li>
 <li><strong>Legendary storage cases:</strong> ammo case, medicine case and scav junkbox. Their contents stay inside the item.</li>
 <li>The AHF1-M stim has its own auto-injector model and can be used straight from your hand.</li>
@@ -1099,7 +1099,7 @@
 <li>Moving away or switching items cancels the setup, and the mine is not used up.</li>
 <li>Anyone who walks into the wire pulls the pin. The grenade drops and goes off after the normal RGD-5 fuse, and the kill counts for the player who set it.</li>
 <li>Up to five mines per player. Mines only last for the raid they were set in.</li>
-<li>the roaming hunter now sets tripwires across his own trail while he patrols. Watch your step when he is near.</li>
+<li>The roaming hunter now sets tripwires across his own trail while he patrols. Watch your step when he is near.</li>
 </ul>
 <h2>Glowsticks</h2>
 <ul>

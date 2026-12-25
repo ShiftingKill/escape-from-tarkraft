@@ -6,8 +6,69 @@
   <atom:link href="https://tarkraft.net/wiki/updates/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Every update to Escape From Tarkraft, the free Tarkov-style extraction shooter for Minecraft Java Edition.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 25 Dec 2026 01:15:04 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 23:02:19 +0000</lastBuildDate>
   <image><url>https://tarkraft.net/img/favicon-192.png</url><title>Escape From Tarkraft patch notes</title><link>https://tarkraft.net/wiki/updates.html</link></image>
+  <item>
+    <title>Release 91: Shattering Glass and Real Night Vision</title>
+    <link>https://tarkraft.net/wiki/updates/release-91.html</link>
+    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-91.html</guid>
+    <pubDate>Fri, 25 Dec 2026 23:02:19 +0000</pubDate>
+    <description>Shattering Glass and Real Night Vision</description>
+    <content:encoded><![CDATA[<h2>Glass and night vision</h2>
+<ul>
+<li><strong>Glass:</strong> windows and glass blocks are thick glass bricks now, and they break for real. A round cracks and chips the brick it hits, the next ones carve a hole, splinters fly, and what is left stays stuck in the frame. Everyone in the raid sees the same hole, and rounds and grenades fly through it.</li>
+<li><strong>Tinted glass:</strong> chips and cracks, but it holds every round.</li>
+<li><strong>Explosions:</strong> tear the windows nearby out of their frames and crack the ones further away.</li>
+<li><strong>Night vision goggles:</strong> show what a real white phosphor tube shows: fine grain, sparks, a glow around lamps, and a picture that turns itself up in the dark.</li>
+<li><strong>Goggles on other people:</strong> swing down and up by hand instead of changing places, and their tubes glow. In the dark you see the lenses, the light on the face behind them and, with Ray-Marched Effects on, a soft beam in the air. From about 30 blocks on you no longer see them.</li>
+<li><strong>Your own goggles:</strong> slide in front of your eyes before the picture comes on.</li>
+</ul>
+<h2>Flashing lights</h2>
+<ul>
+<li><strong>Warning:</strong> the main menu shows a notice about flashing lights once, before your first game.</li>
+<li><strong>Reduce Flashes:</strong> a new switch on that notice and in Tarkraft Settings, under Lighting, for players who are sensitive to flashing lights. Gunfire gives a soft, steady glow instead of one flash per shot, explosions and flashbangs are much dimmer, the red edge when you are hit is weaker, and lightning does not flash.</li>
+</ul>
+<h2>Raids</h2>
+<ul>
+<li><strong>Helping a squad mate up:</strong> works in raids. HOLD [H] TO HELP UP never showed there, so nobody could be saved.</li>
+<li><strong>IFAK:</strong> stops a heavy bleed, as its description says. That uses up 70 percent of a full kit.</li>
+<li><strong>AFAK, Salewa and Grizzly:</strong> a partly used kit no longer runs dry before it stops the bleed. It heals first and keeps back what the bleed costs.</li>
+<li><strong>Bodies:</strong> when you join late or reconnect, bodies lie on the ground and can be looted. They used to lie under it, out of reach.</li>
+<li><strong>Burning players and scavs:</strong> you see their flames in raids too.</li>
+<li><strong>Invisible players:</strong> a living player can no longer be missing from your view after you have watched a replay, or because a body on the ground got the same internal number.</li>
+</ul>
+<h2>Guns</h2>
+<ul>
+<li><strong>Reloading:</strong> the old magazine stays in the gun until the hand pulls it out. With many guns it stood beside the gun or disappeared for a moment. You see this on other players and on yourself in third person.</li>
+<li><strong>Hands on the gun:</strong> they stay on it while you reload and inspect, and bring every shell, clip and magazine. With the double-barreled shotguns, eight pistols, the Karabiner 98k, SV-98, Bren-3, MP7, MP5s and others they let go, or the magazine moved by itself.</li>
+<li><strong>Aiming:</strong> a gun's own rear sight folds down when you mount a red dot. The scope rail of the AK-107, AK-108 and RPK-74M no longer blocks the iron sights, and iron sights show where the round goes.</li>
+<li><strong>Gunsmith:</strong> the bipods of the SCAR HAMR and SCAR SSR can be mounted, and the Bren-3 takes 17 more sights.</li>
+<li><strong>Low frame rates:</strong> reloads keep their speed below 30 pictures a second. The gun could fire while the magazine was still in the hand.</li>
+<li><strong>AUGs, P90, PPSh-41, Mauser C96, TOZ-106 and SKS Golden:</strong> both hands hold them where they should.</li>
+<li><strong>Magazines:</strong> those of the Glock 54, QBZ-97 and Colt RO635 have their body again. On the MP7, MP5K, MP5SD and UMP-9 the magazine keeps its size while you inspect the gun.</li>
+<li><strong>Gun parts:</strong> those that hung in the air touch the gun, and thin marks on guns no longer flicker.</li>
+<li><strong>Inspecting:</strong> a tap on the key no longer flashes a tiny gun in the air.</li>
+</ul>
+<h2>Menus</h2>
+<ul>
+<li><strong>Armor level:</strong> you see it before you buy. Helmets and vests carry a small shield with their level at the traders, on the flea market, in your stash and on what you wear, and the buy panel says which ammo they stop. Belts for the rig slot say that they give no armor.</li>
+<li><strong>Item pictures:</strong> they stand whole in the middle of their cell, and small things such as flash drives, flares and glowsticks are easy to make out.</li>
+<li><strong>Nothing lies on top of each other any more:</strong> for example Tarkraft Settings on Done at 2560x1440 and 4K, or SQUAD on your health numbers.</li>
+</ul>
+<h2>Looks</h2>
+<ul>
+<li><strong>Backpacks and slung guns:</strong> lie on thick vests instead of inside them, and a rifle carried over a backpack rests on the pack instead of floating behind it.</li>
+<li><strong>Players far away:</strong> when someone takes the backpack off, its straps go with it.</li>
+<li><strong>Deaths:</strong> a player who is killed no longer vanishes for a moment before the body falls.</li>
+<li><strong>RGD-5 grenade:</strong> shown from the side in your inventory. It used to be a flat green square.</li>
+<li><strong>Pilgrim backpack:</strong> the lettering on the back says PILGRIM.</li>
+</ul>
+<h2>Hideout and maps</h2>
+<ul>
+<li><strong>Rest Space:</strong> its page says what the room really gives you: 10, 20 or 30 energy a minute.</li>
+<li><strong>Chernarus:</strong> the start town is spelled Berezino.</li>
+</ul>]]></content:encoded>
+  </item>
   <item>
     <title>Release 90: New Screens and a Big Round of Fixes</title>
     <link>https://tarkraft.net/wiki/updates/release-90.html</link>
@@ -1327,38 +1388,6 @@
 <li>Fixed the flashlight staying on after switching from a gun with a light to another item.</li>
 <li>Fixed the flashlight beam and laser nodding with each step while walking or sprinting at a field of view other than 70.</li>
 <li>Lighting on models uses the true direction each face points, which fixes faces that were lit from the wrong side.</li>
-</ul>]]></content:encoded>
-  </item>
-  <item>
-    <title>Release 60: Performance Update</title>
-    <link>https://tarkraft.net/wiki/updates/release-60.html</link>
-    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-60.html</guid>
-    <pubDate>Sat, 28 Nov 2026 05:53:59 +0000</pubDate>
-    <description>Performance Update</description>
-    <content:encoded><![CDATA[<h2>Inventory and Stash</h2>
-<ul>
-<li>Opening the stash, your inventory, a trader or the Flea Market no longer drops the frame rate. The game used to rebuild every gun, armor piece and attachment in view on every frame; it now builds each item once and only again when the item changes.</li>
-<li>Loading or removing a magazine, firing, swapping an attachment or losing durability still updates the item's picture right away.</li>
-</ul>
-<h2>Moving Around the Map</h2>
-<ul>
-<li>Smoother when crossing chunk borders. New terrain at the edge of your view used to be rebuilt up to three times as it arrived; it is now built once.</li>
-</ul>
-<h2>Other Players</h2>
-<ul>
-<li>Players coming into view no longer cause a freeze. Their guns and gear are prepared a few at a time over the next frames instead of all at once.</li>
-<li>Guns and gear on other players are drawn with less detail at a distance, where that detail is smaller than a pixel on your screen. Up close, and through a scope, nothing changes.</li>
-<li>Guns carried on the back are cheaper to draw.</li>
-</ul>
-<h2>Raids</h2>
-<ul>
-<li>Sniper scavs are sentries now. They hold their post and scan the area instead of wandering off, and they use their voice lines.</li>
-<li>Fixed an error in regular scavs that could stop the "lost sight of you" voice line from playing.</li>
-</ul>
-<h2>Server</h2>
-<ul>
-<li>You get a reminder to vote when you join, if you have not voted in the last day.</li>
-<li>Joining without the mod now shows a message with a link to get it.</li>
 </ul>]]></content:encoded>
   </item>
 </channel>

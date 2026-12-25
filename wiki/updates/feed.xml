@@ -6,8 +6,128 @@
   <atom:link href="https://tarkraft.net/wiki/updates/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Every update to Escape From Tarkraft, the free Tarkov-style extraction shooter for Minecraft Java Edition.</description>
   <language>en</language>
-  <lastBuildDate>Tue, 22 Dec 2026 14:22:18 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 01:15:04 +0000</lastBuildDate>
   <image><url>https://tarkraft.net/img/favicon-192.png</url><title>Escape From Tarkraft patch notes</title><link>https://tarkraft.net/wiki/updates.html</link></image>
+  <item>
+    <title>Release 90: New Screens and a Big Round of Fixes</title>
+    <link>https://tarkraft.net/wiki/updates/release-90.html</link>
+    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-90.html</guid>
+    <pubDate>Fri, 25 Dec 2026 01:15:04 +0000</pubDate>
+    <description>New Screens and a Big Round of Fixes</description>
+    <content:encoded><![CDATA[<h2>New screens</h2>
+<ul>
+<li><strong>Main menu and pause menu:</strong> redrawn in the style of the inventory, together with the options, key binds, connecting, loading and disconnected screens.</li>
+<li><strong>Raid report:</strong> opens as its own screen after a raid instead of a book. The kill log shows the time, weapon, level, distance and headshots, and your older raids are listed next to it.</li>
+<li><strong>Leaderboards:</strong> /leaderboard shows the lobby boards and the aim training boards on one page.</li>
+<li><strong>Requests:</strong> squad invites, trades, duels, hideout visits, friend and clan requests appear as a card at the top of the screen. Press Enter to accept or Backspace to decline, or click the card while a menu is open. Both keys can be changed under Controls.</li>
+<li><strong>Vote, website and squad list:</strong> /vote, /web and /squad list open as pages. A link shows its full address before your browser opens.</li>
+<li><strong>Raid display:</strong> the raid timer with the open exits, the status bars and all large and small messages on the screen share one style.</li>
+<li><strong>Interactions:</strong> one small menu shows what you can do with a player, helicopter, present, body, door, mounted gun or Hangout terminal.</li>
+<li><strong>Items and repairs:</strong> new right-click menu for items and a new repair window.</li>
+<li><strong>Smaller displays:</strong> squad and voice lists, healing, helicopter, mounted gun, tripwire and aim training.</li>
+<li><strong>Achievements:</strong> Minecraft's achievement pop-up no longer appears.</li>
+</ul>
+<h2>Login, items and hideout</h2>
+<ul>
+<li><strong>Joining the server:</strong> players are no longer disconnected at login with a "Packet too large" error.</li>
+<li><strong>Unloading a weapon:</strong> the magazine goes straight to your pockets, rig or backpack. It no longer appears in the back weapon slot for a moment first.</li>
+<li><strong>Receiving items:</strong> crafts, trades, purchases, gun parts and other items you are given also go straight to the right slot, instead of flashing up in a weapon or quick use slot.</li>
+<li><strong>Trades and duel wagers:</strong> your items come back if you die, leave, disconnect or the server restarts in the middle of a trade or wager. If the other player changes the offer at the last moment, you are asked again before it is accepted.</li>
+<li><strong>Vote crates and giveaways:</strong> items in an open vote crate or giveaway are no longer lost when you die or the server restarts.</li>
+<li><strong>Heating:</strong> levels 2 and 3 can now be built. They asked for parts that don't exist. Both levels take Expedkanistra, Electric Motors, Bundles of wires and Power supply units, and level 3 also takes a Radiator Helix.</li>
+<li><strong>Bundle of wires:</strong> the craft asked for "Wires" but took Cordura. It now takes 2 Broken LCD and 1 Insulating Tape.</li>
+<li><strong>Intel Center:</strong> the Advanced current converter craft takes only the parts it needs, not every matching item you carry.</li>
+</ul>
+<h2>Raids and weapons</h2>
+<ul>
+<li><strong>Tracers:</strong> a clean glowing streak, also when you see them from the side.</li>
+<li><strong>Bodies:</strong> fall away from the shot that killed them, are thrown by explosions, stay on a roof instead of hanging in the air beside it, and no longer turn dark for a moment.</li>
+<li><strong>Light pistols:</strong> Glock 18C, MP-443 Grach, Makarov PM, Mauser C96, Colt 1851 Navy and Thunderbird Short have recoil. They had none at all.</li>
+<li><strong>Colt 1851 Navy:</strong> has a reload of its own now. The barrel slides forward, the empty cylinder comes out and a loaded one goes in.</li>
+<li><strong>Reloading while lying down:</strong> the hand lays the old magazine on the ground beside the player and brings the new one from there. It used to float in the air away from the hand.</li>
+<li><strong>Unfinished guns:</strong> a gun without its barrel is marked in the gunsmith and does not fire.</li>
+<li><strong>Suppressors:</strong> your own muzzle flash is small with one fitted.</li>
+<li><strong>Bayonet:</strong> a stab visibly thrusts the gun forward.</li>
+<li><strong>Lasers:</strong> a beam ends on the first person it meets instead of shining straight through them.</li>
+<li><strong>AI reloads:</strong> you hear scavs, guards, bosses and AI PMCs reload, just as you hear other players.</li>
+<li><strong>Flashbangs:</strong> while you are blinded, people and objects go dark as well, not only walls and floor.</li>
+<li><strong>Vaseline and AHF1-M:</strong> Vaseline stops light bleeding only. The AHF1-M injector stops every bleeding at once and is then used up.</li>
+<li><strong>Broken bones:</strong> the edges of the screen turn red for two seconds when a bone breaks.</li>
+<li><strong>Helicopters, gas tanks and burning vehicles:</strong> heard from much farther away. A rotor carries up to 120 blocks.</li>
+<li><strong>Flying a helicopter:</strong> your own armor and rig no longer block the view, and the altimeter works at any height.</li>
+<li><strong>Lying down:</strong> your own backpack and the guns on your back no longer hang in front of your eyes.</li>
+<li><strong>Third person:</strong> you hear your own shots and see the flash of your gun, and the view no longer jumps when you go back to first person after shooting.</li>
+<li><strong>Hidden interface:</strong> with F1 pressed, your shots no longer kick harder with every round.</li>
+<li><strong>Body camera after a raid:</strong> a boss with a gun holds his real gun instead of a carrot on a fishing rod.</li>
+<li><strong>Grenades:</strong> no high hiss after the explosion any more.</li>
+<li><strong>Minefields:</strong> a mine goes off with the fire, smoke, flying earth and bang of a grenade.</li>
+<li><strong>Zombies and animals:</strong> every round and every pellet that hits counts. They used to take only one round every half second, so most of a burst and most of a shotgun blast did nothing.</li>
+<li><strong>Explosive slugs, launchers and grenades:</strong> a blast right after another one counts in full, and one body counts as one kill. Launcher rounds hurt horses and snow soldiers too.</li>
+<li><strong>Scavs, AI players and bosses:</strong> no longer turn their heads to you through a wall.</li>
+<li><strong>Stun baton:</strong> the message says that you are stunned instead of "GUN JAMMED!".</li>
+</ul>
+<h2>Looks</h2>
+<ul>
+<li><strong>Vests and helmets:</strong> 20 vests and 12 helmets that were invisible when worn can be seen on the body, and the front plate of the IOTV vests is visible.</li>
+<li><strong>Skins:</strong> raid end screens, trader portraits, replays and players far away show jackets, sleeves, trousers and hats. Hair, hoods and jackets of a skin, and uniforms from the store, no longer come through helmets and vests.</li>
+<li><strong>Guns in other hands:</strong> when you look at another player, a scav or a boss, a long gun is held at chest height with the support hand at the front, standing, walking and running. It used to hang down between the legs.</li>
+<li><strong>XM177:</strong> in other hands it is held at chest height like the other rifles, not low like a pistol, and it has a rifle's muzzle flash.</li>
+<li><strong>Mk 23, Mauser C96, Thunderbird:</strong> in other hands they are held in both hands like the other pistols, and a long barrel no longer points down at the legs.</li>
+<li><strong>DB Long and DB Short:</strong> your hands are on the gun now, in your own view and when others look at you. In your own view no hand was on it.</li>
+<li><strong>Muzzle flash:</strong> newer pistols, shotguns and big rifles have the flash of their kind, not a small rifle's. On the Colt 933, Mk 23, DB Long, DB Short, Luty, AKS-74UB, Mojave .223, Remington MSR and AI AWS it comes out at the end of the barrel.</li>
+<li><strong>the Factory boss:</strong> with his mask off you see his face. The mask painted on his skin is gone, so nothing flickers through the one he wears any more.</li>
+<li><strong>Raid end screens:</strong> your character stands in the light of a lamp, on a floor with a faint reflection, with dust in the air.</li>
+<li><strong>Reloading:</strong> the other arm no longer turns over at the elbow when you watch somebody change a magazine.</li>
+<li><strong>Shotguns in other hands:</strong> MP-133, MP-153, MP-155 and KS-23M are loaded round by round when you watch somebody else. Their hands used to stay still.</li>
+<li><strong>Guns on the back:</strong> the rifle on the back of a player near you now also shows when your game has never loaded that build before, and rifles lie on the outside of a backpack instead of inside it.</li>
+<li><strong>Karabiner 98k:</strong> no loading clip floats above the rifle any more.</li>
+<li><strong>Things in the snow:</strong> magazines, bandages and other flat items lie on top of it.</li>
+<li><strong>Explosions at night:</strong> the glow fades out softly on the ground.</li>
+<li><strong>Hits on metal:</strong> the flash and the sparks no longer show through somebody who stands in front of them.</li>
+<li><strong>Smoke, fire and sparks against the sky:</strong> clouds no longer lie on top of them as white streaks.</li>
+<li><strong>Bodies thrown by an explosion:</strong> fly in one smooth arc instead of jerking on the way.</li>
+<li><strong>Hits on armor:</strong> the flash no longer throws a dark shadow for a moment.</li>
+<li><strong>Snow soldiers:</strong> fire out of the end of the barrel, and you hear the snow crunch when Santa calls them.</li>
+<li><strong>Woods:</strong> no smooth green slab in the west side of the mountain any more with the far terrain on.</li>
+<li><strong>Signs, banners, beds, chests, gates and grass:</strong> are there from the first moment on every map, also when you walk on to new places. Some were missing until you stood right next to them or had been far away.</li>
+<li><strong>Chernarus:</strong> hills and woods reach to the horizon. The land used to end about 250 blocks away from you.</li>
+<li><strong>Thermal sight:</strong> the name on its screen is no longer cut off.</li>
+<li><strong>Missing pictures:</strong> Spicki, the Old TV and the CRT Monitor are no longer purple and black, and five ammunition recipes at the workbench show their picture.</li>
+<li><strong>Small things:</strong> enamel mugs have an inside, the restricted area sign is spelled right, and some textures of signs and vehicles were cleaned up.</li>
+<li><strong>Resource packs:</strong> guns, furniture and gear stay whole when you change a pack in the running game.</li>
+</ul>
+<h2>Traders, flea market and store</h2>
+<ul>
+<li><strong>Gun names:</strong> 13 guns at the traders and on the flea market have a proper name instead of a list of their parts.</li>
+<li><strong>Trader pages:</strong> show how many pieces a stack has. A search lists names that begin with your text first, and after changing servers you no longer see the stash of the server you left.</li>
+<li><strong>Flea market, trader offers:</strong> what is above your loyalty level reads LOCKED in the deal window as well.</li>
+<li><strong>Flea market, amounts and prices:</strong> MAX sets as many pieces as your money buys, the suggested price no longer undercuts your own offers, and a buy order no longer takes over a price in dollars as roubles.</li>
+<li><strong>Flea market, SELL:</strong> only lights up when you carry the item.</li>
+<li><strong>Gun parts:</strong> iron sights are listed under Sights instead of Weapons, and the folded stock of the Zenit PT-1 is called "Folded" instead of "Extended".</li>
+<li><strong>Store and vote crates:</strong> three item descriptions are complete again, and cells of a vote crate that never held a reward no longer say "Taken".</li>
+</ul>
+<h2>Tasks</h2>
+<ul>
+<li><strong>Handing in:</strong> items you hand in for a task are saved right away, and handing in a weapon no longer removes other items.</li>
+<li><strong>Goals and rewards:</strong> goals name items as they are called in the game, no longer "Stick" or "Iron hoe". Rewards name the page where your items wait: SERVICES.</li>
+<li><strong>Christmas tasks:</strong> the list shows on which map each of them counts.</li>
+<li><strong>Crash Site:</strong> the Pilot's Note lies on top of the ground, where you can see it.</li>
+<li><strong>Task list:</strong> ends above the squad bar, so its last line can be read.</li>
+</ul>
+<h2>Menus</h2>
+<ul>
+<li><strong>Money in small cells:</strong> amounts that do not fit are written short, like 500k, instead of losing their last digits.</li>
+<li><strong>Gun condition:</strong> the gear page shows how worn each gun is, instead of 25/25 for every gun.</li>
+<li><strong>Item pictures:</strong> .50 BMG, .50 Beowulf and .30-06 rounds and all backpacks fit into their cell. You can tell the .50 BMG rounds apart now.</li>
+<li><strong>Hideout page:</strong> opens with the comma key, and I is only for inspecting. If you already play, you keep your key and can change it under Controls.</li>
+<li><strong>Replays:</strong> no hidden menu buttons lie under the editor any more, so a click on FINAL CUT no longer throws you out. Sector Zero is spelled right in the list.</li>
+<li><strong>Graphics presets:</strong> High and Ultra stay marked after a click.</li>
+<li><strong>Overall page:</strong> numbers that only cover your last 30 raids have a star.</li>
+<li><strong>Hideout:</strong> the visitor log shows time and name in two columns, and the line with the name of a hideout you visit no longer covers the body figure.</li>
+<li><strong>Texts:</strong> the settings and the voice chat name the right key for muting players, /hideoutcolor says what it does, the lobby menu describes Escape From Tarkraft in its own words, and the button "Who can message" on the Intel Center PC is no longer cut off on large screens.</li>
+<li><strong>Intel Center PC, followers:</strong> the lists show who is online.</li>
+</ul>]]></content:encoded>
+  </item>
   <item>
     <title>Release 89: Key Bind and Pouch Fixes</title>
     <link>https://tarkraft.net/wiki/updates/release-89.html</link>
@@ -137,7 +257,7 @@
     <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-86.html</guid>
     <pubDate>Sun, 20 Dec 2026 12:23:05 +0000</pubDate>
     <description>Flares, Airdrops and the Party Room</description>
-    <content:encoded><![CDATA[<figure><img loading="lazy" width="1600" height="856" alt="Party mode in the Hangout garden with lasers, flares and balloons" src="https://tarkraft.net/img/hangout-party.jpg" /></figure>
+    <content:encoded><![CDATA[<figure><img loading="lazy" alt="Party mode in the Hangout garden with lasers, flares and balloons" src="https://tarkraft.net/img/hangout-party.jpg" /></figure>
 <h2>Signal flares</h2>
 <ul>
 <li><strong>Hand-held signal flare:</strong> a new single-use cartridge in red, green, white, yellow and blue. Right click pulls the cord: a rocket climbs for about two seconds, then a bright star lights, hangs under its small parachute and sinks slowly with the wind for close to half a minute before it burns out in the air. The star lights the ground beneath it and can be seen from across the map.</li>
@@ -1240,15 +1360,6 @@
 <li>You get a reminder to vote when you join, if you have not voted in the last day.</li>
 <li>Joining without the mod now shows a message with a link to get it.</li>
 </ul>]]></content:encoded>
-  </item>
-  <item>
-    <title>Release 59: Update</title>
-    <link>https://tarkraft.net/wiki/updates/release-59.html</link>
-    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-59.html</guid>
-    <pubDate>Sat, 28 Nov 2026 03:55:17 +0000</pubDate>
-    <description>Escape From Tarkraft mod, release 59 for Minecraft 1.21.11 (Fabric).</description>
-    <content:encoded><![CDATA[<p>Escape From Tarkraft mod, release 59 for Minecraft 1.21.11 (Fabric).</p>
-<p>Requires Fabric API. Mod version: <code>1.21.11+release.59</code>.</p>]]></content:encoded>
   </item>
 </channel>
 </rss>

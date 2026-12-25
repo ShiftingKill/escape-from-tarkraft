@@ -4,7 +4,7 @@
 
 **Website: https://tarkraft.net/**
 
-![Escape From Tarkraft hideout with a rifle and picture-in-picture scope](img/what-is-escape-from-tarkraft.jpg)
+![Four scenes from Escape From Tarkraft: a raid in first person, the hideout, the gunsmith and the Hangout](img/what-is-escape-from-tarkraft.jpg)
 
 ## Play
 

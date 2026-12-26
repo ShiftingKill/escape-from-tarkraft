@@ -6,8 +6,54 @@
   <atom:link href="https://tarkraft.net/wiki/updates/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Every update to Escape From Tarkraft, the free Tarkov-style extraction shooter for Minecraft Java Edition.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 25 Dec 2026 23:02:19 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 09:51:35 +0000</lastBuildDate>
   <image><url>https://tarkraft.net/img/favicon-192.png</url><title>Escape From Tarkraft patch notes</title><link>https://tarkraft.net/wiki/updates.html</link></image>
+  <item>
+    <title>Release 92: Double-Tap Sprint, Repairs from the Stash and Ammo Stats</title>
+    <link>https://tarkraft.net/wiki/updates/release-92.html</link>
+    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-92.html</guid>
+    <pubDate>Sat, 26 Dec 2026 09:51:35 +0000</pubDate>
+    <description>Double-Tap Sprint, Repairs from the Stash and Ammo Stats</description>
+    <content:encoded><![CDATA[<h2>Movement</h2>
+<ul>
+<li><strong>Double-tap W:</strong> makes you sprint again. The sprint stopped as soon as it had started.</li>
+<li><strong>Sprinting diagonally:</strong> works from a standstill too.</li>
+</ul>
+<h2>Stash, backpack and traders</h2>
+<ul>
+<li><strong>Your backpack and stash count:</strong> barters, crafts, hideout upgrades, tasks, the flea market, player trades and the Party Chest see what lies there and take it from there. No more dragging everything into your pockets first. In a raid, only what you carry counts.</li>
+<li><strong>On you, Backpack, Stash:</strong> three tabs on the pages that show your items.</li>
+<li><strong>Insurance:</strong> covers what is in your backpack.</li>
+<li><strong>Meds and ammo boxes:</strong> right-click them in the stash or the backpack to use, heal all or unpack. They stay where they lie.</li>
+<li><strong>Repair:</strong> right-click a gun or a piece of armor in your stash or backpack to repair it right there. The menu only knew what you wear and carry in your own slots.</li>
+<li><strong>Open Gunsmith:</strong> stands in the same menu, for guns, gun parts and magazines in the stash and the backpack. They go back into their cell when you close the bench, and your stash opens again.</li>
+<li><strong>A gun on the gunsmith's bench:</strong> comes back to you when you lose the connection, are moved away or the server restarts. It could be lost.</li>
+<li><strong>Ammo before you buy:</strong> the traders and the flea market show the damage and penetration of every round. Point at it, or look at the buy panel, for all of its stats.</li>
+<li><strong>Ammo boxes:</strong> show the stats of the rounds inside.</li>
+<li><strong>Gun parts:</strong> say what they change: recoil, ergonomics, weight and more.</li>
+<li><strong>Everything else:</strong> backpacks tell you how many slots they have, and food, drinks, grenades and barter goods have a description.</li>
+</ul>
+<h2>Menus</h2>
+<ul>
+<li><strong>Tab:</strong> closes the mod's pages, the settings and the decorator too, just as it closes your inventory. Many only listened to Esc.</li>
+<li><strong>Second click:</strong> leaving your squad, kicking someone and canceling your own flea market offer ask before they do it.</li>
+<li><strong>Item text:</strong> looks the same in your inventory as at the traders.</li>
+<li><strong>Sweets:</strong> Cotton Kandy, Purple Candies, Fire Gummies and Heisenberg Blue carry their own names in your inventory.</li>
+</ul>
+<h2>Sights, lights and lasers</h2>
+<ul>
+<li><strong>Red dots with night vision goggles on:</strong> are easy to see. Every reticle stays bright, and small dots glow a little.</li>
+<li><strong>When a bullet hits you:</strong> your laser and flashlight stay on your gun. They swung away for a moment.</li>
+<li><strong>Looking at yourself with F5:</strong> your flashlight shines from the gun only, not a second time from the camera.</li>
+<li><strong>Your own laser:</strong> the red shine on your gun stays at the beam while you walk, at every field of view. It slid over the gun with each step.</li>
+<li><strong>Flashlights and lasers of other players:</strong> sit on their guns. They trailed a little behind when the player moved, and shone twice as bright in the picture of a scope.</li>
+<li><strong>Guns of other players:</strong> no longer jump for a moment when the player lifts them to the face.</li>
+</ul>
+<h2>Performance</h2>
+<ul>
+<li><strong>Long sessions:</strong> memory no longer fills up while other people's guns are in view. The longer you played, the more it stuttered, and it could crash the game.</li>
+</ul>]]></content:encoded>
+  </item>
   <item>
     <title>Release 91: Shattering Glass and Real Night Vision</title>
     <link>https://tarkraft.net/wiki/updates/release-91.html</link>
@@ -1349,45 +1395,6 @@
 <ul>
 <li>Shift-clicking items into the stash keeps working when the rows on screen are full: the item goes to the next free space further down. Before, you had to scroll first even though empty slots were visible.</li>
 <li>Fixed Roubles being counted or charged incorrectly while the stash was open or still saving.</li>
-</ul>]]></content:encoded>
-  </item>
-  <item>
-    <title>Release 61: Frame Rate Update</title>
-    <link>https://tarkraft.net/wiki/updates/release-61.html</link>
-    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-61.html</guid>
-    <pubDate>Sat, 28 Nov 2026 19:41:31 +0000</pubDate>
-    <description>A large performance pass over raids, the hideout and the Tarkov screens. On our test machine (RX 570 4 GB, i7-4790K) Woods went from about 23 fps to over 150, and the hideout runs at about 250.</description>
-    <content:encoded><![CDATA[<p>A large performance pass over raids, the hideout and the Tarkov screens. On our test machine (RX 570 4 GB, i7-4790K) Woods went from about 23 fps to over 150, and the hideout runs at about 250.</p>
-<h2>Raids</h2>
-<ul>
-<li>Your own gun is built once per frame instead of twice.</li>
-<li>Vests, helmets, backpacks and guns carried on the back are stored on the graphics card once and redrawn from there, for you and for every player and scav in view. They used to be rebuilt every frame.</li>
-<li>With shadows on, the sun shadow map only prepares the terrain it can actually see, not everything in view distance. With shadows off, that work is skipped completely.</li>
-<li>Other players' and scavs' held guns are no longer rebuilt every frame.</li>
-<li>Less work per frame while a scope is on your gun but you are not looking through it.</li>
-<li>Distant terrain finishes loading sooner after you join a raid.</li>
-</ul>
-<h2>Hideout and World Props</h2>
-<ul>
-<li>Crates, furniture and other placed props are stored on the graphics card once and redrawn from there, instead of being rebuilt every frame.</li>
-<li>Props with no see-through parts are no longer sorted by distance every frame. Glass, plexi and other see-through props are still sorted, so they look the same as before.</li>
-<li>Distant props are drawn with less detail where that detail is smaller than a pixel.</li>
-</ul>
-<h2>Stash, Inventory, Traders and Flea Market</h2>
-<ul>
-<li>Fixed the frame rate dropping to around 20 fps with a full stash or inventory open.</li>
-</ul>
-<h2>Shadows</h2>
-<ul>
-<li>Other players, scavs, their gear and their guns now cast shadows from the sun and in flashlight beams. Before, only your own gun did.</li>
-<li>New setting: <strong>Players in Flashlight Shadows</strong> (On by default). Turn it off if you only want your own gun and arms to block flashlight beams.</li>
-<li>Your own gun and arms no longer show speckled shadows on themselves in sunlight. They are still shaded by trees, walls and roofs.</li>
-</ul>
-<h2>Fixes</h2>
-<ul>
-<li>Fixed the flashlight staying on after switching from a gun with a light to another item.</li>
-<li>Fixed the flashlight beam and laser nodding with each step while walking or sprinting at a field of view other than 70.</li>
-<li>Lighting on models uses the true direction each face points, which fixes faces that were lit from the wrong side.</li>
 </ul>]]></content:encoded>
   </item>
 </channel>

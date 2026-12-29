@@ -36,14 +36,14 @@
   </url>
   <url>
     <loc>https://tarkraft.net/trailer.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <video:video>
       <video:thumbnail_loc>https://tarkraft.net/img/trailer-poster.jpg</video:thumbnail_loc>
-      <video:title>Escape From Tarkraft trailer: guns and Tarkov-style raids in Minecraft</video:title>
-      <video:description>A 2 minute 40 second gameplay video of Escape From Tarkraft, a free Tarkov-style extraction shooter and gun mod for Minecraft Java Edition: gear up, raid, loot and extract.</video:description>
-      <video:player_loc>https://www.youtube.com/embed/HQEAjnonG6Y</video:player_loc>
-      <video:duration>160</video:duration>
-      <video:publication_date>2026-03-17T18:35:01-07:00</video:publication_date>
+      <video:title>Escape From Tarkraft trailer: Tarkov-style raids in Minecraft</video:title>
+      <video:description>The trailer of Escape From Tarkraft, a free Tarkov-style extraction shooter for Minecraft Java Edition: firefights on eight maps of the game.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/c4C_0eqcc4E</video:player_loc>
+      <video:duration>175</video:duration>
+      <video:publication_date>2026-12-29T09:34:00-08:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>

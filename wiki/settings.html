@@ -23,7 +23,7 @@
 <meta property="og:image:alt" content="Escape From Tarkraft logo: a masked soldier holding an AK">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://tarkraft.net/img/logo-share.jpg">
-<link rel="stylesheet" href="wiki.css?v=2026-12-26">
+<link rel="stylesheet" href="wiki.css?v=2026-12-29">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Tarkraft Wiki", "item": "https://tarkraft.net/wiki/"}, {"@type": "ListItem", "position": 2, "name": "Settings and performance", "item": "https://tarkraft.net/wiki/settings.html"}]}</script>
 </head>
 <body>
@@ -146,6 +146,31 @@ draws 77% of your screen size, Quality 67%, Balanced 59% and Performance 50%. Sh
 <li><b>CPU Threads</b> sets how many processor cores load models and gear in the background. Auto leaves two cores free for the game and Windows.</li>
 </ul><div class="ctabs" role="group" aria-label="Settings aa compare"><input type="radio" name="ct17" id="ct17-0" checked><label for="ct17-0">FXAA</label><input type="radio" name="ct17" id="ct17-1"><label for="ct17-1">Off</label><input type="radio" name="ct17" id="ct17-2"><label for="ct17-2">SMAA</label><div class="ct-panels"><figure><a class="lb" href="../img/wiki/guides/s/settings-aa-compare-fxaa-d4326aab-1600.webp" data-cap="FXAA smooths edges for almost nothing, but makes the picture a little soft."><img src="../img/wiki/guides/s/settings-aa-compare-fxaa-d4326aab-800.webp" srcset="../img/wiki/guides/s/settings-aa-compare-fxaa-d4326aab-800.webp 800w, ../img/wiki/guides/s/settings-aa-compare-fxaa-d4326aab-1600.webp 1600w" sizes="(max-width:900px) 100vw, 900px" width="1600" height="900" alt="Enlarged edges of a rifle in Escape From Tarkraft with anti-aliasing FXAA." decoding="async" loading="lazy"></a><figcaption><b>FXAA</b> smooths edges for almost nothing, but makes the picture a little soft.</figcaption></figure><figure><a class="lb" href="../img/wiki/guides/s/settings-aa-compare-off-e5c8bf55-1600.webp" data-cap="Without anti-aliasing slanted edges show steps."><img src="../img/wiki/guides/s/settings-aa-compare-off-e5c8bf55-800.webp" srcset="../img/wiki/guides/s/settings-aa-compare-off-e5c8bf55-800.webp 800w, ../img/wiki/guides/s/settings-aa-compare-off-e5c8bf55-1600.webp 1600w" sizes="(max-width:900px) 100vw, 900px" width="1600" height="900" alt="Enlarged edges of a rifle in Escape From Tarkraft with anti-aliasing Off." decoding="async" loading="lazy"></a><figcaption><b>Off.</b> Without anti-aliasing slanted edges show steps.</figcaption></figure><figure><a class="lb" href="../img/wiki/guides/s/settings-aa-compare-smaa-b56f7291-1600.webp" data-cap="SMAA smooths edges and keeps thin lines sharp; Auto picks it on a graphics card."><img src="../img/wiki/guides/s/settings-aa-compare-smaa-b56f7291-800.webp" srcset="../img/wiki/guides/s/settings-aa-compare-smaa-b56f7291-800.webp 800w, ../img/wiki/guides/s/settings-aa-compare-smaa-b56f7291-1600.webp 1600w" sizes="(max-width:900px) 100vw, 900px" width="1600" height="900" alt="Enlarged edges of a rifle in Escape From Tarkraft with anti-aliasing SMAA." decoding="async" loading="lazy"></a><figcaption><b>SMAA</b> smooths edges and keeps thin lines sharp; Auto picks it on a graphics card.</figcaption></figure></div></div><figure class="wpic"><a class="lb" href="../img/wiki/guides/s/settings-anti-aliasing-5ba6ef6c-1158.webp" data-cap="Auto picks the smoothing that suits your graphics card; AMD FSR 1 draws the world smaller and sharpens it, which gives more frames."><img src="../img/wiki/guides/s/settings-anti-aliasing-5ba6ef6c-800.webp" srcset="../img/wiki/guides/s/settings-anti-aliasing-5ba6ef6c-800.webp 800w, ../img/wiki/guides/s/settings-anti-aliasing-5ba6ef6c-1158.webp 1158w" sizes="(max-width:900px) 100vw, 900px" width="1158" height="531" alt="Anti-aliasing and AMD FSR options in the settings of Escape From Tarkraft." decoding="async" loading="lazy"></a><figcaption>Auto picks the smoothing that suits your graphics card; AMD FSR 1 draws the world smaller and sharpens it, which gives more frames.</figcaption></figure>
 <p>DLSS, FSR 2 and 3 and frame generation need a renderer Minecraft does not have, so they are not available.</p>
+<h2 id="faster-models">Faster guns, gear and vehicles</h2>
+<p>From release 93, guns, gear, vehicles and props take far less work to draw, and they look exactly the same: no model loses a face.
+The more armed people you see, the more you gain.</p>
+<figure><picture>
+<source srcset="img/faster-models-still.webp" media="(prefers-reduced-motion: reduce)">
+<source srcset="img/faster-models.avif" type="image/avif">
+<source srcset="img/faster-models.webp" type="image/webp">
+<img src="img/faster-models.gif" width="960" height="576" loading="lazy" decoding="async"
+alt="A walk past armored vehicles and nine armed people on Reserve, split down the middle. Before: about 72 FPS. After: about 182 FPS.">
+</picture>
+<figcaption>One walk down a street on Reserve with nine armed people: the old way of drawing on the left, the new one on the right, each with its measured
+frame rate. The yellow lines are the 54,000 faces of the guns and vehicles in that street.</figcaption></figure>
+<p>Before, the game sent every face of every gun in view to the graphics card again for each frame. Now a gun is stored on the card once and only its position
+is sent, as gear and vehicles already were. Copies of the same model are drawn in one go, and props outside your view are skipped.</p>
+<div class="tablewrap"><table class="wt">
+<thead><tr><th>Preset</th><th>Before</th><th>After</th></tr></thead>
+<tbody>
+<tr><td>Potato</td><td>51 to 76 FPS</td><td>188 to 219 FPS</td></tr>
+<tr><td>Low</td><td>50 to 72 FPS</td><td>166 to 182 FPS</td></tr>
+<tr><td>Medium</td><td>39 to 43 FPS</td><td>45 to 46 FPS</td></tr>
+<tr><td>High</td><td>32 to 33 FPS</td><td>33 to 34 FPS</td></tr>
+</tbody></table></div>
+<p>Measured on that street at 1080p with a Core i7-4790K and a Radeon RX 570, over several starts of the game. The old way was faster on some starts than on
+others, and the picture shows its best one. On Medium and High this older graphics card is the limit, so little changes there. If yours is the limit too, a lower
+preset or AMD FSR 1 helps more.</p>
 <h2 id="tips">Performance tips</h2>
 <ul>
 <li>Start from <b>Low</b> or <b>Potato</b> on older computers and laptops.</li>
@@ -159,12 +184,12 @@ draws 77% of your screen size, Quality 67%, Balanced 59% and Performance 50%. Sh
 
 
 <footer class="wf">
-<p>The Tarkraft Wiki is the official guide to <a href="../">Escape From Tarkraft</a>, a free Tarkov-style extraction shooter for Minecraft Java Edition. Item, weapon, trader and quest data is generated from the game files (2026-12-26); numbers can change with updates. Spotted a mistake? Tell us on <a href="https://discord.gg/7KVa7nMUbP">Discord</a>.</p>
+<p>The Tarkraft Wiki is the official guide to <a href="../">Escape From Tarkraft</a>, a free Tarkov-style extraction shooter for Minecraft Java Edition. Item, weapon, trader and quest data is generated from the game files (2026-12-29); numbers can change with updates. Spotted a mistake? Tell us on <a href="https://discord.gg/7KVa7nMUbP">Discord</a>.</p>
 <p>Support the project: the <a href="https://store.tarkraft.net/">Tarkraft Store</a> sells optional cosmetics, ranks and TarkCoins, and you can leave a tip on <a href="https://ko-fi.com/tarkraft">Ko-fi</a>. Play free with the <a href="../#launcher">Tarkraft Launcher</a>, watch on <a href="https://www.youtube.com/@ShiftingKill">YouTube</a>.</p>
 <p>Escape From Tarkraft is a fan-made project inspired by Escape from Tarkov. It is not affiliated with or endorsed by Battlestate Games, Mojang or Microsoft.</p>
 </footer>
 </main>
 </div>
-<script src="wiki.js?v=2026-12-26"></script>
+<script src="wiki.js?v=2026-12-29"></script>
 </body>
 </html>

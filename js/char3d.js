@@ -15,7 +15,7 @@ const MAX_SAVED = 10;
 const HASH = "#sim=";
 
 let libP = null, store = null, iconSet = null, iconsP = null;
-const lib = () => (libP ||= import("./gear3d.js?v=2"));
+const lib = () => (libP ||= import("./gear3d.js?v=3"));
 
 function ensureCss() {
   if (document.querySelector("link[data-tkc]")) return;
@@ -733,7 +733,7 @@ function mount(container, player, opts = {}) {
       let ok = gi !== undefined;
       if (ok) {
         const own = await store.folder(gi);
-        ok = att.split("_").slice(0, 12).every((p) => p === "null" || own[p] || shared[p]);
+        ok = att.split("_").slice(0, 12).every((p) => p === "null" || p === "nomount" || own[p] || shared[p]);
       }
       keep(k, ok);
     }

@@ -334,7 +334,9 @@ export class GearStore {
     const gi = idx.recv[rc];
     if (gi === undefined) return null;
     const [own, shared] = await Promise.all([this.folder(gi), this.shared()]);
-    let built = assemble(partNames(att), own, shared), used = att;
+    // iron sights (13, 14) and "nomount" may be newer than the exported models: a part without a model is left out there
+    const names = att.split("_").filter((x, i) => x && x !== "null" && (own[x] || shared[x] || (i < 12 && x !== "nomount")));
+    let built = assemble(names, own, shared), used = att;
     if (!built) {
       const alt = (idx.guns || []).find((g) => g.a.split("_")[5] === rc);
       built = alt ? assemble(partNames(alt.a), own, shared) : null;

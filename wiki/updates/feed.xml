@@ -6,8 +6,32 @@
   <atom:link href="https://tarkraft.net/wiki/updates/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Every update to Escape From Tarkraft, the free Tarkov-style extraction shooter for Minecraft Java Edition.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 30 Dec 2026 04:02:55 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 07:00:15 +0000</lastBuildDate>
   <image><url>https://tarkraft.net/img/favicon-192.png</url><title>Escape From Tarkraft patch notes</title><link>https://tarkraft.net/wiki/updates.html</link></image>
+  <item>
+    <title>Release 94: Deploy Straight From the Map</title>
+    <link>https://tarkraft.net/wiki/updates/release-94.html</link>
+    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-94.html</guid>
+    <pubDate>Wed, 30 Dec 2026 07:00:15 +0000</pubDate>
+    <description>Deploy Straight From the Map</description>
+    <content:encoded><![CDATA[<h2>Map and raids</h2>
+<ul>
+<li><strong>One screen to start a raid:</strong> the MAP tab has it all now. Click a location and PMC or SCAV, DEPLOY and INSURE are right beside it, with the tabs still at the top. OPEN PLAY and its second map screen are gone.</li>
+<li><strong>Your location stays picked:</strong> you could choose Woods and end up on Factory. Now only your own click changes it, also after a visit to INSURE.</li>
+<li><strong>BACK:</strong> takes you from the map or the insurance page to where you were before. It used to drop you out into the game.</li>
+<li><strong>PLAY in the bottom bar:</strong> opens the MAP tab.</li>
+<li><strong>Your record:</strong> your raids, how many you survived and your kills on that location are shown there too.</li>
+<li><strong>Raid terminals in the Hangout:</strong> work as before.</li>
+</ul>
+<h2>Settings</h2>
+<ul>
+<li><strong>Tarkraft Settings:</strong> drag the scroll bar with the mouse, or click anywhere on it to jump there. It is wider too, so you can hit it.</li>
+</ul>
+<h2>On the server</h2>
+<ul>
+<li><strong>Trading in the Hangout:</strong> a trade request reaches players who stand in the Hangout. It used to vanish without a word. If somebody can't trade right now, the game says so.</li>
+</ul>]]></content:encoded>
+  </item>
   <item>
     <title>Release 93: Iron Sights You Can Swap, and a Real T12 Thermal</title>
     <link>https://tarkraft.net/wiki/updates/release-93.html</link>
@@ -1308,64 +1332,6 @@
     <link>https://tarkraft.net/wiki/updates/release-64.html</link>
     <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-64.html</guid>
     <pubDate>Sat, 05 Dec 2026 08:34:23 +0000</pubDate>
-    <description>Decorate your hideout with furniture from the new in-game store, invite other players in to see it, and keep in touch with a friends list, clans and clan chat.</description>
-    <content:encoded><![CDATA[<p>Decorate your hideout with furniture from the new in-game store, invite other players in to see it, and keep in touch with a friends list, clans and clan chat.</p>
-<h2>Store</h2>
-<ul>
-<li>New <strong>STORE</strong> tab in the Tarkov screen. Furniture, lighting, electronics, kitchen pieces and decorations for your hideout, bought with <strong>TarkCoins</strong>.</li>
-<li>TarkCoins are available on the web store. They only buy hideout decoration: never weapons, gear, loot or any advantage in a raid.</li>
-<li>Every purchase opens a confirmation window that shows the price, your balance and what is left afterwards.</li>
-<li>Each purchase is one copy of the piece. You keep it permanently and can place it, move it or put it away as often as you like.</li>
-<li><strong>MY ITEMS</strong> lists everything you own and how many are placed.</li>
-<li><strong>GET COINS</strong> opens the web store and has a box for redeeming codes. Codes can also be redeemed with <code>/redeem &lt;code&gt;</code>.</li>
-<li>Check your balance at any time with <code>/tarkcoins</code>.</li>
-</ul>
-<h2>Decorating</h2>
-<ul>
-<li>New decorate mode for every player: press <strong>DECORATE HIDEOUT</strong> in the store, or type <code>/decorate</code>.</li>
-<li>Place the pieces you own anywhere inside your hideout, then move, rotate or tilt them. Storing a piece returns it to your items; nothing is used up.</li>
-<li>A hideout holds up to 120 decoration pieces.</li>
-<li>The Statue from the web store is now a normal decoration piece. If you own it, it stands where it always did and can be moved like anything else. It is also sold in the store for TarkCoins, and players who bought it on the web store receive TarkCoins to make up the difference.</li>
-</ul>
-<h2>Hideout Visits</h2>
-<ul>
-<li>Invite other players into your hideout from the <strong>VISITS</strong> page of the store, from the player menu, or with <code>/hideout invite &lt;player&gt;</code>.</li>
-<li>Visitors see your hideout exactly as you built it, including modules and decorations.</li>
-<li>Visitors cannot open your stash, use your modules, craft, trade with your traders or move anything.</li>
-<li>Leave with <code>/hideout leave</code> or the <strong>GO HOME</strong> button. The owner can send a visitor home with <code>/hideout kick &lt;player&gt;</code>. Up to four visitors at a time.</li>
-</ul>
-<h2>Player Menu</h2>
-<ul>
-<li>Look at another player up close in the hideout world to open a menu on them. Scroll to choose an action and press <strong>F</strong> to use it.</li>
-<li>Actions: Trade, Duel, Invite to squad, Add friend, Invite to clan and Invite to hideout. When that player has already asked you, the menu offers Accept instead.</li>
-<li>The menu is only available in the hideout world. It never appears in a raid.</li>
-</ul>
-<h2>Friends</h2>
-<ul>
-<li>New friends list. Add a player from the player menu, from the Friends and Clan screen, or with <code>/friend add &lt;player&gt;</code>.</li>
-<li>Friends are listed with who is online and where they are, online players first.</li>
-<li>You are told when a friend comes online.</li>
-</ul>
-<h2>Clans and Clan Chat</h2>
-<ul>
-<li>Create a clan with <code>/clan create &lt;name&gt;</code> or from the Friends and Clan screen. Clans hold up to 50 members with three ranks: Member, Officer and Owner.</li>
-<li>Officers can invite and remove members. The owner can promote, demote and disband.</li>
-<li>Clan chat is its own channel. Switch between all chat and clan chat with the <strong>.</strong> key or the button in the chat screen, or send a single line with <code>/cc &lt;message&gt;</code>.</li>
-<li>Clan chat is not available during a raid.</li>
-</ul>
-<h2>Controls</h2>
-<ul>
-<li><strong>P</strong> opens the Friends and Clan screen.</li>
-<li><strong>.</strong> switches between all chat and clan chat.</li>
-<li><strong>F</strong> uses the selected action in the player menu.</li>
-<li>All three can be changed in the key binding settings.</li>
-</ul>]]></content:encoded>
-  </item>
-  <item>
-    <title>Release 63: Hideout Store and Social Update</title>
-    <link>https://tarkraft.net/wiki/updates/release-63.html</link>
-    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-63.html</guid>
-    <pubDate>Sat, 05 Dec 2026 07:49:14 +0000</pubDate>
     <description>Decorate your hideout with furniture from the new in-game store, invite other players in to see it, and keep in touch with a friends list, clans and clan chat.</description>
     <content:encoded><![CDATA[<p>Decorate your hideout with furniture from the new in-game store, invite other players in to see it, and keep in touch with a friends list, clans and clan chat.</p>
 <h2>Store</h2>

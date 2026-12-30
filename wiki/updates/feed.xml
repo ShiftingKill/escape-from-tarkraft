@@ -6,8 +6,71 @@
   <atom:link href="https://tarkraft.net/wiki/updates/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Every update to Escape From Tarkraft, the free Tarkov-style extraction shooter for Minecraft Java Edition.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 26 Dec 2026 09:51:35 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 04:02:55 +0000</lastBuildDate>
   <image><url>https://tarkraft.net/img/favicon-192.png</url><title>Escape From Tarkraft patch notes</title><link>https://tarkraft.net/wiki/updates.html</link></image>
+  <item>
+    <title>Release 93: Iron Sights You Can Swap, and a Real T12 Thermal</title>
+    <link>https://tarkraft.net/wiki/updates/release-93.html</link>
+    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-93.html</guid>
+    <pubDate>Wed, 30 Dec 2026 04:02:55 +0000</pubDate>
+    <description>Iron Sights You Can Swap, and a Real T12 Thermal</description>
+    <content:encoded><![CDATA[<h2>Sights</h2>
+<ul>
+<li><strong>Iron sights are parts now:</strong> 22 guns had theirs molded in. Put a scope on and it takes their place.</li>
+<li><strong>AK-107, AK-108 and RPK-74M:</strong> the scope rail stays on the gun. It used to show up only together with a scope, and the AK-108 could not use its own rail at all.</li>
+<li><strong>T12:</strong> a real thermal now. Its screen shows the live heat picture at 1x, where it used to be dark grey.</li>
+<li><strong>Thermals at the hip:</strong> the T12 and the FLIR stay on whenever you can see their screen, not only while you aim. Drawing the world a second time costs some FPS, so a screen that is out of view is switched off.</li>
+<li><strong>Thermals up close:</strong> somebody right in front of you glows even when only an arm or a foot is in the picture.</li>
+<li><strong>Firing with a sight:</strong> it no longer hops away from your eye. The ACOG on the UMP-9, for one, got a third smaller with the first shot.</li>
+<li><strong>After a zoom scope:</strong> the mouse has its normal speed again when you change to a gun with iron sights. It stayed as slow as with the scope.</li>
+<li><strong>UTG red dot:</strong> sits in the middle of the rail.</li>
+<li><strong>Sight glass:</strong> no more rows of dots in the reflections.</li>
+<li><strong>Scopes close to a rock, a wall or a truck:</strong> show it, the way your own eyes do. Magnified scopes left out what was right in front of them.</li>
+<li><strong>Leaning against a wall:</strong> your view stops in front of it.</li>
+</ul>
+<h2>Guns and hands</h2>
+<ul>
+<li><strong>A closer look:</strong> hold I and you lift the gun in both hands and turn it with the mouse. It no longer floats loose in the air. A tap on I plays the gun's own movement, as before.</li>
+<li><strong>Other items:</strong> hold I and whatever you carry comes up right in front of your eyes, whichever way you look.</li>
+<li><strong>Those movements:</strong> a left hand that holds nothing stays out of the picture, and the M82A2, Bren-3 and P90 are held further away so you can see the gun.</li>
+<li><strong>Aiming, seen from outside:</strong> whoever stands or crouches holds a long gun by the handguard now, not behind the magazine.</li>
+<li><strong>Going prone and getting up, seen from outside:</strong> one movement with both hands on the gun. The hands used to fly up beside the head, and on the way up the gun went through the ground.</li>
+<li><strong>Hogue grips:</strong> FDE, Ghillie Earth, Ghillie Green and Olive Drab have their colors. They were all black.</li>
+<li><strong>Coyote HK magazine:</strong> is coyote brown, not grey.</li>
+</ul>
+<h2>Laptops and Intel graphics</h2>
+<ul>
+<li><strong>Two graphics cards:</strong> Windows often gave the game the small chip instead of the strong card. The game now asks you once, and if you say yes it sets Windows' graphics setting for its Java to the strong card. It counts from the next start, and you can change it in Tarkraft Settings.</li>
+<li><strong>No ground on Intel graphics:</strong> the cause is repaired. And if a driver still refuses one of our shaders, you get Minecraft's own look in that spot instead of a hole. We have no Intel laptop here to try it on, so please tell us on Discord how it runs.</li>
+<li><strong>Game Priority:</strong> on Windows the game now runs one step above other programs. You can turn that off in Tarkraft Settings.</li>
+</ul>
+<h2>After a raid</h2>
+<ul>
+<li><strong>Therapist:</strong> her offer to heal you comes again when a raid is over. It got lost while the end screen was still showing.</li>
+<li><strong>With a raid report:</strong> you get both, one after the other.</li>
+</ul>
+<h2>Performance</h2>
+<ul>
+<li><strong>Guns, gear, vehicles and props:</strong> take far less work to draw and look exactly the same. You notice it most with other people around: a street on Reserve with nine armed people went from 72 to 182 FPS on our test PC (Low settings, 1080p). Where the graphics card is the limit, your FPS stays about the same.</li>
+</ul>
+<h2>Small things</h2>
+<ul>
+<li><strong>Laser dots:</strong> no pink rim around them any more.</li>
+<li><strong>Notice about flashing lights:</strong> also comes before your first game when a launcher puts you straight on the server.</li>
+</ul>
+<h2>On the server, from its next restart</h2>
+<ul>
+<li><strong>Changing sights:</strong> put a scope, side mount or sight on, at the workbench or in the raid menu, and the one that was there goes to your inventory. No need to take it off first. A gun that already carries a scope gets its own iron sights back when you take the scope off.</li>
+<li><strong>Iron sights and the AK scope rail:</strong> can be taken off, kept, sold to traders and bought from them.</li>
+<li><strong>Selling guns:</strong> traders also take a gun whose iron sights were removed. They refused those.</li>
+<li><strong>Gun presets:</strong> a gun you build keeps the rounds in its magazine and the wear of its receiver.</li>
+<li><strong>A round you chambered by hand:</strong> comes back to you when you put a magazine on the gun at the workbench. It used to vanish.</li>
+<li><strong>Quests for the AS VAL and the SV-98:</strong> take the whole gun. They also took a loose magazine, stock or sight.</li>
+<li><strong>T12:</strong> has its right name, Torrey Pines T12 Thermal Sight. Prapor pays 21,000 for one and Fence 17,000, about a third of what a FLIR brings. It used to be about 2,000.</li>
+<li><strong>Medical Station, Rest Space and Water Collector:</strong> a new one works as soon as it is built. You had to log in again before.</li>
+<li><strong>Water Collector:</strong> its new model stands there as soon as it is finished.</li>
+</ul>]]></content:encoded>
+  </item>
   <item>
     <title>Release 92: Double-Tap Sprint, Repairs from the Stash and Ammo Stats</title>
     <link>https://tarkraft.net/wiki/updates/release-92.html</link>
@@ -1354,47 +1417,6 @@
 <li><strong>.</strong> switches between all chat and clan chat.</li>
 <li><strong>F</strong> uses the selected action in the player menu.</li>
 <li>All three can be changed in the key binding settings.</li>
-</ul>]]></content:encoded>
-  </item>
-  <item>
-    <title>Release 62: Lighting Settings and Therapist Update</title>
-    <link>https://tarkraft.net/wiki/updates/release-62.html</link>
-    <guid isPermaLink="true">https://tarkraft.net/wiki/updates/release-62.html</guid>
-    <pubDate>Fri, 04 Dec 2026 11:11:44 +0000</pubDate>
-    <description>New lighting options for slower machines, an end to being kicked for pressing reload too fast, and Therapist now offers to patch you up after a raid.</description>
-    <content:encoded><![CDATA[<p>New lighting options for slower machines, an end to being kicked for pressing reload too fast, and Therapist now offers to patch you up after a raid.</p>
-<h2>Lighting Settings</h2>
-<p>The settings screen has a new <strong>Lighting</strong> section. Every option applies immediately, with no resource reload.</p>
-<ul>
-<li><strong>Sun Shadows</strong>: turn the sun shadow map on or off on its own.</li>
-<li><strong>Flashlights</strong>: Full, No Shadows, or Off.</li>
-<li><strong>Lasers</strong>: On or Off.</li>
-<li><strong>Environment Lighting</strong>: Full, Muzzle Flashes, Own Muzzle Flash, or Off. This controls lamps, muzzle flashes and other point lights.</li>
-<li><strong>Max Point Lights</strong>: how many point lights can be lit at once, from 0 to 32. The limit used to be fixed.</li>
-<li><strong>Body Light</strong>: turn the soft light that follows your character on or off.</li>
-<li><strong>Fast Shading</strong>: a cheaper version of the terrain and gear shaders for low-end graphics cards. With it off, lighting looks exactly as before.</li>
-<li>With Sun Shadows off, or at night, the shadow pass is skipped completely instead of being drawn and thrown away.</li>
-</ul>
-<h2>Therapist</h2>
-<ul>
-<li>A few seconds after you return to the hideout from a raid with wounds, Therapist offers to treat everything at once.</li>
-<li>The treatment screen shows your body on the left and the bill on the right: each wounded limb, missing health, bleeds and fractures, with the cost of each.</li>
-<li>Payment is in Roubles, taken from your stash first and then from what you carry. Choose <strong>Not Now</strong> to keep your wounds and your money.</li>
-</ul>
-<h2>Controls</h2>
-<ul>
-<li>Reload, unload, fire mode, check ammo, check time, traders, hideout modules and gunsmith keys no longer count as chat commands. Pressing them quickly can no longer get you kicked for spamming.</li>
-<li>These keys are rate limited in the client, so holding or mashing one sends a sensible number of requests.</li>
-</ul>
-<h2>Menus</h2>
-<ul>
-<li>New <strong>Quit Game</strong> button on the main screen.</li>
-<li>New <strong>Cinematic HUD</strong> key (F10 by default): hides the HUD, chat and sidebar for recording while keeping your gun on screen.</li>
-</ul>
-<h2>Stash</h2>
-<ul>
-<li>Shift-clicking items into the stash keeps working when the rows on screen are full: the item goes to the next free space further down. Before, you had to scroll first even though empty slots were visible.</li>
-<li>Fixed Roubles being counted or charged incorrectly while the stash was open or still saving.</li>
 </ul>]]></content:encoded>
   </item>
 </channel>

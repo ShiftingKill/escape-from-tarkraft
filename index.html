@@ -33,7 +33,28 @@
 <meta name="twitter:image" content="https://tarkraft.net/img/logo-share.jpg">
 <meta name="twitter:image:alt" content="Escape From Tarkraft logo: a masked soldier holding an AK">
 <link rel="sitemap" type="application/xml" href="sitemap.xml">
-<link rel="preload" as="image" href="img/logo-16x9.jpg" fetchpriority="high">
+<script>
+// The opening view (css/start.css, js/start.js). Decided here, before the first paint: visitors who come with an anchor or have
+// been on this page in this visit go straight to the site; back, forward and reload find the page as it was left.
+(function (d, s) {
+  try {
+    s = history.state;
+    s = s && 'start' in s ? s.start : location.hash ? location.hash === '#start' : !sessionStorage.start;
+    history.replaceState({ start: s ? 1 : 0 }, '');
+    sessionStorage.start = 1;
+  } catch (e) { s = s !== 0 && s !== false; }
+  if (!s) { d.classList.add('start-off'); return; }
+  function get(as, file) {
+    var l = document.createElement('link');
+    l.rel = 'preload'; l.as = as; l.href = file;
+    if (as === 'font') l.crossOrigin = ''; else l.fetchPriority = 'high';
+    document.head.appendChild(l);
+  }
+  get('image', 'media/start/dawn-squad' + (matchMedia('(max-aspect-ratio:4/5)').matches ? '-tall.jpg' : '.jpg'));
+  [700, 600, 500].forEach(function (w) { get('font', 'fonts/rajdhani-' + w + '.woff2'); });
+})(document.documentElement);
+</script>
+<link rel="preload" as="image" href="img/logo-16x9.jpg">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -435,9 +456,23 @@
   @media (prefers-reduced-motion:reduce) { .dl-count .live::before { animation:none; } }
   @media (max-width:760px) { h1 { font-size:32px; } header { flex-direction:column; align-items:flex-start; } .grid { grid-template-columns:1fr; } }
 </style>
+<link rel="stylesheet" href="css/start.css">
 </head>
 <body>
-<div class="wrap">
+<section class="start" id="start" aria-label="Opening">
+  <div class="start-film" aria-hidden="true"><div class="start-shot on run"></div><div class="start-shot"></div></div>
+  <div class="start-ui">
+    <div class="start-id">
+      <p class="start-name"><span>Escape From</span> <span>Tarkraft</span></p>
+      <p class="start-line">A free Tarkov-style extraction shooter inside Minecraft</p>
+    </div>
+    <div class="start-go">
+      <a class="start-enter" href="#site">Enter</a>
+      <a class="start-more" href="#launcher">Download the launcher</a>
+    </div>
+  </div>
+</section>
+<div class="wrap" id="site">
   <header>
     <img src="img/icon.png" alt="Escape From Tarkraft icon: Minecraft gun mod and extraction shooter" width="96" height="96">
     <div>
@@ -614,7 +649,8 @@
     <a href="https://github.com/ShiftingKill/Tarkraft-Releases/releases">GitHub releases</a> &middot;
     <a href="https://discord.gg/7KVa7nMUbP">Discord</a> &middot;
     <a href="credits/">Credits</a> &middot;
-    <a href="privacy.html">Launcher privacy</a>
+    <a href="privacy.html">Launcher privacy</a> &middot;
+    <a href="#start">Opening</a>
     <p>Escape From Tarkraft is a fan-made project inspired by Escape from Tarkov. It is not affiliated with or endorsed by Battlestate Games, Mojang or Microsoft.</p>
   </footer>
 </div>
@@ -711,6 +747,7 @@
   });
 })();
 </script>
+<script src="js/start.js" defer></script>
 <script src="js/egg.js" defer></script>
 </body>
 </html>

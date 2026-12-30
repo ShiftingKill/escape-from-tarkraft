@@ -3873,4 +3873,14 @@
     <lastmod>2026-12-29</lastmod>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://tarkraft.net/services/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tarkraft.net/services/terms/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.3</priority>
+  </url>
 </urlset>

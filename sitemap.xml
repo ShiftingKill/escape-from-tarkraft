@@ -168,8 +168,8 @@
     <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/hud-raid-factory-shot-637ef0fc-1600.webp</image:loc></image:image>
     <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/inventory-gear-full-b3268f81-1600.webp</image:loc></image:image>
     <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/settings-hud-df289686-1158.webp</image:loc></image:image>
-    <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/hud-night-vision-1-7f01cd6d-1600.webp</image:loc></image:image>
-    <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/hud-night-vision-2-6cb371af-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/hud-night-vision-1-c7f9373f-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/hud-night-vision-2-d132bbe0-1600.webp</image:loc></image:image>
     <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/hud-quick-bar-d796af6d-1600.webp</image:loc></image:image>
     <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/inventory-quick-use-700e566d-1056.webp</image:loc></image:image>
     <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/items-helmet-night-vision-3065a2a7-1600.webp</image:loc></image:image>
@@ -200,7 +200,7 @@
     <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/settings-aa-compare-fxaa-d4326aab-1600.webp</image:loc></image:image>
     <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/settings-aa-compare-off-e5c8bf55-1600.webp</image:loc></image:image>
     <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/settings-aa-compare-smaa-b56f7291-1600.webp</image:loc></image:image>
-    <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/settings-anti-aliasing-5ba6ef6c-1158.webp</image:loc></image:image>
+    <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/settings-anti-aliasing-e9333ce1-1158.webp</image:loc></image:image>
     <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/effects-lasers-1-ee1f95c5-1600.webp</image:loc></image:image>
     <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/effects-lasers-2-53c4933a-1600.webp</image:loc></image:image>
     <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/effects-light-shafts-ae0d40ed-1600.webp</image:loc></image:image>
@@ -1511,9 +1511,11 @@
     <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/weapons-sight-valday-ps-320-1-6x-scope-d622faa4-1600.webp</image:loc></image:image>
     <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/weapons-sight-vector-9-iron-sights-035a0079-1600.webp</image:loc></image:image>
     <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/weapons-sights-compared-iron-8df36470-1600.webp</image:loc></image:image>
-    <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/weapons-sights-compared-red-dots-3cccf0fd-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/weapons-sights-compared-red-dots-1cc66298-1600.webp</image:loc></image:image>
     <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/weapons-sights-compared-scopes-4eafa94a-1600.webp</image:loc></image:image>
     <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/weapons-thermal-38a20cf2-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://tarkraft.net/img/wiki/guides/guides/weapons-sight-t12-aimed-1524fe59-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://tarkraft.net/img/wiki/guides/guides/weapons-sight-t12-hip-b330bd1d-1600.webp</image:loc></image:image>
     <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/inventory-menu-weapon-5d07291f-1260.webp</image:loc></image:image>
     <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/weapons-attachment-mode-7a54838e-1600.webp</image:loc></image:image>
     <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/weapons-attachment-mode-bare-470c063a-1600.webp</image:loc></image:image>
@@ -1595,6 +1597,7 @@
     <image:image><image:loc>https://tarkraft.net/img/wiki/mods/sights/weapons-sight-sr-15-iron-sights-4475b3f8-1600.webp</image:loc></image:image>
     <image:image><image:loc>https://tarkraft.net/img/wiki/mods/sights/weapons-sight-sr-25-iron-sights-970b6c8f-1600.webp</image:loc></image:image>
     <image:image><image:loc>https://tarkraft.net/img/wiki/mods/sights/weapons-sight-sv-98-rear-sight-1d6dc64a-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://tarkraft.net/img/wiki/mods/sights/weapons-sight-t12-aimed-1524fe59-1600.webp</image:loc></image:image>
     <image:image><image:loc>https://tarkraft.net/img/wiki/mods/sights/weapons-sight-trijicon-acog-ta31-4x32-1050dd7b-1600.webp</image:loc></image:image>
     <image:image><image:loc>https://tarkraft.net/img/wiki/mods/sights/weapons-sight-trijicon-acog-ta31-4x32-canted-mount-10bcf208-1600.webp</image:loc></image:image>
     <image:image><image:loc>https://tarkraft.net/img/wiki/mods/sights/weapons-sight-trijicon-rmr-red-dot-ad80cf23-1600.webp</image:loc></image:image>
@@ -1603,7 +1606,7 @@
     <image:image><image:loc>https://tarkraft.net/img/wiki/mods/sights/weapons-sight-valday-ps-320-1-6x-scope-d622faa4-1600.webp</image:loc></image:image>
     <image:image><image:loc>https://tarkraft.net/img/wiki/mods/sights/weapons-sight-vector-9-iron-sights-035a0079-1600.webp</image:loc></image:image>
     <image:image><image:loc>https://tarkraft.net/img/wiki/mods/sights/weapons-sights-compared-iron-8df36470-1600.webp</image:loc></image:image>
-    <image:image><image:loc>https://tarkraft.net/img/wiki/mods/sights/weapons-sights-compared-red-dots-3cccf0fd-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://tarkraft.net/img/wiki/mods/sights/weapons-sights-compared-red-dots-1cc66298-1600.webp</image:loc></image:image>
     <image:image><image:loc>https://tarkraft.net/img/wiki/mods/sights/weapons-sights-compared-scopes-4eafa94a-1600.webp</image:loc></image:image>
   </url>
   <url>
@@ -1777,8 +1780,8 @@
     <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/traders-repair-menu-aff52746-1600.webp</image:loc></image:image>
     <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/effects-ghillie-hidden-70e0e18b-1600.webp</image:loc></image:image>
     <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/effects-ghillie-seen-2a966897-1600.webp</image:loc></image:image>
-    <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/hud-night-vision-1-7f01cd6d-1600.webp</image:loc></image:image>
-    <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/hud-night-vision-2-6cb371af-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/hud-night-vision-1-c7f9373f-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/hud-night-vision-2-d132bbe0-1600.webp</image:loc></image:image>
     <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/items-helmet-night-vision-3065a2a7-1600.webp</image:loc></image:image>
     <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/items-helmet-shield-6fe446ea-1600.webp</image:loc></image:image>
     <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/items-helmets-class-0-8570854b-1600.webp</image:loc></image:image>
@@ -3474,7 +3477,6 @@
     <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/hideout-rest-space-level-0-25e1167d-1600.webp</image:loc></image:image>
     <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/hideout-rest-space-level-1-ea945f83-1600.webp</image:loc></image:image>
     <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/hideout-rest-space-level-2-e2f61e32-1600.webp</image:loc></image:image>
-    <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/hideout-rest-space-page-c3f94c5b-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://tarkraft.net/wiki/hideout/med-station.html</loc>

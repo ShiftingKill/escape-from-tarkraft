@@ -2224,6 +2224,23 @@
     <image:image><image:loc>https://tarkraft.net/img/wiki/guides/s/traders-barter-close-2c9573a4-804.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://tarkraft.net/wiki/vehicles.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://tarkraft.net/img/wiki/guides/guides/vehicle-parts-02833c94-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://tarkraft.net/img/wiki/guides/guides/vehicle-humvee-cb7e0594-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://tarkraft.net/img/wiki/guides/guides/vehicle-fmtv-7e07904b-1600.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://tarkraft.net/wiki/drones.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://tarkraft.net/img/wiki/guides/guides/drone-picture-9a825b52-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://tarkraft.net/img/wiki/guides/guides/drone-no-signal-d70ea12d-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://tarkraft.net/img/wiki/guides/guides/drones-parts-e826606b-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://tarkraft.net/img/wiki/guides/guides/drones-both-0c13b4c2-1600.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://tarkraft.net/wiki/items/air-filter.html</loc>
     <lastmod>2026-12-31</lastmod>
     <priority>0.5</priority>
@@ -2540,6 +2557,26 @@
   </url>
   <url>
     <loc>https://tarkraft.net/wiki/items/silicone-tube.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://tarkraft.net/wiki/items/handheld-rf-module.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://tarkraft.net/wiki/items/li-ion-drone-battery.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://tarkraft.net/wiki/items/pneumatic-pistons.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://tarkraft.net/wiki/items/car-battery.html</loc>
     <lastmod>2026-12-31</lastmod>
     <priority>0.5</priority>
   </url>

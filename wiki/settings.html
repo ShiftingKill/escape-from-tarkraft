@@ -56,6 +56,8 @@
 <a href="health.html">Health and medical</a>
 <a href="survival.html">Survival and skills</a>
 <a href="replays.html">Raid replays</a>
+<a href="vehicles.html">Vehicles</a>
+<a href="drones.html">Drones</a>
 <h4>Gear</h4>
 <a href="inventory.html">Inventory and slots</a>
 <a href="weapons.html">Weapons</a>
@@ -119,9 +121,16 @@ See <a href="social.html#squad-voice">squad voice</a>.</li>
 <li><b>Lighting:</b> shader detail, sun shadows and their distance, flashlight shadows for you and others, lasers, the number of point lights,
 body light, static lights, ray-marched effects, smoke and helicopter effects. <b>Ray-Marched Effects</b> are the lit mist in front of floodlights and
 glowsticks, glowing computer screens, and from release 91 the light in the air in front of other people's night vision goggles. High and Ultra turn them on.
-The smoke setting also covers molotov fire: ray-marched
-from Medium up, simpler flames on Potato and Low. <b id="blast-waves">Blast Waves</b> turns the pressure wave of grenades and
+<b>Smoke</b> is <b>Ray-Marched</b> (billowing, lit smoke, from Medium up) or <b>Fast</b> (a soft cloud
+that costs almost nothing, on Potato and Low). Both block the view the same, and the setting also covers molotov fire.
+<b>Enhanced Helicopter</b>, on from Medium up, gives a hit helicopter a long smoke trail and a crashed one a tall column of smoke you can see from far away.
+Off, both are plain particles. <b id="blast-waves">Blast Waves</b> turns the pressure wave of grenades and
 explosions on or off: grass, plants and bushes lean away from a blast and settle again, and the wave stops at walls.</li>
+<li id="skip-hidden-land"><b>Skip Hidden Land</b> (release 95), also under Lighting, leaves out blocks that stand behind houses and hills. The picture stays the same and you get
+more FPS in towns, up to a third more on our test PC; on open hills it changes little. It is on at first and no preset changes it. Turn it off if walls or ground ever
+go missing or turn black. It does nothing next to Iris or Sodium.</li>
+<li id="headlights"><b>Headlights</b> of <a href="vehicles.html">vehicles</a> have no setting of their own. They are plain light on Potato and Low and cast shadows from
+Medium up, with the shadows of players on High and Ultra. On Ultra you also see the beams in the mist.</li>
 <li id="reduce-flashes"><b>Reduce Flashes</b> (release 91) is the first row under Lighting. It is for players who are sensitive to flashing lights. Gunfire
 gives a soft, steady glow instead of a flash with every shot, explosions and flashbangs are much dimmer, the red edge when you are hit is weaker, and lightning
 does not flash. A flashbang still blinds you. The notice before your first game has the same switch.</li>
@@ -218,6 +227,7 @@ plug the monitor into the graphics card.</li>
 <li>If the graphics card is the limit, try AMD FSR 1 on Ultra Quality or Quality before you lower anything else.</li>
 <li>Shadows (sun and flashlight), ray-marched effects and many point lights cost the most.</li>
 <li>Lower the distant terrain and LOD settings on the big maps.</li>
+<li>Keep <a href="#skip-hidden-land">Skip Hidden Land</a> on, above all in towns.</li>
 <li>A thermal sight draws the world a second time as long as you can see its screen, from release 93 also at the hip. Take it off the gun if you need the
 frames.</li>
 <li>Set <a href="#grass">Grass</a> to Vanilla on a weak graphics card.</li>
